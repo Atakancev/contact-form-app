@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Welche Daten wir verarbeiten",
@@ -142,6 +144,7 @@ const sections = [
       "Weitere gesetzlich erforderliche Angaben zur Identität und Anschrift des Betreibers müssen in der einschlägigen Anbieterkennzeichnung oder im Impressum des Dienstes bereitgestellt werden.",
     ],
   },
+  profileVisibilitySections.de,
 ];
 
 export default function TycoonXPrivacyDE() {

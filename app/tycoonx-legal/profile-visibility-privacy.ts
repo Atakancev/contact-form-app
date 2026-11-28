@@ -1,0 +1,174 @@
+import type { LegalLocale } from "./legal-locales";
+
+type PrivacySection = { title: string; body: string[] };
+
+const copy = {
+  en: {
+    title: "What other players can see",
+    body: [
+      "When other players open your TycoonX profile, they can see information such as your display name, avatar, level, VIP status, in-game money, net worth, Diamond balance, and how recently you logged in. These details help players recognize accounts and see each other’s progress and status in the game.",
+      "A Diamond balance shows how many Diamonds are in the account. Other players do not see which Diamonds were earned or purchased, your purchase history, or your payment details on your profile.",
+    ],
+  },
+  ru: {
+    title: "Что видят другие игроки",
+    body: [
+      "Открыв ваш профиль в TycoonX, другие игроки могут увидеть, например, ваше отображаемое имя, аватар, уровень, VIP-статус, сумму игровых денег, чистую стоимость игровых активов, баланс алмазов и сведения о том, как давно вы входили в игру. Эти сведения помогают игрокам узнавать друг друга и видеть игровой прогресс и статус.",
+      "Баланс алмазов показывает их количество на аккаунте. В профиле другие игроки не видят, какие алмазы были получены в игре или куплены, а также вашу историю покупок и платёжные данные.",
+    ],
+  },
+  de: {
+    title: "Was andere Spieler sehen können",
+    body: [
+      "Wenn andere Spieler dein TycoonX-Profil öffnen, können sie unter anderem deinen Anzeigenamen, dein Profilbild, dein Level, deinen VIP-Status, dein Spielgeld, dein Nettovermögen im Spiel und deinen Diamond-Kontostand sehen. Sie können außerdem sehen, wie lange deine letzte Anmeldung zurückliegt. Anhand dieser Angaben können Spieler einander erkennen und den Spielfortschritt und Status anderer Spieler sehen.",
+      "Der Diamond-Kontostand zeigt, wie viele Diamonds sich auf deinem Konto befinden. In deinem Profil sehen andere Spieler weder, welche Diamonds du erspielt oder gekauft hast, noch deinen Kaufverlauf oder deine Zahlungsdaten.",
+    ],
+  },
+  tr: {
+    title: "Diğer oyuncular neleri görebilir?",
+    body: [
+      "Diğer oyuncular TycoonX profilini açtığında görünen adın, avatarın, seviyen, VIP durumun, oyun paran, oyun içi net varlığın, elmas bakiyen ve en son ne zaman giriş yaptığın gibi bilgileri görebilir. Bu bilgiler oyuncuların birbirini tanımasına ve oyun içindeki ilerlemeyi ve durumu görmesine yardımcı olur.",
+      "Elmas bakiyesi hesabındaki elmas sayısını gösterir. Diğer oyuncular profilinde hangi elmasları kazandığını veya satın aldığını, satın alma geçmişini ya da ödeme bilgilerini göremez.",
+    ],
+  },
+  es: {
+    title: "Qué pueden ver otros jugadores",
+    body: [
+      "Cuando otros jugadores abren tu perfil de TycoonX, pueden ver datos como tu nombre visible, avatar, nivel, estado VIP, dinero del juego, patrimonio neto del juego, saldo de diamantes y cuándo iniciaste sesión por última vez. Estos datos permiten a los jugadores reconocerse y consultar su progreso y estado dentro del juego.",
+      "El saldo de diamantes indica cuántos diamantes hay en tu cuenta. En tu perfil, otros jugadores no ven qué diamantes ganaste o compraste, ni tu historial de compras ni tus datos de pago.",
+    ],
+  },
+  fr: {
+    title: "Ce que les autres joueurs peuvent voir",
+    body: [
+      "Lorsque d’autres joueurs ouvrent votre profil TycoonX, ils peuvent voir notamment votre nom affiché, votre avatar, votre niveau, votre statut VIP, votre argent et votre patrimoine net en jeu, votre solde de diamants et le temps écoulé depuis votre dernière connexion. Ces informations permettent aux joueurs de se reconnaître et de voir leur progression et leur statut dans le jeu.",
+      "Le solde de diamants indique combien de diamants se trouvent sur votre compte. Votre profil ne montre pas aux autres joueurs quels diamants ont été gagnés ou achetés, ni votre historique d’achats ou vos informations de paiement.",
+    ],
+  },
+  it: {
+    title: "Cosa possono vedere gli altri giocatori",
+    body: [
+      "Chi apre il tuo profilo TycoonX può vedere dati come il nome visualizzato, l’avatar, il livello, lo stato VIP, il denaro e il patrimonio netto di gioco, il saldo dei diamanti e quanto tempo è trascorso dall’ultimo accesso. Questi dati aiutano i giocatori a riconoscersi e a vedere i progressi e lo stato degli altri nel gioco.",
+      "Il saldo mostra quanti diamanti hai sul tuo account. Gli altri giocatori non vedono dal profilo quali diamanti hai guadagnato o acquistato, né la cronologia degli acquisti o i dati di pagamento.",
+    ],
+  },
+  pt: {
+    title: "O que os outros jogadores podem ver",
+    body: [
+      "Ao abrir o teu perfil TycoonX, outros jogadores podem ver dados como o teu nome de exibição, avatar, nível, estatuto VIP, dinheiro e património líquido no jogo, saldo de diamantes e há quanto tempo iniciaste sessão. Estes dados permitem aos jogadores reconhecerem-se e verem o progresso e o estatuto de outros jogadores no jogo.",
+      "O saldo mostra quantos diamantes tens na tua conta. No teu perfil, os outros jogadores não veem quais os diamantes que ganhaste ou compraste, nem o teu histórico de compras ou dados de pagamento.",
+    ],
+  },
+  pt_BR: {
+    title: "O que outros jogadores podem ver",
+    body: [
+      "Ao abrir seu perfil no TycoonX, outros jogadores podem ver dados como seu nome de exibição, avatar, nível, status VIP, dinheiro e patrimônio líquido no jogo, saldo de diamantes e há quanto tempo você entrou no jogo. Esses dados ajudam os jogadores a se reconhecer e a acompanhar o progresso e o status de outros jogadores.",
+      "O saldo mostra quantos diamantes estão na sua conta. Pelo perfil, outros jogadores não veem quais diamantes você ganhou ou comprou, nem seu histórico de compras ou dados de pagamento.",
+    ],
+  },
+  ja: {
+    title: "他のプレイヤーに表示される情報",
+    body: [
+      "他のプレイヤーがあなたのTycoonXプロフィールを開くと、表示名、アバター、レベル、VIPステータス、ゲーム内マネー、ゲーム内の純資産、ダイヤモンド残高、最後のログインからの経過時間などが表示されます。これらの情報は、プレイヤー同士が互いを識別し、ゲーム内での進行状況やステータスを確認するために役立ちます。",
+      "ダイヤモンド残高は、アカウントにあるダイヤモンドの数です。プロフィールでは、どのダイヤモンドをゲーム内で獲得したか、どれを購入したか、購入履歴や支払い情報は他のプレイヤーに表示されません。",
+    ],
+  },
+  ko: {
+    title: "다른 플레이어에게 표시되는 정보",
+    body: [
+      "다른 플레이어가 TycoonX 프로필을 열면 표시 이름, 아바타, 레벨, VIP 상태, 게임 내 자금과 순자산, 다이아몬드 잔액, 마지막 로그인 후 경과 시간 등의 정보를 볼 수 있습니다. 이 정보는 플레이어가 서로를 알아보고 게임 진행 상황과 상태를 확인하는 데 도움이 됩니다.",
+      "다이아몬드 잔액은 계정에 보유한 다이아몬드 개수를 나타냅니다. 프로필에서 다른 플레이어는 어떤 다이아몬드를 획득했거나 구매했는지, 구매 내역이나 결제 정보를 볼 수 없습니다.",
+    ],
+  },
+  zh: {
+    title: "其他玩家可以看到哪些信息",
+    body: [
+      "其他玩家打开您的 TycoonX 个人资料时，可以看到显示名称、头像、等级、VIP 状态、游戏内资金、游戏内净资产、钻石余额以及距上次登录的时间等信息。这些信息帮助玩家识别彼此并了解彼此在游戏中的进度和状态。",
+      "钻石余额显示账户中持有的钻石数量。其他玩家无法在您的个人资料中看到哪些钻石是通过游戏获得或购买的，也无法看到您的购买记录或付款信息。",
+    ],
+  },
+  zh_Hant: {
+    title: "其他玩家可以看到哪些資訊",
+    body: [
+      "其他玩家開啟您的 TycoonX 個人檔案時，可以看到顯示名稱、頭像、等級、VIP 狀態、遊戲內資金、遊戲內淨資產、鑽石餘額，以及距離上次登入的時間等資訊。這些資訊有助於玩家辨識彼此並了解彼此在遊戲中的進度和狀態。",
+      "鑽石餘額顯示帳號持有的鑽石數量。其他玩家無法透過您的個人檔案查看哪些鑽石是透過遊戲取得或購買的，也無法看到您的購買紀錄或付款資訊。",
+    ],
+  },
+  ar: {
+    title: "ما يمكن للاعبين الآخرين رؤيته",
+    body: [
+      "عندما يفتح لاعبون آخرون ملفك الشخصي في TycoonX، يمكنهم رؤية معلومات مثل اسم العرض والصورة الرمزية والمستوى وحالة VIP والأموال وصافي الثروة داخل اللعبة ورصيد الألماس والوقت المنقضي منذ آخر تسجيل دخول. تساعد هذه المعلومات اللاعبين على التعرف على بعضهم ومعرفة تقدمهم وحالتهم في اللعبة.",
+      "يوضح رصيد الألماس عدد الألماسات الموجودة في حسابك. لا يظهر للاعبين الآخرين في ملفك الشخصي ما إذا كنت قد ربحت ألماسات بعينها أو اشتريتها، ولا يظهر لهم سجل مشترياتك أو بيانات الدفع.",
+    ],
+  },
+  nl: {
+    title: "Wat andere spelers kunnen zien",
+    body: [
+      "Als andere spelers je TycoonX-profiel openen, kunnen ze onder meer je weergavenaam, avatar, level, VIP-status, spelgeld, nettovermogen in de game, diamantsaldo en hoe lang geleden je voor het laatst inlogde zien. Zo kunnen spelers elkaar herkennen en elkaars voortgang en status in de game zien.",
+      "Je diamantsaldo geeft aan hoeveel diamanten er op je account staan. Andere spelers zien op je profiel niet welke diamanten je hebt verdiend of gekocht, en krijgen ook je aankoopgeschiedenis of betaalgegevens niet te zien.",
+    ],
+  },
+  sv: {
+    title: "Vad andra spelare kan se",
+    body: [
+      "När andra spelare öppnar din TycoonX-profil kan de se uppgifter som ditt visningsnamn, din avatar, nivå, VIP-status, dina spelpengar, din nettoförmögenhet i spelet, ditt diamantsaldo och hur länge sedan du senast loggade in. Uppgifterna hjälper spelare att känna igen varandra och se varandras framsteg och status i spelet.",
+      "Diamantsaldot visar hur många diamanter som finns på ditt konto. Andra spelare kan inte se vilka diamanter du har tjänat eller köpt, din köphistorik eller dina betalningsuppgifter på din profil.",
+    ],
+  },
+  nb: {
+    title: "Hva andre spillere kan se",
+    body: [
+      "Når andre spillere åpner TycoonX-profilen din, kan de se opplysninger som visningsnavn, avatar, nivå, VIP-status, spillpenger, nettoformue i spillet, diamantsaldo og hvor lenge det er siden du logget inn sist. Opplysningene hjelper spillere med å kjenne igjen hverandre og se hverandres fremgang og status i spillet.",
+      "Diamantsaldoen viser hvor mange diamanter du har på kontoen din. Andre spillere ser ikke hvilke diamanter du har tjent eller kjøpt, kjøpshistorikken din eller betalingsopplysningene dine på profilen.",
+    ],
+  },
+  pl: {
+    title: "Co widzą inni gracze",
+    body: [
+      "Po otwarciu Twojego profilu w TycoonX inni gracze mogą zobaczyć między innymi Twoją nazwę wyświetlaną, awatar, poziom, status VIP, środki i majątek netto w grze, saldo diamentów oraz informację o tym, ile czasu minęło od ostatniego logowania. Dane te pomagają graczom rozpoznawać się i sprawdzać postępy oraz status innych graczy.",
+      "Saldo diamentów pokazuje ich liczbę na Twoim koncie. Inni gracze nie widzą w profilu, które diamenty zdobyto w grze lub kupiono, ani Twojej historii zakupów czy danych płatniczych.",
+    ],
+  },
+  th: {
+    title: "ข้อมูลที่ผู้เล่นคนอื่นมองเห็นได้",
+    body: [
+      "เมื่อผู้เล่นคนอื่นเปิดโปรไฟล์ TycoonX ของคุณ พวกเขาจะเห็นข้อมูลต่าง ๆ เช่น ชื่อที่แสดง อวาตาร์ ระดับ สถานะ VIP เงินและมูลค่าสุทธิในเกม ยอดเพชร และระยะเวลานับจากการเข้าสู่ระบบครั้งล่าสุด ข้อมูลเหล่านี้ช่วยให้ผู้เล่นจำกันได้และดูความคืบหน้ากับสถานะของกันและกันในเกม",
+      "ยอดเพชรแสดงจำนวนเพชรในบัญชีของคุณ ผู้เล่นคนอื่นจะไม่เห็นในโปรไฟล์ว่าเพชรใดได้จากการเล่นหรือจากการซื้อ รวมถึงไม่เห็นประวัติการซื้อและข้อมูลการชำระเงินของคุณ",
+    ],
+  },
+  vi: {
+    title: "Thông tin người chơi khác có thể thấy",
+    body: [
+      "Khi mở hồ sơ TycoonX của bạn, người chơi khác có thể thấy những thông tin như tên hiển thị, ảnh đại diện, cấp độ, trạng thái VIP, tiền và giá trị tài sản ròng trong trò chơi, số dư kim cương và thời gian kể từ lần đăng nhập gần nhất. Những thông tin này giúp người chơi nhận ra nhau và xem tiến độ cũng như trạng thái của nhau trong trò chơi.",
+      "Số dư kim cương cho biết số kim cương có trong tài khoản. Người chơi khác không thể xem trên hồ sơ kim cương nào bạn kiếm được hoặc mua, lịch sử mua hàng hay thông tin thanh toán của bạn.",
+    ],
+  },
+  uk: {
+    title: "Що бачать інші гравці",
+    body: [
+      "Відкривши ваш профіль у TycoonX, інші гравці можуть побачити, зокрема, ваше відображуване ім’я, аватар, рівень, VIP-статус, ігрові гроші, чисту вартість ігрових активів, баланс діамантів і відомості про те, як давно ви входили в гру. Ця інформація допомагає гравцям упізнавати одне одного та бачити ігровий прогрес і статус.",
+      "Баланс діамантів показує їхню кількість на вашому акаунті. Інші гравці не бачать у вашому профілі, які діаманти ви заробили чи купили, а також вашої історії покупок або платіжних даних.",
+    ],
+  },
+  hi: {
+    title: "दूसरे खिलाड़ी क्या देख सकते हैं",
+    body: [
+      "जब दूसरे खिलाड़ी आपकी TycoonX प्रोफ़ाइल खोलते हैं, तो वे आपका प्रदर्शित नाम, अवतार, स्तर, VIP स्थिति, खेल के पैसे और कुल शुद्ध संपत्ति, हीरों का बैलेंस और पिछली बार लॉग इन किए हुए कितना समय बीता है जैसी जानकारी देख सकते हैं। इससे खिलाड़ियों को एक-दूसरे को पहचानने और खेल में उनकी प्रगति और स्थिति देखने में मदद मिलती है।",
+      "हीरों का बैलेंस बताता है कि आपके खाते में कितने हीरे हैं। दूसरे खिलाड़ियों को आपकी प्रोफ़ाइल पर यह नहीं दिखता कि आपने कौन-से हीरे कमाए या खरीदे, और न ही आपका खरीदारी इतिहास या भुगतान विवरण दिखता है।",
+    ],
+  },
+  id: {
+    title: "Yang dapat dilihat pemain lain",
+    body: [
+      "Saat pemain lain membuka profil TycoonX Anda, mereka dapat melihat informasi seperti nama tampilan, avatar, level, status VIP, uang dan kekayaan bersih dalam gim, saldo berlian, dan berapa lama sejak terakhir kali Anda masuk. Informasi ini membantu pemain saling mengenali serta melihat kemajuan dan status satu sama lain dalam gim.",
+      "Saldo berlian menunjukkan jumlah berlian di akun Anda. Pemain lain tidak dapat melihat di profil Anda berlian mana yang diperoleh atau dibeli, riwayat pembelian, atau informasi pembayaran Anda.",
+    ],
+  },
+} satisfies Partial<Record<LegalLocale | "en", PrivacySection>>;
+
+export const profileVisibilitySections: Record<LegalLocale | "en", PrivacySection> = {
+  ...copy,
+  es_MX: copy.es,
+  fr_CA: copy.fr,
+  zh_Hans: copy.zh,
+};

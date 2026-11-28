@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Informacje, które przetwarzamy",
@@ -116,6 +118,7 @@ const sections = [
       "Możemy aktualizować niniejszą Politykę w celu odzwierciedlenia zmian w TycoonX, praktykach dotyczących danych, dostawcach, środkach bezpieczeństwa, funkcjach społecznościowych lub wymaganiach prawnych. Zmienimy datę ostatniej aktualizacji i przekażemy dodatkowe powiadomienie tam, gdzie jest wymagane. Jeżeli zmiana wymaga zgody, poprosimy o tę zgodę zamiast uznawać samo dalsze korzystanie za zgodę.",
     ],
   },
+  profileVisibilitySections.pl,
 ];
 
 export default function TycoonXPolishPrivacyPolicy() {

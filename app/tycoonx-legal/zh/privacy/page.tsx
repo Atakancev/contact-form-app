@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: '我们处理的信息',
@@ -136,6 +138,7 @@ const sections = [
       '法律要求的其他运营者身份和地址信息，将通过适用于本服务的法律声明或 Impressum 页面提供。',
     ],
   },
+  profileVisibilitySections.zh,
 ];
 
 export default function ChineseTycoonXPrivacyPolicy() {

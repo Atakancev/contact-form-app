@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Opplysninger vi behandler",
@@ -116,6 +118,7 @@ const sections = [
       "Vi kan oppdatere denne policyen for å gjenspeile endringer i TycoonX, datapraksis, leverandører, sikkerhetstiltak, fellesskapsfunksjoner eller rettslige krav. Vi oppdaterer datoen for siste endring og gir ytterligere varsel der det kreves. Hvis en endring krever samtykke, vil vi be om dette samtykket i stedet for å behandle fortsatt bruk alene som samtykke.",
     ],
   },
+  profileVisibilitySections.nb,
 ];
 
 export default function TycoonXPrivacyPolicyNb() {

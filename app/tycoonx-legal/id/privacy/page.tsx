@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Informasi yang kami proses",
@@ -116,6 +118,7 @@ const sections = [
       "Kami dapat memperbarui Policy ini untuk mencerminkan perubahan TycoonX, data practices, providers, security measures, community features, atau legal requirements. Kami akan memperbarui tanggal Terakhir diperbarui dan memberi additional notice jika diwajibkan. Jika perubahan memerlukan consent, kami akan meminta consent tersebut dan tidak menganggap continued use saja sebagai consent.",
     ],
   },
+  profileVisibilitySections.id,
 ];
 
 export default function IndonesianTycoonXPrivacyPolicy() {

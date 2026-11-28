@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: '取り扱う情報',
@@ -116,6 +118,7 @@ const sections = [
       'TycoonX、データ取扱い、サービス事業者、安全管理措置、コミュニティ機能、法的要件の変更を反映するため、本ポリシーを更新することがあります。更新時は「最終更新日」を変更し、法律上必要な場合には追加の通知を行います。変更に同意が必要な場合、継続利用だけを同意とみなすのではなく、必要な同意を別途求めます。',
     ],
   },
+  profileVisibilitySections.ja,
 ];
 
 export default function JapaneseTycoonXPrivacyPolicy() {

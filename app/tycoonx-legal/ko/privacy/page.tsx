@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: '처리하는 정보',
@@ -116,6 +118,7 @@ const sections = [
       'CK-Labs는 TycoonX, 데이터 처리 관행, 서비스 제공자, 보안 조치, 커뮤니티 기능 또는 법적 요구사항의 변경을 반영하기 위해 본 정책을 업데이트할 수 있습니다. 최종 업데이트 날짜를 갱신하고 법에서 요구하는 경우 추가로 고지합니다. 변경에 동의가 필요한 경우 단순한 계속 이용을 동의로 간주하지 않고 해당 동의를 별도로 요청합니다.',
     ],
   },
+  profileVisibilitySections.ko,
 ];
 
 export default function TycoonXKoreanPrivacyPolicy() {

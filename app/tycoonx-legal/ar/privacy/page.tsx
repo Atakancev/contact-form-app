@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "المعلومات التي نعالجها",
@@ -116,6 +118,7 @@ const sections = [
       "يجوز لنا تحديث هذه السياسة لتعكس تغييرات في TycoonX أو ممارسات البيانات أو مزودي الخدمات أو إجراءات الأمان أو ميزات المجتمع أو المتطلبات القانونية. سنحدث تاريخ آخر تعديل ونقدم أي إشعار إضافي يفرضه القانون. وإذا كان التغيير يتطلب موافقة، فسنطلب تلك الموافقة بدلًا من اعتبار استمرار الاستخدام وحده موافقة.",
     ],
   },
+  profileVisibilitySections.ar,
 ];
 
 export default function TycoonXArabicPrivacyPolicy() {

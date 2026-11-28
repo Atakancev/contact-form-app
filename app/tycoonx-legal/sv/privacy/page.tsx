@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Information som vi behandlar",
@@ -116,6 +118,7 @@ const sections = [
       "Vi kan uppdatera denna policy för att återspegla ändringar i TycoonX, våra datarutiner, leverantörer, säkerhetsåtgärder, communityfunktioner eller rättsliga krav. Vi uppdaterar datumet för senaste ändring och lämnar ytterligare information där det krävs. Om en ändring kräver samtycke kommer vi att begära det samtycket i stället för att behandla fortsatt användning som samtycke i sig.",
     ],
   },
+  profileVisibilitySections.sv,
 ];
 
 export default function TycoonXSwedishPrivacyPolicy() {

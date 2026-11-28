@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Informatie die we verwerken",
@@ -116,6 +118,7 @@ const sections = [
       "We kunnen dit Privacybeleid bijwerken om wijzigingen in TycoonX, gegevensverwerking, providers, beveiligingsmaatregelen, communityfuncties of wettelijke vereisten weer te geven. We werken de datum 'Laatst bijgewerkt' bij en geven aanvullende kennisgeving waar dat vereist is. Als voor een wijziging toestemming nodig is, vragen we die toestemming in plaats van alleen voortgezet gebruik als toestemming te behandelen.",
     ],
   },
+  profileVisibilitySections.nl,
 ];
 
 export default function TycoonXPrivacyPolicyNl() {

@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Thông tin chúng tôi xử lý",
@@ -116,6 +118,7 @@ const sections = [
       "Chúng tôi có thể cập nhật Chính sách này để phản ánh thay đổi đối với TycoonX, hoạt động dữ liệu, nhà cung cấp, biện pháp bảo mật, tính năng cộng đồng hoặc yêu cầu pháp lý. Chúng tôi sẽ cập nhật ngày 'Cập nhật lần cuối' và cung cấp thông báo bổ sung khi pháp luật yêu cầu. Nếu thay đổi cần sự đồng ý, chúng tôi sẽ xin sự đồng ý đó thay vì coi việc tiếp tục sử dụng là đủ.",
     ],
   },
+  profileVisibilitySections.vi,
 ];
 
 export default function TycoonXVietnamesePrivacyPolicy() {

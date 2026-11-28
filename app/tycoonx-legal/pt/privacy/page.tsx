@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Informação que tratamos",
@@ -115,6 +117,7 @@ const sections = [
       "Podemos atualizar esta Política para refletir alterações em TycoonX, práticas de tratamento de dados, fornecedores, medidas de segurança, funcionalidades da comunidade ou requisitos legais. Atualizaremos a data de última atualização e daremos aviso adicional quando exigido. Se uma alteração exigir consentimento, pediremos esse consentimento em vez de tratar a continuação da utilização como consentimento.",
     ],
   },
+  profileVisibilitySections.pt,
 ];
 
 export default function TycoonXPortuguesePrivacyPolicy() {

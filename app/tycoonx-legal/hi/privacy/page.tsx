@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "हम कौन-सी जानकारी प्रोसेस करते हैं",
@@ -116,6 +118,7 @@ const sections = [
       "TycoonX, data practices, providers, security measures, community features या legal requirements में बदलाव दिखाने के लिए हम यह Policy update कर सकते हैं। हम Last updated date बदलेंगे और जहाँ required हो additional notice देंगे। यदि किसी बदलाव के लिए consent आवश्यक है, तो हम continued use को अपने-आप consent नहीं मानेंगे बल्कि consent माँगेंगे।",
     ],
   },
+  profileVisibilitySections.hi,
 ];
 
 export default function HindiTycoonXPrivacyPolicy() {

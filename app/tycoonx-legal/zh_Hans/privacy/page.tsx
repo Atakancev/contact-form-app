@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: '我们处理的信息',
@@ -116,6 +118,7 @@ const sections = [
       '我们可能更新本政策，以反映 TycoonX、数据处理方式、服务提供商、安全措施、社区功能或法律要求的变化。我们会更新“最后更新”日期，并在法律要求时提供额外通知。如果某项变更需要取得同意，我们会请求该同意，而不会仅以你继续使用 TycoonX 作为同意依据。',
     ],
   },
+  profileVisibilitySections.zh_Hans,
 ];
 
 export default function TycoonXPrivacyPolicyZhHans() {

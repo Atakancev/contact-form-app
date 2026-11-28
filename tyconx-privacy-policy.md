@@ -146,6 +146,12 @@ Moderation or legal-review access to private communications is limited to circum
 
 A high-value transaction, unusual price, friendship, company membership, shared household or network signal, or one unusual event does not by itself establish fraud or abuse. Where CK-Labs investigates transaction purpose, it should consider the surrounding context and use proportionate evidence rather than treating a single risk indicator as automatic proof.
 
+### 6.1 What other players can see
+
+When other players open your TycoonX profile, they can see information such as your display name, avatar, level, VIP status, in-game money, net worth, Diamond balance, and how recently you logged in. These details help players recognize accounts and see each other’s progress and status in the game.
+
+A Diamond balance shows how many Diamonds are in the account. Other players do not see which Diamonds were earned or purchased, your purchase history, or your payment details on your profile.
+
 ## 7. International Transfers
 
 TycoonX and some service providers may process information in countries outside your country of residence.

@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: "Які дані ми обробляємо",
@@ -123,6 +125,7 @@ const sections = [
       "Якщо застосовно, ви також можете звернутися до компетентного data-protection supervisory authority за місцем проживання або місцем установи CK-Labs. Додаткові юридично обов’язкові дані про оператора та його адресу мають бути доступні у відповідному legal notice або impressum Сервісу.",
     ],
   },
+  profileVisibilitySections.uk,
 ];
 
 export default function UkrainianTycoonXPrivacyPolicy() {

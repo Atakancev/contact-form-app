@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: 'Informations que nous traitons',
@@ -114,6 +116,7 @@ const sections = [
       'Nous pouvons mettre à jour la présente Politique afin de refléter des changements concernant TycoonX, nos pratiques de traitement, nos prestataires, nos mesures de sécurité, nos fonctions communautaires ou les exigences légales. Nous mettrons à jour la date de dernière modification et fournirons toute information supplémentaire lorsque la loi l’exige. Si une modification nécessite un consentement, nous demanderons ce consentement au lieu de considérer que la poursuite de l’utilisation vaut consentement.',
     ],
   },
+  profileVisibilitySections.fr,
 ];
 
 export default function FrenchTycoonXPrivacyPolicy() {

@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../tycoonx-legal/profile-visibility-privacy";
+
 const sections = [
   {
     title: 'Information We Process',
@@ -116,6 +118,7 @@ const sections = [
       'We may update this Policy to reflect changes to TycoonX, data practices, providers, security measures, community features, or legal requirements. We will update the Last updated date and provide additional notice where required. If a change requires consent, we will request that consent rather than treating continued use alone as consent.',
     ],
   },
+  profileVisibilitySections.en,
 ];
 
 export default function TycoonXPrivacyPolicy() {

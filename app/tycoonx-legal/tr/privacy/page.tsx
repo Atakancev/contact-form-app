@@ -1,3 +1,5 @@
+import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
 const sections = [
   {
     title: 'İşlediğimiz bilgiler',
@@ -138,6 +140,7 @@ const sections = [
       '“Son güncelleme” tarihini değiştirir ve geçerli hukuk ek bildirim gerektiriyorsa bunu sağlarız. Bir değişiklik için rıza gerekiyorsa, yalnızca Hizmeti kullanmaya devam etmenizi rıza saymak yerine rızanızı ayrıca isteriz.',
     ],
   },
+  profileVisibilitySections.tr,
 ];
 
 export default function TycoonXTurkishPrivacyPolicy() {
