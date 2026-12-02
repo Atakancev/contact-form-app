@@ -1,6 +1,6 @@
 # TycoonX Privacy Policy
 
-**Last updated: September 6, 2026**
+**Last updated: December 2, 2026**
 
 This Privacy Policy explains how **Atakan Cevik, trading as CK-Labs**, operator of TycoonX ("CK-Labs", "TycoonX", "we", "us", or "our"), processes personal data when you use the TycoonX mobile or web applications, websites, support services, and related online services (together, the "Service").
 
@@ -65,6 +65,13 @@ We may receive information from:
 
 Payment or platform records may help establish whether an external payment event occurred, but they do not by themselves determine the gameplay purpose of an in-game trade or transfer. Gameplay intent is assessed using relevant TycoonX evidence where an investigation is required.
 
+### 1.8 Advertising Data
+If you choose to watch an optional rewarded ad, the advertising provider may process:
+- IP address, device type, operating system, app version, language, and approximate location derived from the IP address;
+- the device advertising identifier (IDFA on iOS, Advertising ID on Android), only where your device settings and your choices allow it;
+- ad requests, impressions, clicks, completed views, and reward events;
+- your advertising consent choices.
+
 ## 2. Why We Process Information
 
 We process information where necessary to:
@@ -78,6 +85,8 @@ We process information where necessary to:
 - moderate community features and enforce the TycoonX Terms of Service and Community Standards;
 - operate analytics, diagnose failures, improve stability, balance the economy, and develop features;
 - send service messages such as security, purchase, support, legal, or operational notices;
+- use AI services to moderate community content, answer support requests, power the in-game assistant, translate text on request, and write in-game news, as described in section 5;
+- show optional rewarded ads and give the promised in-game reward, as described in section 5;
 - comply with legal, accounting, tax, consumer-protection, fraud-prevention, and regulatory obligations;
 - establish, exercise, or defend legal claims.
 
@@ -89,7 +98,7 @@ Where the GDPR or similar law applies, we rely on one or more of the following l
 For processing needed to provide the Service you requested, including account access, gameplay, synchronized game state, operation of the persistent multiplayer economy, purchase delivery, valid entitlement restoration, and support.
 
 ### Legitimate interests
-For interests such as protecting accounts and infrastructure, preventing fraud and cheating, enforcing genuine-transaction and anti-RMT rules, preserving game-economy integrity, diagnosing technical problems, maintaining service security, defending claims, operating proportionate community moderation, and improving TycoonX, where those interests are not overridden by your rights and interests.
+For interests such as protecting accounts and infrastructure, preventing fraud and cheating, enforcing genuine-transaction and anti-RMT rules, preserving game-economy integrity, diagnosing technical problems, maintaining service security, defending claims, operating proportionate community moderation (including AI-assisted moderation), writing in-game news from public community activity, delivering non-personalised ads and preventing ad fraud where consent is not required, and improving TycoonX, where those interests are not overridden by your rights and interests.
 
 Reliance on legitimate interests is not automatic merely because an activity is described as fraud prevention. Where required, CK-Labs assesses whether the interest is legitimate, whether the processing is reasonably necessary for that purpose, whether a less intrusive approach would reasonably achieve the same purpose, and whether the rights, interests, reasonable expectations, and potential impact on affected users outweigh the interest pursued. Appropriate safeguards may include data minimization, limited access, evidence thresholds, pseudonymization where suitable, retention limits, and human review.
 
@@ -97,7 +106,7 @@ Reliance on legitimate interests is not automatic merely because an activity is 
 For processing required by applicable law, including accounting, tax, consumer-protection, lawful authority requests, and legally required recordkeeping.
 
 ### Consent
-Where required for optional processing, such as certain marketing, cookies, analytics, or other optional features. You can withdraw consent at any time for future processing without affecting processing that was lawful before withdrawal.
+Where required for optional processing, such as certain marketing, cookies, analytics, personalised advertising, storing or reading information on your device for advertising purposes where Section 25 of the German TDDDG or similar ePrivacy rules require consent, or other optional features. You can withdraw consent at any time for future processing without affecting processing that was lawful before withdrawal.
 
 ## 4. Data Needed to Provide TycoonX
 
@@ -120,7 +129,39 @@ Providers that support hosting, databases, authentication, storage, analytics, d
 
 Where platform rules require it, third parties with whom CK-Labs shares user data must provide the same or an equivalent level of protection for the data they receive from CK-Labs as described in this Policy and required by the applicable platform rules.
 
-Third-party AI services are not exempt from these rules. If TycoonX uses a third-party AI service in a way that involves sharing personal data, CK-Labs will disclose that sharing and obtain explicit permission before transmitting or sharing the data where applicable platform rules or law require it. Any such provider must be limited to authorized purposes and appropriate privacy and security safeguards.
+Third-party AI services are not exempt from these rules. The AI services TycoonX uses, and the data they receive, are described below.
+
+### AI service providers
+TycoonX uses third-party AI services for the features listed below. When one of these features runs, we send the provider the text or image the feature needs, together with the minimum context it needs, such as a player ID or display name, the language, and the game records relevant to the request. We do not send your email address, password, or payment details to AI providers.
+
+- **Community moderation (OpenAI):** chat messages, display names, profile text, books, letters, posts, artwork, and reports you send or publish in community features are checked for spam, scams, harassment, hate speech, sexual content, violence, and other content prohibited by the TycoonX Terms and Community Standards.
+- **Support Center (OpenAI):** your ticket messages and attachments, and the account and game records needed to answer the question, are used to draft or send replies from the TycoonX AI and to prepare cases for staff.
+- **In-game assistant (OpenAI):** the questions you ask the assistant and the game information needed to answer them.
+- **Translation (OpenAI, Google Gemini, DeepL, and OpenRouter as a routing service for these models):** the text you ask TycoonX to translate. A translation request may be sent to more than one of these providers so the fastest answer can be used.
+- **In-game news and events (OpenAI):** public chat messages, public posts, display names, and public game activity are used to write in-game news issues and to help judge event entries. News issues can mention display names and quote public messages.
+- **Role applications (OpenAI):** your answers in the AI interview when you apply for a community role.
+
+Replies from the TycoonX AI in the Support Center, answers from the in-game assistant, and in-game news issues are generated by AI.
+
+We use these providers' business API services. Under those terms the providers process the data on our behalf, may not use it to train their models, and may keep it only for a limited period for abuse monitoring or as required by law. The providers may process the data in the United States; see section 7.
+
+We rely on performance of the contract for features you use on request (translation, the assistant, and support) and on our legitimate interests for moderation, safety, and in-game news. Moderation of community features is a condition of using them; translation and the assistant are optional. You can object to processing based on legitimate interests as described in section 9.
+
+AI results can automatically hide, hold, or archive individual pieces of content. Account restrictions and bans, court and officer rulings, and refund or compensation decisions are not made by AI alone. See section 13.
+
+### Advertising providers
+TycoonX shows optional rewarded ads, for example when you choose to watch an ad to receive energy. Ads are shown only when you choose to watch one. We use **Google AdMob** (Google Ireland Limited in the EEA and Switzerland, Google LLC elsewhere) to deliver these ads. Google receives the advertising data described in section 1.8 and acts as an independent controller for its own advertising processing under its own privacy policy (https://policies.google.com/privacy).
+
+In the EEA, the United Kingdom, and Switzerland, TycoonX shows Google's consent message before any ad is requested. Ads are personalised only if you agree. If you do not agree, Google may show non-personalised or limited ads, which still use device and technical data to deliver ads, limit how often an ad is shown, prevent fraud, and measure performance.
+
+On iOS, your advertising identifier is used only if you allow tracking in Apple's tracking prompt.
+
+You can change your choice at any time:
+- in TycoonX under **Profile → Privacy options** (where this option is shown for your region);
+- on iOS under **Settings → Privacy & Security → Tracking**;
+- on Android under **Settings → Privacy → Ads** (reset or delete your Advertising ID).
+
+Withdrawing consent does not affect processing that happened before you withdrew it. Rewarded ads are optional, and declining personalised ads does not remove the option to watch ads.
 
 ### Platform and payment partners
 Apple, Google, Xsolla, or other authorized payment or platform providers where needed to validate purchases, restores, entitlement status, refunds, revocations, fraud, disputes, taxes, or compliance with their rules.
@@ -158,6 +199,8 @@ TycoonX and some service providers may process information in countries outside 
 
 Where the GDPR or similar transfer restrictions apply, we use an appropriate legal transfer mechanism where required, such as an adequacy decision, Standard Contractual Clauses, or another legally recognized safeguard. International transfers are not based merely on a statement that use of TycoonX equals consent.
 
+This includes the AI and advertising providers described in section 5, which may process data in the United States. For these transfers we rely on the EU-U.S. Data Privacy Framework where the provider is certified under it, and otherwise on Standard Contractual Clauses.
+
 Where applicable law gives you a right to information about safeguards used for an international transfer, you may contact TycoonX Support to request further information or an available copy of the relevant safeguards, subject to lawful redactions and third-party confidentiality requirements.
 
 ## 8. Data Retention
@@ -170,6 +213,7 @@ Retention may differ by data category. For example:
 - purchase, refund, entitlement, restore, transaction, accounting, and tax records may be retained for legally required, contract-performance, fraud-prevention, or dispute-related periods;
 - security, anti-fraud, transfer/RMT investigation, exploit, moderation, and audit records may be retained for a reasonable period necessary to protect the Service, detect repeat abuse, investigate incidents, handle appeals or disputes, or establish or defend claims;
 - private communications are not retained indefinitely merely because they were once reviewed for moderation or an economy-integrity investigation; any longer retention must have a separate lawful need such as an active dispute, safety or fraud investigation, legal claim, or legal obligation;
+- AI providers keep request data only for the limited period allowed under their business API terms, usually for abuse monitoring, unless law requires longer; results we store (such as moderation flags, support replies, or translations) follow the retention rules for the related content;
 - backup copies may remain for a limited backup lifecycle before deletion or overwrite;
 - anonymized or genuinely aggregated data may be retained where it no longer identifies a person.
 
@@ -226,6 +270,8 @@ You are responsible for protecting your own account credentials and devices. Thi
 ## 13. Automated Security and Moderation
 
 TycoonX may use automated rules, signals, or systems to identify suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, prohibited wealth-transfer patterns, unauthorized real-money trading, account compromise, or other conduct that may threaten users or the Service.
+
+Community content is also checked by AI moderation (see section 5). An AI result can automatically hide, hold, or archive a message, post, book, letter, or artwork. If you think content was removed by mistake, you can contact TycoonX Support or use the in-app appeal or report review, and a person will review it.
 
 Automated signals may lead to review, temporary restrictions, moderation, or investigation. They are not intended to make a high price, shared network, friendship, company relationship, or other single indicator conclusive proof of wrongdoing.
 

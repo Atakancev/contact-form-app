@@ -22,13 +22,13 @@ const sections = [
   {
     title: 'Why We Process Information',
     body: [
-      'We process information to create and secure accounts, operate and synchronize TycoonX, deliver and restore valid purchases, prevent duplicate delivery and fraud, detect cheating or exploits, investigate incidents, correct invalid game state, provide support, moderate community features, enforce the Terms and Community Standards, diagnose technical problems, improve the Service, send operational/legal notices, and comply with legal obligations.',
+      'We process information to create and secure accounts, operate and synchronize TycoonX, deliver and restore valid purchases, prevent duplicate delivery and fraud, detect cheating or exploits, investigate incidents, correct invalid game state, provide support, moderate community features, enforce the Terms and Community Standards, diagnose technical problems, improve the Service, send operational/legal notices, and comply with legal obligations. We also use AI services to moderate community content, answer support requests, power the in-game assistant, translate text on request and write in-game news, and we show optional rewarded ads.',
     ],
   },
   {
     title: 'Legal Bases',
     body: [
-      'Where the GDPR or similar law applies, we rely on the legal basis appropriate to the specific processing: performance of a contract for gameplay, account access, purchase delivery and support; legitimate interests for security, anti-fraud, game integrity, diagnostics, proportionate community moderation and legal defense where those interests are not overridden; legal obligations for required recordkeeping and authority requests; and consent where the law requires it for optional processing.',
+      'Where the GDPR or similar law applies, we rely on the legal basis appropriate to the specific processing: performance of a contract for gameplay, account access, purchase delivery and support; legitimate interests for security, anti-fraud, game integrity, diagnostics, proportionate community moderation and legal defense where those interests are not overridden; legal obligations for required recordkeeping and authority requests; and consent where the law requires it for optional processing, such as personalised advertising and storing or reading information on your device for advertising where Section 25 of the German TDDDG or similar ePrivacy rules require consent.',
       'Merely using TycoonX is not treated as consent to processing that legally requires consent. Where consent is required, we ask for it separately and it can be withdrawn for future processing.',
     ],
   },
@@ -45,7 +45,32 @@ const sections = [
       'We do not sell personal data. We may share only what is reasonably necessary with service providers supporting hosting, databases, authentication, storage, analytics, diagnostics, moderation, communications, notifications or security; platform/payment partners such as Apple, Google, Xsolla or other authorized providers for purchase validation, restoration, refunds, revocations, fraud and disputes; other players where you intentionally use public/social game features; authorities where legally required; and parties involved in a lawful business transfer.',
       'Apple, Google, Xsolla, banks, card networks, or other payment participants may act as independent controllers for parts of their own payment, fraud, tax, account, or platform processing. Their own privacy notices and legal obligations apply to that independent processing. TycoonX currently uses infrastructure such as Supabase for parts of its backend, and service providers are subject to applicable contractual and legal safeguards.',
       'Where platform rules require it, third parties with whom CK-Labs shares user data must provide the same or an equivalent level of protection for the data they receive from CK-Labs as described in this Policy and required by the applicable platform rules.',
-      'Third-party AI services are not exempt from these rules. If TycoonX uses a third-party AI service in a way that involves sharing personal data, CK-Labs will disclose that sharing and obtain explicit permission before transmitting or sharing the data where applicable platform rules or law require it. Any such provider must be limited to authorized purposes and appropriate privacy and security safeguards.',
+      "Third-party AI services are not exempt from these rules. The AI services TycoonX uses, and the data they receive, are described in the AI Services section below.",
+    ],
+  },
+  {
+    title: 'AI Services',
+    body: [
+      "TycoonX uses third-party AI services for the features below. When a feature runs, we send the provider the text or image it needs and the minimum context it needs, such as a player ID or display name, the language, and the game records relevant to the request. We do not send your email address, password or payment details to AI providers.",
+      "Community moderation (OpenAI): chat messages, display names, profile text, books, letters, posts, artwork and reports you send or publish are checked for spam, scams, harassment, hate speech, sexual content, violence and other content prohibited by the Terms and Community Standards.",
+      "Support Center (OpenAI): your ticket messages and attachments, and the account and game records needed to answer the question, are used to draft or send replies from the TycoonX AI and to prepare cases for staff.",
+      "In-game assistant (OpenAI): the questions you ask the assistant and the game information needed to answer them.",
+      "Translation (OpenAI, Google Gemini, DeepL, and OpenRouter as a routing service for these models): the text you ask TycoonX to translate. A request may be sent to more than one of these providers so the fastest answer can be used.",
+      "In-game news and events (OpenAI): public chat messages, public posts, display names and public game activity are used to write in-game news issues and to help judge event entries. News issues can mention display names and quote public messages.",
+      "Role applications (OpenAI): your answers in the AI interview when you apply for a community role.",
+      "Replies from the TycoonX AI in the Support Center, answers from the in-game assistant, and in-game news issues are generated by AI.",
+      "We use these providers' business API services. Under those terms the providers process the data on our behalf, may not use it to train their models, and may keep it only for a limited period for abuse monitoring or as required by law. The providers may process the data in the United States.",
+      "We rely on performance of the contract for features you use on request (translation, the assistant and support) and on our legitimate interests for moderation, safety and in-game news. Moderation is a condition of using community features; translation and the assistant are optional. You can object to processing based on legitimate interests.",
+      "AI results can automatically hide, hold or archive individual pieces of content. Account restrictions and bans, court and officer rulings, and refund or compensation decisions are not made by AI alone. If you think content was removed by mistake, contact TycoonX Support or use the in-app appeal, and a person will review it.",
+    ],
+  },
+  {
+    title: 'Advertising',
+    body: [
+      "TycoonX shows optional rewarded ads, for example when you choose to watch an ad to receive energy. Ads are shown only when you choose to watch one. We use Google AdMob (Google Ireland Limited in the EEA and Switzerland, Google LLC elsewhere), which acts as an independent controller for its own advertising processing under the Google Privacy Policy.",
+      "When an ad is requested, Google may receive your IP address, device type, operating system, app version, language, approximate location derived from the IP address, ad requests, impressions, clicks, completed views and reward events, your consent choices, and the device advertising identifier (IDFA on iOS, Advertising ID on Android) where your settings and choices allow it.",
+      "In the EEA, the United Kingdom and Switzerland, TycoonX shows Google's consent message before any ad is requested. Ads are personalised only if you agree. If you do not agree, Google may show non-personalised or limited ads, which still use device and technical data to deliver ads, limit how often an ad is shown, prevent fraud and measure performance. On iOS, your advertising identifier is used only if you allow tracking in Apple's tracking prompt.",
+      "You can change your choice at any time in TycoonX under Profile, Privacy options (where shown for your region), on iOS under Settings, Privacy & Security, Tracking, and on Android under Settings, Privacy, Ads. Withdrawing consent does not affect earlier processing. Declining personalised ads does not remove the option to watch rewarded ads.",
     ],
   },
   {
@@ -59,7 +84,7 @@ const sections = [
   {
     title: 'International Transfers',
     body: [
-      'TycoonX and some providers may process information outside your country of residence. Where the GDPR or similar transfer restrictions apply, we use an appropriate legal transfer mechanism where required, such as an adequacy decision, Standard Contractual Clauses, or another recognized safeguard. International transfers are not based merely on a statement that use of TycoonX equals consent.',
+      'TycoonX and some providers may process information outside your country of residence. Where the GDPR or similar transfer restrictions apply, we use an appropriate legal transfer mechanism where required, such as an adequacy decision, Standard Contractual Clauses, or another recognized safeguard. International transfers are not based merely on a statement that use of TycoonX equals consent. This includes the AI and advertising providers described above, which may process data in the United States; for these transfers we rely on the EU-U.S. Data Privacy Framework where the provider is certified under it, and otherwise on Standard Contractual Clauses.',
       'Where applicable law gives you a right to information about the safeguards used for an international transfer, you may contact TycoonX Support to request further information or an available copy of the relevant safeguards, subject to lawful redactions and third-party confidentiality requirements.',
     ],
   },
@@ -67,7 +92,7 @@ const sections = [
     title: 'Data Retention',
     body: [
       'We keep personal data only for as long as reasonably necessary for its purpose and for additional periods required or permitted by law. Active account/game data may be retained while the account is active; support records for reasonable follow-up and dispute periods; purchase, refund, entitlement, restore, accounting and tax records for legally required, contract-performance, fraud-prevention, or dispute-related periods; and security, anti-fraud, exploit, moderation and audit records for a reasonable period needed to protect the Service, investigate incidents or defend claims.',
-      'Private communications are not retained indefinitely merely because they were once reviewed for moderation. Any longer retention must have a separate lawful need such as an active dispute, safety investigation, legal claim, or legal obligation. Backups may remain for a limited backup lifecycle before deletion or overwrite. Anonymized or genuinely aggregated data may be retained where it no longer identifies a person.',
+      'Private communications are not retained indefinitely merely because they were once reviewed for moderation. Any longer retention must have a separate lawful need such as an active dispute, safety investigation, legal claim, or legal obligation. Backups may remain for a limited backup lifecycle before deletion or overwrite. Anonymized or genuinely aggregated data may be retained where it no longer identifies a person. AI providers keep request data only for the limited period allowed under their business API terms, usually for abuse monitoring, unless law requires longer.',
     ],
   },
   {
@@ -102,7 +127,7 @@ const sections = [
   {
     title: 'Automated Security and Moderation',
     body: [
-      'TycoonX may use automated rules, signals, or systems to identify suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, or other conduct that may threaten users or the Service. Automated signals may lead to review, temporary restrictions, moderation, or investigation.',
+      'TycoonX may use automated rules, signals, or systems to identify suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, or other conduct that may threaten users or the Service. Automated signals may lead to review, temporary restrictions, moderation, or investigation. Community content is also checked by AI moderation as described in the AI Services section.',
       'Where applicable law restricts solely automated decisions that produce legal or similarly significant effects, CK-Labs will apply the required safeguards, including human involvement or review where the law requires it. Rights concerning such decisions remain unaffected.',
     ],
   },
@@ -131,7 +156,7 @@ export default function TycoonXPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated September 6, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 2, 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             This Privacy Policy explains how Atakan Cevik, trading as CK-Labs and operating TycoonX, processes personal data when you use the TycoonX mobile or web applications, websites, support services, community features, and related online services.
           </p>
