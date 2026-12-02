@@ -4,7 +4,7 @@ const sections = [
   {
     title: 'Information We Process',
     body: [
-      'Account and profile data such as supported sign-in identifiers, email address, display name, avatar, language, time zone, settings, and account lifecycle events.',
+      'Account and profile data such as supported sign-in identifiers, email address, display name, avatar, language, time zone, settings, your date of birth if you enter it, and account lifecycle events.',
       'Gameplay and economy data needed to operate the persistent TycoonX world, including progression, inventory, virtual currency and Diamond balances, companies, production, market activity, housing, jobs, contracts, loans, stocks, transactions, and VIP entitlement state.',
       'Purchase and entitlement data such as payment platform, product identifier, transaction identifiers, signed transaction or receipt information, purchase/activation/expiry status, refund/revocation/chargeback status, and delivery, restore, migration, or correction history. We generally do not receive your full payment-card number from platform stores or payment processors.',
       'Security and fraud data such as login/session records, IP address, device/platform information made available to the Service, app version, diagnostics, suspicious access patterns, invalid purchase validations, exploit indicators, anti-abuse signals, and moderation/security logs.',
@@ -62,6 +62,7 @@ const sections = [
       "We use these providers' business API services. Under those terms the providers process the data on our behalf, may not use it to train their models, and may keep it only for a limited period for abuse monitoring or as required by law. The providers may process the data in the United States.",
       "We rely on performance of the contract for features you use on request (translation, the assistant and support) and on our legitimate interests for moderation, safety and in-game news. Moderation is a condition of using community features; translation and the assistant are optional. You can object to processing based on legitimate interests.",
       "AI results can automatically hide, hold or archive individual pieces of content. Account restrictions and bans, court and officer rulings, and refund or compensation decisions are not made by AI alone. If you think content was removed by mistake, contact TycoonX Support or use the in-app appeal, and a person will review it.",
+      "Before you first use a feature that sends your content to an AI service, TycoonX explains this and asks you to allow it. If you do not allow it, the game keeps working, but features that need these checks (such as chat, posts, artwork, books, letters, translation and the assistant) stay off until you allow them. You can change this at any time under Profile → AI safety checks. This choice controls whether you use these features; for the processing itself we rely on the legal bases described here.",
     ],
   },
   {
@@ -69,8 +70,8 @@ const sections = [
     body: [
       "TycoonX shows optional rewarded ads, for example when you choose to watch an ad to receive energy. Ads are shown only when you choose to watch one. We use Google AdMob (Google Ireland Limited in the EEA and Switzerland, Google LLC elsewhere), which acts as an independent controller for its own advertising processing under the Google Privacy Policy.",
       "When an ad is requested, Google may receive your IP address, device type, operating system, app version, language, approximate location derived from the IP address, ad requests, impressions, clicks, completed views and reward events, your consent choices, and the device advertising identifier (IDFA on iOS, Advertising ID on Android) where your settings and choices allow it.",
-      "In the EEA, the United Kingdom and Switzerland, TycoonX shows Google's consent message before any ad is requested. Ads are personalised only if you agree. If you do not agree, Google may show non-personalised or limited ads, which still use device and technical data to deliver ads, limit how often an ad is shown, prevent fraud and measure performance. On iOS, your advertising identifier is used only if you allow tracking in Apple's tracking prompt.",
-      "You can change your choice at any time in TycoonX under Profile, Privacy options (where shown for your region), on iOS under Settings, Privacy & Security, Tracking, and on Android under Settings, Privacy, Ads. Withdrawing consent does not affect earlier processing. Declining personalised ads does not remove the option to watch rewarded ads.",
+      "In the EEA, the United Kingdom and Switzerland, TycoonX shows Google's consent message before any ad is requested. Ads are personalised only if you agree. If you do not agree, Google may show non-personalised or limited ads, which still use device and technical data to deliver ads, limit how often an ad is shown, prevent fraud and measure performance. On iOS, your advertising identifier is used only if you allow tracking in Apple's tracking prompt. If you told us you are under 16, TycoonX requests only non-personalised ads suitable for teens, does not show Apple's tracking prompt and does not offer the option to watch an ad for energy.",
+      "You can change your choice at any time in TycoonX under Profile, Ad privacy choices (where shown for your region), on iOS under Settings, Privacy & Security, Tracking, and on Android under Settings, Privacy, Ads. Withdrawing consent does not affect earlier processing. Declining personalised ads does not remove the option to watch rewarded ads. If you do not give the consent Google needs to show any ad, TycoonX does not offer the option to watch an ad for energy. You can still get energy in other ways.",
     ],
   },
   {
@@ -115,6 +116,7 @@ const sections = [
     body: [
       'TycoonX is not directed to children below the minimum age permitted for independent use in the user’s jurisdiction. Where parental consent is legally required, the Service should not be used without the required authorization. If we learn that personal data was collected from a child in circumstances that do not satisfy applicable law, we may restrict the account and delete information as required.',
       'CK-Labs may process limited age, age-range, parental-authorization, or platform age-control information where reasonably necessary to comply with law, apply age-appropriate social-feature restrictions, satisfy App Store or Google Play requirements, or protect minors. TycoonX may restrict or disable community features for certain age groups even where the underlying game remains available.',
+      "If you enter your date of birth, we use it to apply age rules: players under 13 cannot use TycoonX, and for players under 16 we turn off personalised ads and the advertising tracking prompt. You choose whether other players can see your age. AI moderation of community content is based on our legitimate interests in keeping the community safe (section 3) for all players, including players under 16; it does not depend on a minor's consent.",
     ],
   },
   {
@@ -129,6 +131,7 @@ const sections = [
     body: [
       'TycoonX may use automated rules, signals, or systems to identify suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, or other conduct that may threaten users or the Service. Automated signals may lead to review, temporary restrictions, moderation, or investigation. Community content is also checked by AI moderation as described in the AI Services section.',
       'Where applicable law restricts solely automated decisions that produce legal or similarly significant effects, CK-Labs will apply the required safeguards, including human involvement or review where the law requires it. Rights concerning such decisions remain unaffected.',
+      "If an automated rule restricts or bans your account, for example because of suspected multiple accounts, you can contact TycoonX Support to have a person review the decision, explain your side and contest it.",
     ],
   },
   {

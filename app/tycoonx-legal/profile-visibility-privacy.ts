@@ -8,6 +8,7 @@ const copy = {
     body: [
       "When other players open your TycoonX profile, they can see information such as your display name, avatar, level, VIP status, in-game money, net worth, Diamond balance, and how recently you logged in. These details help players recognize accounts and see each other’s progress and status in the game.",
       "A Diamond balance shows how many Diamonds are in the account. Other players do not see which Diamonds were earned or purchased, your purchase history, or your payment details on your profile.",
+      "You can hide your in-game money, net worth, Diamond balance, last online time and local time from other players under Profile → What other players can see. Hidden details stay visible to you and to TycoonX staff where needed for support, moderation and security. These settings control what the TycoonX app shows to other players; older app versions may still show these details until they are updated.",
     ],
   },
   ru: {

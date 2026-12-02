@@ -12,6 +12,7 @@ This Policy explains what information we process, why we process it, how long we
 We may process:
 - account identifiers and authentication information provided by you or supported sign-in providers;
 - email address, display name, avatar, language, time zone, and account settings;
+- your date of birth if you enter it, and whether you chose to show your age on your profile;
 - account creation, login, logout, recovery, suspension, and deletion events.
 
 ### 1.2 Gameplay and Economy Data
@@ -149,6 +150,8 @@ We rely on performance of the contract for features you use on request (translat
 
 AI results can automatically hide, hold, or archive individual pieces of content. Account restrictions and bans, court and officer rulings, and refund or compensation decisions are not made by AI alone. See section 13.
 
+Before you first use a feature that sends your content to an AI service, TycoonX explains this and asks you to allow it. If you do not allow it, the game keeps working, but features that need these checks (such as chat, posts, artwork, books, letters, translation and the assistant) stay off until you allow them. You can change this at any time under Profile → AI safety checks. This choice controls whether you use these features; for the processing itself we rely on the legal bases described here.
+
 ### Advertising providers
 TycoonX shows optional rewarded ads, for example when you choose to watch an ad to receive energy. Ads are shown only when you choose to watch one. We use **Google AdMob** (Google Ireland Limited in the EEA and Switzerland, Google LLC elsewhere) to deliver these ads. Google receives the advertising data described in section 1.8 and acts as an independent controller for its own advertising processing under its own privacy policy (https://policies.google.com/privacy).
 
@@ -156,12 +159,14 @@ In the EEA, the United Kingdom, and Switzerland, TycoonX shows Google's consent 
 
 On iOS, your advertising identifier is used only if you allow tracking in Apple's tracking prompt.
 
+If you told us you are under 16, TycoonX requests only non-personalised ads suitable for teens, does not show Apple's tracking prompt and does not offer the option to watch an ad for energy.
+
 You can change your choice at any time:
-- in TycoonX under **Profile → Privacy options** (where this option is shown for your region);
+- in TycoonX under **Profile → Ad privacy choices** (where this option is shown for your region);
 - on iOS under **Settings → Privacy & Security → Tracking**;
 - on Android under **Settings → Privacy → Ads** (reset or delete your Advertising ID).
 
-Withdrawing consent does not affect processing that happened before you withdrew it. Rewarded ads are optional, and declining personalised ads does not remove the option to watch ads.
+Withdrawing consent does not affect processing that happened before you withdrew it. Rewarded ads are optional, and declining personalised ads does not remove the option to watch ads. If you do not give the consent Google needs to show any ad, TycoonX does not offer the option to watch an ad for energy. You can still get energy in other ways.
 
 ### Platform and payment partners
 Apple, Google, Xsolla, or other authorized payment or platform providers where needed to validate purchases, restores, entitlement status, refunds, revocations, fraud, disputes, taxes, or compliance with their rules.
@@ -192,6 +197,8 @@ A high-value transaction, unusual price, friendship, company membership, shared 
 When other players open your TycoonX profile, they can see information such as your display name, avatar, level, VIP status, in-game money, net worth, Diamond balance, and how recently you logged in. These details help players recognize accounts and see each other’s progress and status in the game.
 
 A Diamond balance shows how many Diamonds are in the account. Other players do not see which Diamonds were earned or purchased, your purchase history, or your payment details on your profile.
+
+You can hide your in-game money, net worth, Diamond balance, last online time and local time from other players under **Profile → What other players can see**. Hidden details stay visible to you and to TycoonX staff where needed for support, moderation and security. These settings control what the TycoonX app shows to other players; older app versions may still show these details until they are updated.
 
 ## 7. International Transfers
 
@@ -255,6 +262,8 @@ TycoonX is not directed to children below the minimum age permitted for independ
 
 CK-Labs may process limited age, age-range, parental-authorization, or platform age-control information where reasonably necessary to comply with law, apply age-appropriate social-feature restrictions, satisfy App Store or Google Play requirements, or protect minors. TycoonX may restrict or disable community features for certain age groups even where the underlying game remains available.
 
+If you enter your date of birth, we use it to apply age rules: players under 13 cannot use TycoonX, and for players under 16 we turn off personalised ads and the advertising tracking prompt. You choose whether other players can see your age. AI moderation of community content is based on our legitimate interests in keeping the community safe (section 3) for all players, including players under 16; it does not depend on a minor's consent.
+
 If we learn that personal data was collected from a child in circumstances that do not satisfy applicable law, we may restrict the account and delete the information as required.
 
 Parents or guardians who believe a child has provided personal data unlawfully should contact TycoonX Support.
@@ -276,6 +285,8 @@ Community content is also checked by AI moderation (see section 5). An AI result
 Automated signals may lead to review, temporary restrictions, moderation, or investigation. They are not intended to make a high price, shared network, friendship, company relationship, or other single indicator conclusive proof of wrongdoing.
 
 Where applicable law restricts solely automated decisions that produce legal or similarly significant effects, CK-Labs will apply the required safeguards, including human involvement or review, the ability to express your point of view, or to contest the decision where the law requires those safeguards.
+
+If an automated rule restricts or bans your account, for example because of suspected multiple accounts, you can contact TycoonX Support to have a person review the decision, explain your side and contest it.
 
 ## 14. Third-Party Links and Services
 
