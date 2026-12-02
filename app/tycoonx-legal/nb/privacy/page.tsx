@@ -4,7 +4,7 @@ const sections = [
   {
     title: "Opplysninger vi behandler",
     body: [
-      "Konto- og profilopplysninger, som støttede innloggingsidentifikatorer, e-postadresse, visningsnavn, avatar, språk, tidssone, innstillinger og hendelser knyttet til kontoens livssyklus.",
+      "Konto- og profilopplysninger, som støttede innloggingsidentifikatorer, e-postadresse, visningsnavn, avatar, språk, tidssone, innstillinger, fødselsdatoen din hvis du oppgir den, og hendelser knyttet til kontoens livssyklus.",
       "Spill- og økonomidata som er nødvendige for å drive den vedvarende TycoonX-verdenen, blant annet progresjon, beholdning, virtuelle valutaer og Diamond-saldoer, selskaper, produksjon, markedsaktivitet, boliger, jobber, kontrakter, lån, aksjer, transaksjoner og status for VIP-rettigheter.",
       "Kjøps- og rettighetsdata, som betalingsplattform, produkt-ID, transaksjonsidentifikatorer, signert transaksjons- eller kvitteringsinformasjon, status for kjøp, aktivering og utløp, refusjon, tilbakekalling eller chargeback, samt historikk for levering, gjenoppretting, migrering eller korrigering. Vi mottar normalt ikke hele betalingskortnummeret ditt fra plattformbutikker eller betalingsleverandører.",
       "Sikkerhets- og svindeldata, som innloggings- og øktlogger, IP-adresse, enhets- og plattforminformasjon som gjøres tilgjengelig for tjenesten, appversjon, diagnostikk, mistenkelige tilgangsmønstre, ugyldige kjøpsvalideringer, indikatorer på utnyttelse av feil eller sårbarheter, signaler mot misbruk samt modererings- og sikkerhetslogger.",
@@ -62,6 +62,7 @@ const sections = [
       "Vi bruker leverandørenes forretnings-API-tjenester. Etter disse vilkårene behandler leverandørene opplysningene på våre vegne, har ikke lov til å bruke dem til å trene modellene sine, og kan bare lagre dem i en begrenset periode for overvåking av misbruk eller når loven krever det. Leverandørene kan behandle opplysningene i USA.",
       "Vi bygger på avtaleoppfyllelse for funksjoner du bruker etter forespørsel (oversettelse, assistenten og support) og på våre berettigede interesser for moderering, sikkerhet og nyheter i spillet. Moderering er en forutsetning for å bruke fellesskapsfunksjonene; oversettelse og assistenten er valgfrie. Du kan protestere mot behandling som bygger på berettigede interesser.",
       "AI-resultater kan automatisk skjule, holde tilbake eller arkivere enkeltstående innhold. Kontobegrensninger og utestengelser, avgjørelser fra domstol og offiserer og beslutninger om refusjon eller kompensasjon tas ikke av AI alene. Hvis du mener innhold er fjernet ved en feil, kan du kontakte TycoonX Support eller bruke klagefunksjonen i appen, og en person vil gjennomgå saken.",
+      "Før du for første gang bruker en funksjon som sender innholdet ditt til en AI-tjeneste, forklarer TycoonX dette og ber deg om å tillate det. Hvis du ikke tillater det, fungerer spillet fortsatt, men funksjoner som trenger disse kontrollene (som chat, innlegg, kunstverk, bøker, brev, oversettelse og assistenten), forblir slått av til du tillater dem. Du kan endre dette når som helst under Profil → AI-sikkerhetssjekker. Dette valget styrer om du bruker disse funksjonene; for selve behandlingen bygger vi på rettsgrunnlagene som er beskrevet her.",
     ],
   },
   {
@@ -69,8 +70,8 @@ const sections = [
     body: [
       "TycoonX viser valgfri belønningsreklame, for eksempel når du velger å se en annonse for å få energi. Annonser vises bare når du selv velger å se en. Vi bruker Google AdMob (Google Ireland Limited i EØS og Sveits, Google LLC ellers), som opptrer som selvstendig behandlingsansvarlig for sin egen annonsebehandling etter Googles personvernerklæring.",
       "Når en annonse forespørres, kan Google motta IP-adressen din, enhetstype, operativsystem, appversjon, språk, omtrentlig plassering utledet fra IP-adressen, annonseforespørsler, visninger, klikk, fullførte visninger og belønningshendelser, samtykkevalgene dine og enhetens annonseidentifikator (IDFA på iOS, annonse-ID på Android) når innstillingene og valgene dine tillater det.",
-      "I EØS, Storbritannia og Sveits viser TycoonX Googles samtykkemelding før noen annonse forespørres. Annonser personaliseres bare hvis du samtykker. Hvis du ikke samtykker, kan Google vise ikke-personaliserte eller begrensede annonser, som fortsatt bruker enhets- og tekniske data til å levere annonser, begrense hvor ofte en annonse vises, forhindre svindel og måle ytelse. På iOS brukes annonseidentifikatoren din bare hvis du tillater sporing i Apples sporingsforespørsel.",
-      "Du kan endre valget når som helst i TycoonX under Profil, Personvernvalg (der det vises for din region), på iOS under Innstillinger, Personvern og sikkerhet, Sporing, og på Android under Innstillinger, Personvern, Annonser. Å trekke tilbake samtykke påvirker ikke tidligere behandling. Å avslå personaliserte annonser fjerner ikke muligheten til å se belønningsannonser.",
+      "I EØS, Storbritannia og Sveits viser TycoonX Googles samtykkemelding før noen annonse forespørres. Annonser personaliseres bare hvis du samtykker. Hvis du ikke samtykker, kan Google vise ikke-personaliserte eller begrensede annonser, som fortsatt bruker enhets- og tekniske data til å levere annonser, begrense hvor ofte en annonse vises, forhindre svindel og måle ytelse. På iOS brukes annonseidentifikatoren din bare hvis du tillater sporing i Apples sporingsforespørsel. Hvis du har oppgitt at du er under 16 år, ber TycoonX bare om ikke-personaliserte annonser som passer for ungdom, viser ikke Apples sporingsforespørsel og tilbyr ikke muligheten til å se en annonse for å få energi.",
+      "Du kan endre valget når som helst i TycoonX under Profil, Personvern for annonser (der det vises for din region), på iOS under Innstillinger, Personvern og sikkerhet, Sporing, og på Android under Innstillinger, Personvern, Annonser. Å trekke tilbake samtykke påvirker ikke tidligere behandling. Å avslå personaliserte annonser fjerner ikke muligheten til å se belønningsannonser. Hvis du ikke gir samtykket Google trenger for å vise annonser i det hele tatt, tilbyr ikke TycoonX muligheten til å se en annonse for å få energi. Du kan fortsatt få energi på andre måter.",
     ],
   },
   {
@@ -115,6 +116,7 @@ const sections = [
     body: [
       "TycoonX er ikke rettet mot barn under minstealderen for selvstendig bruk i brukerens jurisdiksjon. Der foreldresamtykke er påkrevd, skal tjenesten ikke brukes uten nødvendig godkjenning. Hvis vi blir kjent med at personopplysninger er samlet inn fra et barn under forhold som ikke oppfyller gjeldende lov, kan vi begrense kontoen og slette opplysninger slik loven krever.",
       "CK-Labs kan behandle begrensede opplysninger om alder, aldersgruppe, foreldreautorisasjon eller plattformbaserte alderskontroller når det med rimelighet er nødvendig for å overholde loven, bruke alderstilpassede begrensninger på sosiale funksjoner, oppfylle App Store- eller Google Play-krav eller beskytte mindreårige. TycoonX kan begrense eller deaktivere fellesskapsfunksjoner for visse aldersgrupper selv om selve spillet fortsatt er tilgjengelig.",
+      "Hvis du oppgir fødselsdatoen din, bruker vi den til å anvende aldersregler: spillere under 13 år kan ikke bruke TycoonX, og for spillere under 16 år slår vi av personaliserte annonser og sporingsforespørselen for annonser. Du velger selv om andre spillere kan se alderen din. AI-moderering av fellesskapsinnhold bygger på våre berettigede interesser i å holde fellesskapet trygt for alle spillere, også spillere under 16 år; det avhenger ikke av samtykke fra en mindreårig.",
     ],
   },
   {
@@ -129,6 +131,7 @@ const sections = [
     body: [
       "TycoonX kan bruke automatiserte regler, signaler eller systemer for å identifisere mistenkelig aktivitet, spam, svindel, krenkende innhold, exploit-mønstre, ugyldige kjøp eller annen atferd som kan true brukere eller tjenesten. Automatiserte signaler kan føre til gjennomgang, midlertidige begrensninger, moderering eller etterforskning. Fellesskapsinnhold kontrolleres også av AI-moderering, som beskrevet i avsnittet AI-tjenester.",
       "Når gjeldende lov begrenser utelukkende automatiserte avgjørelser som har rettsvirkning eller tilsvarende betydelig virkning, vil CK-Labs bruke de sikkerhetstiltakene som kreves, blant annet menneskelig involvering eller gjennomgang der loven krever det. Rettigheter knyttet til slike avgjørelser berøres ikke.",
+      "Hvis en automatisert regel begrenser eller utestenger kontoen din, for eksempel på grunn av mistanke om flere kontoer, kan du kontakte TycoonX Support for å få avgjørelsen gjennomgått av en person, forklare din side av saken og bestride den.",
     ],
   },
   {

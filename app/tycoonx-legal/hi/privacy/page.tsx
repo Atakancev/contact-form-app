@@ -4,7 +4,7 @@ const sections = [
   {
     title: "हम कौन-सी जानकारी प्रोसेस करते हैं",
     body: [
-      "अकाउंट और प्रोफ़ाइल डेटा, जैसे supported sign-in identifiers, email address, display name, avatar, language, time zone, settings और account lifecycle events।",
+      "अकाउंट और प्रोफ़ाइल डेटा, जैसे supported sign-in identifiers, email address, display name, avatar, language, time zone, settings, आपकी date of birth (यदि आप इसे दर्ज करें) और profile पर अपनी age दिखाने का आपका choice, और account lifecycle events।",
       "TycoonX की persistent game world चलाने के लिए आवश्यक gameplay और economy data, जिसमें progression, inventory, virtual currency और Diamond balances, companies, production, market activity, housing, jobs, contracts, loans, stocks, transactions और VIP entitlement status शामिल हैं।",
       "Purchase और entitlement data, जैसे payment platform, product identifier, transaction identifiers, signed transaction या receipt information, purchase/activation/expiry status, refund/revocation/chargeback status और delivery, restore, migration या correction history। Platform stores या payment processors से हमें आम तौर पर आपका पूरा payment-card number नहीं मिलता।",
       "Security और fraud data, जैसे login/session records, IP address, Service को उपलब्ध device/platform information, app version, diagnostics, suspicious access patterns, invalid purchase validations, exploit indicators, anti-abuse signals और moderation/security logs।",
@@ -62,6 +62,7 @@ const sections = [
       "हम इन providers की business API services उपयोग करते हैं। उन terms के तहत providers data हमारी ओर से process करते हैं, उसे अपने models train करने के लिए उपयोग नहीं कर सकते, और उसे केवल सीमित अवधि के लिए abuse monitoring के लिए या कानून द्वारा आवश्यक होने पर रख सकते हैं। Providers data United States में process कर सकते हैं।",
       "जो features आप request पर उपयोग करते हैं (translation, assistant और support) उनके लिए हम contract के performance पर और moderation, safety तथा in-game news के लिए अपने legitimate interests पर निर्भर करते हैं। Moderation community features उपयोग करने की शर्त है; translation और assistant optional हैं। आप legitimate interests पर आधारित processing पर आपत्ति कर सकते हैं।",
       "AI results अलग-अलग content को अपने-आप hide, hold या archive कर सकते हैं। Account restrictions और bans, court और officer rulings, तथा refund या compensation decisions केवल AI द्वारा नहीं लिए जाते। यदि आपको लगता है कि content गलती से हटाया गया, तो TycoonX Support से संपर्क करें या in-app appeal उपयोग करें, और कोई व्यक्ति उसकी समीक्षा करेगा।",
+      "जब आप पहली बार ऐसा feature उपयोग करते हैं जो आपका content किसी AI service को भेजता है, उससे पहले TycoonX यह समझाता है और आपसे अनुमति माँगता है। यदि आप अनुमति नहीं देते, तो game चलता रहता है, लेकिन जिन features को इन checks की ज़रूरत है (जैसे chat, posts, artwork, books, letters, translation और assistant) वे तब तक बंद रहते हैं जब तक आप अनुमति नहीं देते। आप इसे कभी भी Profile, AI सुरक्षा जाँच में बदल सकते हैं। यह choice तय करता है कि आप ये features उपयोग करते हैं या नहीं; processing के लिए हम यहाँ बताए गए legal bases पर निर्भर करते हैं।",
     ],
   },
   {
@@ -69,8 +70,8 @@ const sections = [
     body: [
       "TycoonX optional rewarded ads दिखाता है, उदाहरण के लिए जब आप energy पाने के लिए ad देखना चुनते हैं। Ads केवल तभी दिखाए जाते हैं जब आप उन्हें देखना चुनें। हम Google AdMob (EEA और Switzerland में Google Ireland Limited, अन्यत्र Google LLC) उपयोग करते हैं, जो Google Privacy Policy के तहत अपनी advertising processing के लिए independent controller के रूप में कार्य करता है।",
       "Ad request होने पर Google को आपका IP address, device type, operating system, app version, भाषा, IP address से निकाली गई approximate location, ad requests, impressions, clicks, पूरे किए गए views और reward events, आपके consent choices, और जहाँ आपकी settings और choices अनुमति दें वहाँ device advertising identifier (iOS पर IDFA, Android पर Advertising ID) मिल सकते हैं।",
-      "EEA, United Kingdom और Switzerland में कोई भी ad request होने से पहले TycoonX Google का consent message दिखाता है। Ads केवल तभी personalised होते हैं जब आप सहमत हों। यदि आप सहमत नहीं हैं, तो Google non-personalised या limited ads दिखा सकता है, जो फिर भी ads देने, ad कितनी बार दिखे इसे सीमित करने, fraud रोकने और performance मापने के लिए device और technical data उपयोग करते हैं। iOS पर आपका advertising identifier केवल तभी उपयोग होता है जब आप Apple के tracking prompt में tracking की अनुमति दें।",
-      "आप अपना choice कभी भी TycoonX में Profile, Privacy options (जहाँ आपके region के लिए दिखाया गया हो) में, iOS पर Settings, Privacy & Security, Tracking में, और Android पर Settings, Privacy, Ads में बदल सकते हैं। Consent वापस लेने से पहले की गई processing प्रभावित नहीं होती। Personalised ads अस्वीकार करने से rewarded ads देखने का विकल्प समाप्त नहीं होता।",
+      "EEA, United Kingdom और Switzerland में कोई भी ad request होने से पहले TycoonX Google का consent message दिखाता है। Ads केवल तभी personalised होते हैं जब आप सहमत हों। यदि आप सहमत नहीं हैं, तो Google non-personalised या limited ads दिखा सकता है, जो फिर भी ads देने, ad कितनी बार दिखे इसे सीमित करने, fraud रोकने और performance मापने के लिए device और technical data उपयोग करते हैं। iOS पर आपका advertising identifier केवल तभी उपयोग होता है जब आप Apple के tracking prompt में tracking की अनुमति दें। यदि आपने हमें बताया है कि आपकी age 16 से कम है, तो TycoonX केवल teens के लिए उपयुक्त non-personalised ads request करता है, Apple का tracking prompt नहीं दिखाता और energy के लिए ad देखने का विकल्प नहीं देता।",
+      "आप अपना choice कभी भी TycoonX में Profile, विज्ञापन गोपनीयता विकल्प (जहाँ आपके region के लिए दिखाया गया हो) में, iOS पर Settings, Privacy & Security, Tracking में, और Android पर Settings, Privacy, Ads में बदल सकते हैं। Consent वापस लेने से पहले की गई processing प्रभावित नहीं होती। Personalised ads अस्वीकार करने से rewarded ads देखने का विकल्प समाप्त नहीं होता। यदि आप वह consent नहीं देते जिसकी Google को कोई भी ad दिखाने के लिए ज़रूरत है, तो TycoonX energy के लिए ad देखने का विकल्प नहीं देता। आप energy दूसरे तरीकों से अब भी पा सकते हैं।",
     ],
   },
   {
@@ -115,6 +116,7 @@ const sections = [
     body: [
       "TycoonX उस minimum age से कम बच्चों के लिए directed नहीं है जिस age पर user की jurisdiction independent use की अनुमति देती है। जहाँ parental consent legally required है, required authorization के बिना Service का उपयोग नहीं किया जाना चाहिए। यदि हमें पता चलता है कि child personal data ऐसी circumstances में collect हुआ जो applicable law पूरी नहीं करतीं, तो हम account restrict कर सकते हैं और information कानून के अनुसार delete कर सकते हैं।",
       "CK-Labs limited age, age-range, parental-authorization या platform age-control information को law compliance, age-appropriate social restrictions, App Store/Google Play requirements या minors की सुरक्षा के लिए reasonably necessary होने पर process कर सकता है। TycoonX कुछ age groups के लिए community features restrict या disable कर सकता है, भले underlying game उपलब्ध रहे।",
+      "यदि आप अपनी date of birth दर्ज करते हैं, तो हम इसे age rules लागू करने के लिए उपयोग करते हैं: 13 से कम age के players TycoonX उपयोग नहीं कर सकते, और 16 से कम age के players के लिए हम personalised ads और advertising tracking prompt बंद कर देते हैं। अन्य players आपकी age देख सकें या नहीं, यह आप चुनते हैं। Community content का AI moderation सभी players के लिए, 16 से कम age वालों सहित, community को सुरक्षित रखने के हमारे legitimate interests (कानूनी आधार section) पर आधारित है; यह किसी minor की consent पर निर्भर नहीं करता।",
     ],
   },
   {
@@ -129,6 +131,7 @@ const sections = [
     body: [
       "TycoonX suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases या users/Service को नुकसान पहुँचाने वाले conduct की पहचान के लिए automated rules, signals या systems उपयोग कर सकता है। Automated signals review, temporary restrictions, moderation या investigation शुरू कर सकते हैं। Community content की जाँच AI moderation से भी होती है, जैसा AI Services section में वर्णित है।",
       "जहाँ applicable law उन solely automated decisions को restrict करता है जो legal या similarly significant effects डालते हैं, CK-Labs required safeguards लागू करेगा, जिसमें law जहाँ माँगे वहाँ human involvement या review शामिल है। ऐसे decisions से जुड़े rights प्रभावित नहीं होते।",
+      "यदि कोई automated rule आपका account restrict या ban करता है, उदाहरण के लिए multiple accounts के संदेह के कारण, तो आप TycoonX Support से संपर्क कर सकते हैं ताकि कोई व्यक्ति decision की समीक्षा करे, आप अपनी बात रख सकें और decision को चुनौती दे सकें।",
     ],
   },
   {
