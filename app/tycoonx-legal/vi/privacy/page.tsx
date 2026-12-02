@@ -22,13 +22,13 @@ const sections = [
   {
     title: "Vì sao chúng tôi xử lý thông tin",
     body: [
-      "Chúng tôi xử lý thông tin để tạo và bảo vệ tài khoản, vận hành và đồng bộ TycoonX, giao và khôi phục giao dịch hợp lệ, ngăn giao trùng và gian lận, phát hiện gian lận trong game hoặc khai thác lỗ hổng, điều tra sự cố, sửa trạng thái game không hợp lệ, cung cấp hỗ trợ, kiểm duyệt tính năng cộng đồng, thực thi Điều khoản và Tiêu chuẩn Cộng đồng, chẩn đoán sự cố kỹ thuật, cải thiện Dịch vụ, gửi thông báo vận hành/pháp lý và tuân thủ nghĩa vụ pháp luật.",
+      "Chúng tôi xử lý thông tin để tạo và bảo vệ tài khoản, vận hành và đồng bộ TycoonX, giao và khôi phục giao dịch hợp lệ, ngăn giao trùng và gian lận, phát hiện gian lận trong game hoặc khai thác lỗ hổng, điều tra sự cố, sửa trạng thái game không hợp lệ, cung cấp hỗ trợ, kiểm duyệt tính năng cộng đồng, thực thi Điều khoản và Tiêu chuẩn Cộng đồng, chẩn đoán sự cố kỹ thuật, cải thiện Dịch vụ, gửi thông báo vận hành/pháp lý và tuân thủ nghĩa vụ pháp luật. Chúng tôi cũng sử dụng dịch vụ AI để kiểm duyệt nội dung cộng đồng, trả lời yêu cầu hỗ trợ, vận hành trợ lý trong game, dịch văn bản theo yêu cầu và viết tin tức trong game, đồng thời hiển thị quảng cáo có thưởng tùy chọn.",
     ],
   },
   {
     title: "Cơ sở pháp lý",
     body: [
-      "Khi GDPR hoặc luật tương tự áp dụng, chúng tôi dựa trên cơ sở pháp lý phù hợp với từng hoạt động xử lý: thực hiện hợp đồng đối với gameplay, truy cập tài khoản, giao quyền lợi mua hàng và hỗ trợ; lợi ích hợp pháp đối với bảo mật, chống gian lận, tính toàn vẹn của game, chẩn đoán, kiểm duyệt cộng đồng tương xứng và bảo vệ quyền pháp lý khi các lợi ích đó không bị quyền và lợi ích của bạn lấn át; nghĩa vụ pháp lý đối với lưu trữ hồ sơ bắt buộc và yêu cầu của cơ quan có thẩm quyền; và sự đồng ý khi pháp luật yêu cầu đối với hoạt động xử lý tùy chọn.",
+      "Khi GDPR hoặc luật tương tự áp dụng, chúng tôi dựa trên cơ sở pháp lý phù hợp với từng hoạt động xử lý: thực hiện hợp đồng đối với gameplay, truy cập tài khoản, giao quyền lợi mua hàng và hỗ trợ; lợi ích hợp pháp đối với bảo mật, chống gian lận, tính toàn vẹn của game, chẩn đoán, kiểm duyệt cộng đồng tương xứng và bảo vệ quyền pháp lý khi các lợi ích đó không bị quyền và lợi ích của bạn lấn át; nghĩa vụ pháp lý đối với lưu trữ hồ sơ bắt buộc và yêu cầu của cơ quan có thẩm quyền; và sự đồng ý khi pháp luật yêu cầu đối với hoạt động xử lý tùy chọn. Sự đồng ý này đặc biệt cần thiết đối với quảng cáo được cá nhân hóa và việc lưu trữ hoặc đọc thông tin trên thiết bị của bạn cho mục đích quảng cáo khi Điều 25 TDDDG của Đức hoặc quy tắc ePrivacy tương tự yêu cầu sự đồng ý.",
       "Chỉ việc sử dụng TycoonX không được coi là sự đồng ý đối với hoạt động xử lý mà pháp luật yêu cầu phải có sự đồng ý. Khi cần sự đồng ý, chúng tôi sẽ xin riêng và bạn có thể rút lại cho việc xử lý trong tương lai.",
     ],
   },
@@ -45,7 +45,32 @@ const sections = [
       "Chúng tôi không bán dữ liệu cá nhân. Chúng tôi chỉ có thể chia sẻ những gì hợp lý cần thiết với nhà cung cấp dịch vụ hỗ trợ hosting, cơ sở dữ liệu, xác thực, lưu trữ, phân tích, chẩn đoán, kiểm duyệt, liên lạc, thông báo hoặc bảo mật; với đối tác nền tảng/thanh toán như Apple, Google, Xsolla hoặc nhà cung cấp được ủy quyền khác để xác thực mua hàng, khôi phục, hoàn tiền, thu hồi, chống gian lận và xử lý tranh chấp; với người chơi khác khi bạn chủ động sử dụng tính năng công khai/xã hội; với cơ quan có thẩm quyền khi pháp luật yêu cầu; và với bên tham gia một giao dịch chuyển nhượng doanh nghiệp hợp pháp.",
       "Apple, Google, Xsolla, ngân hàng, mạng lưới thẻ hoặc bên tham gia thanh toán khác có thể là bên kiểm soát độc lập đối với một phần hoạt động xử lý thanh toán, chống gian lận, thuế, tài khoản hoặc nền tảng của riêng họ. Thông báo quyền riêng tư và nghĩa vụ pháp lý riêng của họ áp dụng cho hoạt động xử lý độc lập đó. TycoonX hiện sử dụng hạ tầng như Supabase cho một số phần backend, và các nhà cung cấp dịch vụ phải tuân theo các biện pháp bảo vệ hợp đồng và pháp lý áp dụng.",
       "Khi quy tắc nền tảng yêu cầu, bên thứ ba nhận dữ liệu người dùng do CK-Labs chia sẻ phải bảo vệ dữ liệu ở mức tương đương hoặc ngang bằng với mức nêu trong Chính sách này và mức mà quy tắc nền tảng áp dụng yêu cầu.",
-      "Dịch vụ AI của bên thứ ba không được miễn các quy tắc này. Nếu TycoonX sử dụng AI của bên thứ ba theo cách có chia sẻ dữ liệu cá nhân, CK-Labs sẽ công khai việc chia sẻ đó và xin sự cho phép rõ ràng trước khi truyền hoặc chia sẻ dữ liệu khi quy tắc nền tảng hoặc pháp luật áp dụng yêu cầu. Nhà cung cấp đó phải bị giới hạn ở mục đích được cho phép và áp dụng các biện pháp bảo mật, quyền riêng tư phù hợp.",
+      "Dịch vụ AI của bên thứ ba không được miễn các quy tắc này. Các dịch vụ AI mà TycoonX sử dụng và dữ liệu chúng nhận được được mô tả trong mục “Dịch vụ AI” bên dưới.",
+    ],
+  },
+  {
+    title: "Dịch vụ AI",
+    body: [
+      "TycoonX sử dụng dịch vụ AI của bên thứ ba cho các tính năng dưới đây. Khi một tính năng chạy, chúng tôi gửi cho nhà cung cấp văn bản hoặc hình ảnh mà tính năng đó cần cùng bối cảnh tối thiểu cần thiết, chẳng hạn ID người chơi hoặc tên hiển thị, ngôn ngữ và các bản ghi trong game liên quan đến yêu cầu. Chúng tôi không gửi địa chỉ email, mật khẩu hoặc thông tin thanh toán của bạn cho các nhà cung cấp AI.",
+      "Kiểm duyệt cộng đồng (OpenAI): tin nhắn trò chuyện, tên hiển thị, nội dung hồ sơ, sách, thư, bài đăng, tác phẩm nghệ thuật và báo cáo mà bạn gửi hoặc đăng công khai được kiểm tra để phát hiện spam, lừa đảo, quấy rối, ngôn từ thù ghét, nội dung tình dục, bạo lực và nội dung khác bị cấm theo Điều khoản và Tiêu chuẩn Cộng đồng.",
+      "Trung tâm Hỗ trợ (OpenAI): tin nhắn và tệp đính kèm trong phiếu hỗ trợ của bạn, cùng các bản ghi tài khoản và game cần thiết để trả lời câu hỏi, được dùng để soạn hoặc gửi phản hồi từ TycoonX AI và chuẩn bị hồ sơ cho nhân viên.",
+      "Trợ lý trong game (OpenAI): các câu hỏi bạn đặt cho trợ lý và thông tin game cần thiết để trả lời.",
+      "Dịch thuật (OpenAI, Google Gemini, DeepL và OpenRouter là dịch vụ định tuyến cho các mô hình này): văn bản bạn yêu cầu TycoonX dịch. Một yêu cầu có thể được gửi đến nhiều hơn một trong các nhà cung cấp này để có thể dùng câu trả lời nhanh nhất.",
+      "Tin tức và sự kiện trong game (OpenAI): tin nhắn trò chuyện công khai, bài đăng công khai, tên hiển thị và hoạt động công khai trong game được dùng để viết các số tin tức trong game và hỗ trợ đánh giá bài dự thi sự kiện. Các số tin tức có thể nhắc đến tên hiển thị và trích dẫn tin nhắn công khai.",
+      "Đơn đăng ký vai trò (OpenAI): câu trả lời của bạn trong buổi phỏng vấn AI khi bạn đăng ký một vai trò cộng đồng.",
+      "Phản hồi của TycoonX AI trong Trung tâm Hỗ trợ, câu trả lời của trợ lý trong game và các số tin tức trong game đều do AI tạo ra.",
+      "Chúng tôi sử dụng dịch vụ API dành cho doanh nghiệp của các nhà cung cấp này. Theo các điều khoản đó, nhà cung cấp xử lý dữ liệu thay mặt chúng tôi, không được dùng dữ liệu để huấn luyện mô hình của họ và chỉ được lưu giữ trong thời gian giới hạn để giám sát lạm dụng hoặc khi pháp luật yêu cầu. Các nhà cung cấp có thể xử lý dữ liệu tại Hoa Kỳ.",
+      "Chúng tôi dựa vào việc thực hiện hợp đồng đối với các tính năng bạn sử dụng theo yêu cầu (dịch thuật, trợ lý và hỗ trợ) và dựa vào lợi ích hợp pháp của chúng tôi đối với kiểm duyệt, an toàn và tin tức trong game. Kiểm duyệt là điều kiện để sử dụng các tính năng cộng đồng; dịch thuật và trợ lý là tùy chọn. Bạn có thể phản đối việc xử lý dựa trên lợi ích hợp pháp.",
+      "Kết quả của AI có thể tự động ẩn, tạm giữ hoặc lưu trữ từng nội dung riêng lẻ. Việc hạn chế hoặc cấm tài khoản, phán quyết của tòa án và sĩ quan, cũng như quyết định hoàn tiền hoặc bồi thường không do riêng AI đưa ra. Nếu bạn cho rằng nội dung bị gỡ nhầm, hãy liên hệ TycoonX Support hoặc dùng chức năng khiếu nại trong ứng dụng, và một người thật sẽ xem xét.",
+    ],
+  },
+  {
+    title: "Quảng cáo",
+    body: [
+      "TycoonX hiển thị quảng cáo có thưởng tùy chọn, ví dụ khi bạn chọn xem quảng cáo để nhận năng lượng. Quảng cáo chỉ hiển thị khi bạn chọn xem. Chúng tôi sử dụng Google AdMob (Google Ireland Limited tại EEA và Thụy Sĩ, Google LLC ở nơi khác), đơn vị đóng vai trò bên kiểm soát độc lập đối với hoạt động xử lý quảng cáo của riêng mình theo Chính sách quyền riêng tư của Google.",
+      "Khi một quảng cáo được yêu cầu, Google có thể nhận địa chỉ IP, loại thiết bị, hệ điều hành, phiên bản ứng dụng, ngôn ngữ của bạn, vị trí gần đúng suy ra từ địa chỉ IP, yêu cầu quảng cáo, lượt hiển thị, lượt nhấp, lượt xem hoàn tất và sự kiện nhận thưởng, các lựa chọn đồng ý của bạn, và mã định danh quảng cáo của thiết bị (IDFA trên iOS, Advertising ID trên Android) khi cài đặt và lựa chọn của bạn cho phép.",
+      "Tại EEA, Vương quốc Anh và Thụy Sĩ, TycoonX hiển thị thông báo xin đồng ý của Google trước khi bất kỳ quảng cáo nào được yêu cầu. Quảng cáo chỉ được cá nhân hóa nếu bạn đồng ý. Nếu bạn không đồng ý, Google có thể hiển thị quảng cáo không cá nhân hóa hoặc hạn chế, vẫn sử dụng dữ liệu thiết bị và dữ liệu kỹ thuật để phân phối quảng cáo, giới hạn tần suất hiển thị, ngăn chặn gian lận và đo lường hiệu quả. Trên iOS, mã định danh quảng cáo của bạn chỉ được dùng nếu bạn cho phép theo dõi trong thông báo theo dõi của Apple.",
+      "Bạn có thể thay đổi lựa chọn bất kỳ lúc nào trong TycoonX tại Hồ sơ, Tùy chọn quyền riêng tư (khi được hiển thị cho khu vực của bạn), trên iOS tại Cài đặt, Quyền riêng tư & Bảo mật, Theo dõi, và trên Android tại Cài đặt, Quyền riêng tư, Quảng cáo. Việc rút lại sự đồng ý không ảnh hưởng đến hoạt động xử lý trước đó. Từ chối quảng cáo được cá nhân hóa không làm mất tùy chọn xem quảng cáo có thưởng.",
     ],
   },
   {
@@ -59,7 +84,7 @@ const sections = [
   {
     title: "Chuyển dữ liệu quốc tế",
     body: [
-      "TycoonX và một số nhà cung cấp có thể xử lý thông tin ngoài quốc gia nơi bạn cư trú. Khi GDPR hoặc hạn chế chuyển dữ liệu tương tự áp dụng, chúng tôi sử dụng cơ chế chuyển dữ liệu hợp pháp phù hợp khi cần, chẳng hạn quyết định công nhận mức bảo vệ tương đương, Điều khoản Hợp đồng Tiêu chuẩn hoặc biện pháp bảo vệ được công nhận khác. Việc chuyển dữ liệu quốc tế không chỉ dựa trên tuyên bố rằng sử dụng TycoonX đồng nghĩa với đồng ý.",
+      "TycoonX và một số nhà cung cấp có thể xử lý thông tin ngoài quốc gia nơi bạn cư trú. Khi GDPR hoặc hạn chế chuyển dữ liệu tương tự áp dụng, chúng tôi sử dụng cơ chế chuyển dữ liệu hợp pháp phù hợp khi cần, chẳng hạn quyết định công nhận mức bảo vệ tương đương, Điều khoản Hợp đồng Tiêu chuẩn hoặc biện pháp bảo vệ được công nhận khác. Việc chuyển dữ liệu quốc tế không chỉ dựa trên tuyên bố rằng sử dụng TycoonX đồng nghĩa với đồng ý. Điều này bao gồm các nhà cung cấp AI và quảng cáo được mô tả ở trên, những đơn vị có thể xử lý dữ liệu tại Hoa Kỳ; đối với các lần chuyển này, chúng tôi dựa vào Khung Bảo vệ Dữ liệu EU-Hoa Kỳ (EU-U.S. Data Privacy Framework) khi nhà cung cấp được chứng nhận theo khung đó, và nếu không thì dựa vào Điều khoản Hợp đồng Tiêu chuẩn.",
       "Khi pháp luật áp dụng cho bạn quyền được biết về biện pháp bảo vệ dùng cho việc chuyển dữ liệu quốc tế, bạn có thể liên hệ TycoonX Support để yêu cầu thêm thông tin hoặc bản sao có thể cung cấp của biện pháp liên quan, với các phần được che hợp pháp và yêu cầu bảo mật của bên thứ ba nếu có.",
     ],
   },
@@ -67,7 +92,7 @@ const sections = [
     title: "Thời gian lưu giữ dữ liệu",
     body: [
       "Chúng tôi chỉ giữ dữ liệu cá nhân trong thời gian hợp lý cần thiết cho mục đích xử lý và các khoảng thời gian bổ sung mà pháp luật yêu cầu hoặc cho phép. Dữ liệu tài khoản/game đang hoạt động có thể được lưu trong khi tài khoản còn hoạt động; hồ sơ hỗ trợ được lưu trong thời gian hợp lý để theo dõi và xử lý tranh chấp; hồ sơ giao dịch mua, hoàn tiền, quyền lợi, khôi phục, kế toán và thuế được lưu trong thời gian cần thiết cho pháp luật, thực hiện hợp đồng, chống gian lận hoặc tranh chấp; hồ sơ bảo mật, chống gian lận, exploit, kiểm duyệt và kiểm toán được lưu trong thời gian hợp lý để bảo vệ Dịch vụ, điều tra sự cố hoặc bảo vệ yêu cầu pháp lý.",
-      "Trao đổi riêng tư không được lưu vô thời hạn chỉ vì từng được kiểm tra cho mục đích kiểm duyệt. Việc lưu lâu hơn phải có nhu cầu hợp pháp riêng, chẳng hạn tranh chấp đang diễn ra, điều tra an toàn, yêu cầu pháp lý hoặc nghĩa vụ luật định. Bản sao lưu có thể tồn tại trong vòng đời sao lưu giới hạn trước khi bị xóa hoặc ghi đè. Dữ liệu đã ẩn danh hoặc tổng hợp thực sự có thể được giữ lại khi không còn nhận diện một cá nhân.",
+      "Trao đổi riêng tư không được lưu vô thời hạn chỉ vì từng được kiểm tra cho mục đích kiểm duyệt. Việc lưu lâu hơn phải có nhu cầu hợp pháp riêng, chẳng hạn tranh chấp đang diễn ra, điều tra an toàn, yêu cầu pháp lý hoặc nghĩa vụ luật định. Bản sao lưu có thể tồn tại trong vòng đời sao lưu giới hạn trước khi bị xóa hoặc ghi đè. Dữ liệu đã ẩn danh hoặc tổng hợp thực sự có thể được giữ lại khi không còn nhận diện một cá nhân. Các nhà cung cấp AI chỉ giữ dữ liệu yêu cầu trong thời gian giới hạn được phép theo điều khoản API doanh nghiệp của họ, thường để giám sát lạm dụng, trừ khi pháp luật yêu cầu lâu hơn.",
     ],
   },
   {
@@ -102,7 +127,7 @@ const sections = [
   {
     title: "Bảo mật và kiểm duyệt tự động",
     body: [
-      "TycoonX có thể sử dụng quy tắc, tín hiệu hoặc hệ thống tự động để xác định hoạt động đáng ngờ, spam, gian lận, nội dung lạm dụng, mẫu exploit, giao dịch mua không hợp lệ hoặc hành vi khác có thể đe dọa người dùng hoặc Dịch vụ. Tín hiệu tự động có thể dẫn đến việc xem xét, hạn chế tạm thời, kiểm duyệt hoặc điều tra.",
+      "TycoonX có thể sử dụng quy tắc, tín hiệu hoặc hệ thống tự động để xác định hoạt động đáng ngờ, spam, gian lận, nội dung lạm dụng, mẫu exploit, giao dịch mua không hợp lệ hoặc hành vi khác có thể đe dọa người dùng hoặc Dịch vụ. Tín hiệu tự động có thể dẫn đến việc xem xét, hạn chế tạm thời, kiểm duyệt hoặc điều tra. Nội dung cộng đồng cũng được kiểm tra bằng kiểm duyệt AI như mô tả trong mục Dịch vụ AI.",
       "Khi pháp luật áp dụng hạn chế các quyết định hoàn toàn tự động tạo ra hiệu lực pháp lý hoặc ảnh hưởng đáng kể tương tự, CK-Labs sẽ áp dụng các biện pháp bảo vệ bắt buộc, bao gồm sự tham gia hoặc xem xét của con người khi luật yêu cầu. Các quyền liên quan đến những quyết định đó vẫn được giữ nguyên.",
     ],
   },
@@ -131,7 +156,7 @@ export default function TycoonXVietnamesePrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs · Tiếng Việt</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Chính sách Quyền riêng tư</h1>
-          <p className="text-zinc-500 text-sm">Cập nhật lần cuối: 26 tháng 8, 2026</p>
+          <p className="text-zinc-500 text-sm">Cập nhật lần cuối: 2 tháng 12, 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             Chính sách này giải thích cách CK-Labs, đơn vị vận hành TycoonX, xử lý dữ liệu cá nhân khi bạn sử dụng ứng dụng TycoonX trên di động hoặc web, trang web, dịch vụ hỗ trợ, tính năng cộng đồng và các dịch vụ trực tuyến liên quan.
           </p>

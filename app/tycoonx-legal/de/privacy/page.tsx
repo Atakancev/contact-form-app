@@ -19,7 +19,7 @@ const sections = [
     body: [
       "Wir verarbeiten Daten, um Konten zu erstellen, zu authentifizieren, zu verwalten und zu schützen, TycoonX zu betreiben und den persistenten Spielzustand zu synchronisieren sowie entgeltliche Inhalte wie Diamonds und VIP bereitzustellen, wiederherzustellen, zu prüfen und abzugleichen.",
       "Die Verarbeitung dient außerdem dazu, doppelte Bereitstellung, gefälschte Belege, Chargeback-Missbrauch, Exploits, unautorisierte Transfers, Cheats, Kontoübernahmen und andere Missbrauchsformen zu verhindern, Vorfälle zu untersuchen und beschädigten oder ungültigen Spielzustand zu korrigieren.",
-      "Wir nutzen Daten auch für Support, Kauf- und Berechtigungsstreitigkeiten, Einsprüche, Community-Moderation, Durchsetzung der TycoonX-Nutzungsbedingungen und Community Standards, Fehlerdiagnose, Stabilitätsverbesserung, Wirtschaftsbalancing, Funktionsentwicklung sowie Service-, Sicherheits-, Kauf-, Support-, Rechts- und Betriebsmitteilungen.",
+      "Wir nutzen Daten auch für Support, Kauf- und Berechtigungsstreitigkeiten, Einsprüche, Community-Moderation, Durchsetzung der TycoonX-Nutzungsbedingungen und Community Standards, Fehlerdiagnose, Stabilitätsverbesserung, Wirtschaftsbalancing, Funktionsentwicklung sowie Service-, Sicherheits-, Kauf-, Support-, Rechts- und Betriebsmitteilungen. Außerdem nutzen wir KI-Dienste, um Community-Inhalte zu moderieren, Supportanfragen zu beantworten, den Ingame-Assistenten bereitzustellen, Texte auf Wunsch zu übersetzen und Ingame-Nachrichten zu verfassen, und wir zeigen optionale Prämienwerbung.",
       "Soweit erforderlich, verarbeiten wir Daten zur Erfüllung rechtlicher, steuerlicher, buchhalterischer, verbraucherschützender, betrugspräventiver oder regulatorischer Pflichten sowie zur Begründung, Ausübung oder Verteidigung von Rechtsansprüchen.",
     ],
   },
@@ -30,7 +30,7 @@ const sections = [
       "Vertragserfüllung: für Verarbeitungen, die erforderlich sind, um den angeforderten TycoonX-Dienst bereitzustellen, etwa Kontozugang, Gameplay, synchronisierten Spielzustand, Kaufbereitstellung, gültige Wiederherstellung von Berechtigungen und Support.",
       "Berechtigte Interessen: insbesondere zum Schutz von Konten und Infrastruktur, zur Betrugs- und Cheat-Prävention, Wahrung der Spielwirtschaft, Diagnose technischer Probleme, Aufrechterhaltung der Sicherheit, Verteidigung von Ansprüchen, verhältnismäßiger Community-Moderation und Verbesserung von TycoonX, soweit diese Interessen nicht durch deine Rechte und Interessen überwogen werden.",
       "Rechtliche Verpflichtung: wenn die Verarbeitung aufgrund anwendbaren Rechts erforderlich ist, etwa für Buchhaltung, Steuern, Verbraucherschutz, rechtmäßige Behördenanfragen oder gesetzliche Aufbewahrungspflichten.",
-      "Einwilligung: wenn sie für optionale Verarbeitungen wie bestimmtes Marketing, Cookies, Analytik oder andere freiwillige Funktionen erforderlich ist. Eine Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden, ohne die bis dahin rechtmäßige Verarbeitung zu berühren.",
+      "Einwilligung: wenn sie für optionale Verarbeitungen wie personalisierte Werbung, das Speichern von oder den Zugriff auf Informationen auf deinem Gerät zu Werbezwecken (soweit § 25 TDDDG oder vergleichbare ePrivacy-Vorschriften eine Einwilligung verlangen), bestimmtes Marketing, Cookies, Analytik oder andere freiwillige Funktionen erforderlich ist. Eine Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden, ohne die bis dahin rechtmäßige Verarbeitung zu berühren.",
     ],
   },
   {
@@ -51,6 +51,32 @@ const sections = [
       "Informationen, die du bewusst über öffentliche Social- oder Multiplayer-Funktionen veröffentlichst, können für andere Nutzer sichtbar sein, etwa Profilangaben, öffentliche Chats, Ranglisten, Unternehmenszugehörigkeit, Marktangebote oder öffentliche Spielaktionen.",
       "Wir können Daten offenlegen, wenn dies gesetzlich oder aufgrund wirksamen Rechtsverfahrens erforderlich ist oder vernünftigerweise notwendig ist, um Nutzer zu schützen, Betrug zu verhindern, Sicherheitsvorfälle zu untersuchen oder Rechtsansprüche zu begründen, auszuüben oder zu verteidigen.",
       "Wird TycoonX oder CK-Labs umstrukturiert, verkauft, verschmolzen, finanziert oder übertragen, können relevante Daten als Teil dieser Transaktion nach Maßgabe des Datenschutzrechts übertragen werden. Erforderliche Hinweise, Zustimmungen oder Schutzmaßnahmen werden eingehalten.",
+      "Auch KI-Dienste Dritter sind von diesen Regeln nicht ausgenommen. Die von TycoonX genutzten KI-Dienste und die Daten, die sie erhalten, werden im folgenden Abschnitt „KI-Dienste“ beschrieben.",
+    ],
+  },
+  {
+    title: "KI-Dienste",
+    body: [
+      "TycoonX nutzt KI-Dienste Dritter für die unten genannten Funktionen. Wenn eine Funktion ausgeführt wird, senden wir dem Anbieter den Text oder das Bild, den bzw. das er benötigt, sowie den dafür erforderlichen Mindestkontext, etwa eine Spieler-ID oder einen Anzeigenamen, die Sprache und die für die Anfrage relevanten Spieldaten. Deine E-Mail-Adresse, dein Passwort und deine Zahlungsdaten senden wir nicht an KI-Anbieter.",
+      "Community-Moderation (OpenAI): Chatnachrichten, Anzeigenamen, Profiltexte, Bücher, Briefe, Beiträge, Kunstwerke und Meldungen, die du sendest oder veröffentlichst, werden auf Spam, Betrug, Belästigung, Hassrede, sexuelle Inhalte, Gewalt und andere nach den Nutzungsbedingungen und Community Standards verbotene Inhalte geprüft.",
+      "Support Center (OpenAI): Deine Ticketnachrichten und Anhänge sowie die zur Beantwortung erforderlichen Konto- und Spieldaten werden verwendet, um Antworten der TycoonX-KI zu entwerfen oder zu senden und Fälle für das Team vorzubereiten.",
+      "Ingame-Assistent (OpenAI): die Fragen, die du dem Assistenten stellst, und die zur Beantwortung erforderlichen Spielinformationen.",
+      "Übersetzung (OpenAI, Google Gemini, DeepL und OpenRouter als Weiterleitungsdienst für diese Modelle): der Text, den du von TycoonX übersetzen lässt. Eine Anfrage kann an mehr als einen dieser Anbieter gesendet werden, damit die schnellste Antwort verwendet werden kann.",
+      "Ingame-Nachrichten und Events (OpenAI): öffentliche Chatnachrichten, öffentliche Beiträge, Anzeigenamen und öffentliche Spielaktivitäten werden verwendet, um Ausgaben der Ingame-Nachrichten zu verfassen und Event-Einsendungen bewerten zu helfen. Die Nachrichtenausgaben können Anzeigenamen nennen und öffentliche Nachrichten zitieren.",
+      "Rollenbewerbungen (OpenAI): deine Antworten im KI-Interview, wenn du dich auf eine Community-Rolle bewirbst.",
+      "Antworten der TycoonX-KI im Support Center, Antworten des Ingame-Assistenten und Ingame-Nachrichtenausgaben werden von einer KI erzeugt.",
+      "Wir nutzen die Business-API-Dienste dieser Anbieter. Nach deren Bedingungen verarbeiten die Anbieter die Daten in unserem Auftrag, dürfen sie nicht zum Training ihrer Modelle verwenden und dürfen sie nur für einen begrenzten Zeitraum zur Missbrauchserkennung oder soweit gesetzlich vorgeschrieben speichern. Die Anbieter können die Daten in den Vereinigten Staaten verarbeiten.",
+      "Wir stützen uns auf die Vertragserfüllung für Funktionen, die du auf eigenen Wunsch nutzt (Übersetzung, Assistent und Support), und auf unsere berechtigten Interessen für Moderation, Sicherheit und Ingame-Nachrichten. Die Moderation ist Voraussetzung für die Nutzung der Community-Funktionen; Übersetzung und Assistent sind optional. Du kannst der Verarbeitung auf Grundlage berechtigter Interessen widersprechen.",
+      "KI-Ergebnisse können einzelne Inhalte automatisch ausblenden, zurückhalten oder archivieren. Kontobeschränkungen und Sperren, Gerichts- und Officer-Entscheidungen sowie Erstattungs- oder Entschädigungsentscheidungen werden nicht allein von einer KI getroffen. Wenn du glaubst, dass ein Inhalt irrtümlich entfernt wurde, wende dich an den TycoonX Support oder nutze den Einspruch in der App; ein Mensch prüft den Fall.",
+    ],
+  },
+  {
+    title: "Werbung",
+    body: [
+      "TycoonX zeigt optionale Prämienwerbung, zum Beispiel wenn du dich entscheidest, eine Anzeige anzusehen, um Energie zu erhalten. Anzeigen werden nur gezeigt, wenn du dich dafür entscheidest. Wir nutzen Google AdMob (Google Ireland Limited im EWR und in der Schweiz, Google LLC in allen anderen Ländern), das für die eigene Verarbeitung zu Werbezwecken nach der Datenschutzerklärung von Google als eigenständiger Verantwortlicher handelt.",
+      "Wenn eine Anzeige angefordert wird, kann Google deine IP-Adresse, den Gerätetyp, das Betriebssystem, die App-Version, die Sprache, einen aus der IP-Adresse abgeleiteten ungefähren Standort, Anzeigenanfragen, Impressionen, Klicks, abgeschlossene Wiedergaben und Prämienereignisse, deine Einwilligungsentscheidungen sowie die Werbe-ID des Geräts (IDFA unter iOS, Android-Werbe-ID unter Android) erhalten, soweit deine Einstellungen und Entscheidungen dies zulassen.",
+      "Im EWR, im Vereinigten Königreich und in der Schweiz zeigt TycoonX die Einwilligungsmeldung von Google, bevor eine Anzeige angefordert wird. Anzeigen werden nur personalisiert, wenn du zustimmst. Stimmst du nicht zu, kann Google nicht personalisierte oder eingeschränkte Anzeigen ausspielen, die weiterhin Geräte- und technische Daten nutzen, um Anzeigen auszuliefern, die Häufigkeit einer Anzeige zu begrenzen, Betrug zu verhindern und die Leistung zu messen. Unter iOS wird deine Werbe-ID nur verwendet, wenn du das Tracking in der Tracking-Abfrage von Apple erlaubst.",
+      "Du kannst deine Entscheidung jederzeit ändern: in TycoonX unter Profil, Datenschutzoptionen (soweit für deine Region angezeigt), unter iOS in Einstellungen, Datenschutz & Sicherheit, Tracking und unter Android in Einstellungen, Datenschutz, Werbung. Der Widerruf der Einwilligung berührt die bis dahin erfolgte Verarbeitung nicht. Wenn du personalisierte Werbung ablehnst, kannst du weiterhin Prämienwerbung ansehen.",
     ],
   },
   {
@@ -65,7 +91,7 @@ const sections = [
     title: "Internationale Datenübermittlungen",
     body: [
       "TycoonX und einzelne Dienstleister können Daten in Ländern außerhalb deines Aufenthaltsstaats verarbeiten.",
-      "Soweit die DSGVO oder vergleichbare Übermittlungsbeschränkungen gelten, verwenden wir bei Bedarf einen geeigneten gesetzlichen Übermittlungsmechanismus, etwa einen Angemessenheitsbeschluss, Standardvertragsklauseln oder eine andere anerkannte Garantie. Internationale Übermittlungen werden nicht allein darauf gestützt, dass die Nutzung von TycoonX als Einwilligung gelten soll.",
+      "Soweit die DSGVO oder vergleichbare Übermittlungsbeschränkungen gelten, verwenden wir bei Bedarf einen geeigneten gesetzlichen Übermittlungsmechanismus, etwa einen Angemessenheitsbeschluss, Standardvertragsklauseln oder eine andere anerkannte Garantie. Internationale Übermittlungen werden nicht allein darauf gestützt, dass die Nutzung von TycoonX als Einwilligung gelten soll. Dazu gehören die oben beschriebenen KI- und Werbeanbieter, die Daten in den Vereinigten Staaten verarbeiten können; für diese Übermittlungen stützen wir uns auf das EU-U.S. Data Privacy Framework, soweit der Anbieter danach zertifiziert ist, und andernfalls auf Standardvertragsklauseln.",
       "Soweit dir das Recht einen Anspruch auf Informationen über verwendete Übermittlungsgarantien gibt, kannst du den TycoonX Support kontaktieren und weitere Informationen oder eine verfügbare Kopie der betreffenden Garantien anfordern, vorbehaltlich zulässiger Schwärzungen und Vertraulichkeitsinteressen Dritter.",
     ],
   },
@@ -76,7 +102,7 @@ const sections = [
       "Aktive Konto- und Spieldaten können während der Kontonutzung und soweit für die Bereitstellung des Dienstes erforderlich gespeichert werden. Supportunterlagen können für einen angemessenen Zeitraum für Rückfragen, Streitigkeiten, Missbrauch oder Rechtsansprüche aufbewahrt werden.",
       "Kauf-, Erstattungs-, Berechtigungs-, Wiederherstellungs-, Transaktions-, Buchhaltungs- und Steuerdaten können für gesetzliche Aufbewahrung, Vertragserfüllung, Betrugsprävention oder Streitbearbeitung gespeichert werden. Sicherheits-, Anti-Fraud-, Exploit-, Moderations- und Auditdaten können für einen angemessenen Zeitraum erhalten bleiben, soweit dies zum Schutz des Dienstes, zur Erkennung wiederholten Missbrauchs, zur Untersuchung von Vorfällen oder zur Rechtsverteidigung erforderlich ist.",
       "Private Kommunikation wird nicht allein deshalb unbegrenzt gespeichert, weil sie einmal moderiert wurde. Eine längere Speicherung benötigt einen gesonderten rechtmäßigen Grund, etwa einen laufenden Streit, eine Sicherheitsuntersuchung, einen Rechtsanspruch oder eine gesetzliche Pflicht.",
-      "Backup-Kopien können für einen begrenzten Backup-Zyklus bis zur Löschung oder Überschreibung verbleiben. Anonymisierte oder tatsächlich aggregierte Daten können weiter gespeichert werden, wenn sie keine Person mehr identifizieren.",
+      "Backup-Kopien können für einen begrenzten Backup-Zyklus bis zur Löschung oder Überschreibung verbleiben. Anonymisierte oder tatsächlich aggregierte Daten können weiter gespeichert werden, wenn sie keine Person mehr identifizieren. KI-Anbieter speichern Anfragedaten nur für den begrenzten Zeitraum, den ihre Business-API-Bedingungen erlauben, in der Regel zur Missbrauchserkennung, sofern das Gesetz keine längere Speicherung verlangt.",
       "Nach Kontolöschung löschen oder anonymisieren wir personenbezogene Daten, die nicht mehr erforderlich sind, vorbehaltlich gesetzlicher Aufbewahrungspflichten, berechtigter Wiederherstellungsbedürfnisse für gültige Berechtigungen und technischer Backup-Zyklen.",
     ],
   },
@@ -118,7 +144,7 @@ const sections = [
   {
     title: "Automatisierte Sicherheit und Moderation",
     body: [
-      "TycoonX kann automatisierte Regeln, Signale oder Systeme einsetzen, um verdächtige Aktivitäten, Spam, Betrug, missbräuchliche Inhalte, Exploit-Muster, ungültige Käufe oder sonstiges Verhalten zu erkennen, das Nutzer oder den Dienst gefährden kann.",
+      "TycoonX kann automatisierte Regeln, Signale oder Systeme einsetzen, um verdächtige Aktivitäten, Spam, Betrug, missbräuchliche Inhalte, Exploit-Muster, ungültige Käufe oder sonstiges Verhalten zu erkennen, das Nutzer oder den Dienst gefährden kann. Community-Inhalte werden außerdem durch KI-Moderation geprüft, wie im Abschnitt „KI-Dienste“ beschrieben.",
       "Automatisierte Signale können zu einer Überprüfung, vorübergehenden Einschränkung, Moderation oder Untersuchung führen. Soweit anwendbares Recht ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung beschränkt, wendet CK-Labs die erforderlichen Schutzmaßnahmen an, einschließlich menschlicher Beteiligung oder Überprüfung, soweit gesetzlich vorgeschrieben.",
     ],
   },
@@ -157,7 +183,7 @@ export default function TycoonXPrivacyDE() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs · Deutsch</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Datenschutzrichtlinie</h1>
-          <p className="text-zinc-500 text-sm">Deutsche Fassung: 25. August 2026 · Kanonische englische Fassung: 24. August 2026</p>
+          <p className="text-zinc-500 text-sm">Deutsche Fassung: 2. Dezember 2026 · Kanonische englische Fassung: 2. Dezember 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             Diese Datenschutzrichtlinie erklärt, wie CK-Labs als Betreiber von TycoonX personenbezogene Daten verarbeitet, wenn du die mobilen oder webbasierten Anwendungen, Websites, Supportdienste und damit verbundenen Onlinedienste nutzt. Wo eine Einwilligung gesetzlich erforderlich ist, wird sie gesondert eingeholt; die bloße Nutzung von TycoonX gilt nicht als Einwilligung für eine Verarbeitung, die eine Einwilligung voraussetzt.
           </p>

@@ -22,13 +22,13 @@ const sections = [
   {
     title: "Mengapa kami memproses informasi",
     body: [
-      "Kami memproses informasi untuk membuat dan mengamankan akun, mengoperasikan dan menyinkronkan TycoonX, memberikan dan merestore pembelian sah, mencegah duplicate delivery dan fraud, mendeteksi cheating atau exploit, menyelidiki insiden, memperbaiki game state yang tidak sah, memberi support, memoderasi community feature, menegakkan Terms dan Community Standards, mendiagnosis masalah teknis, meningkatkan Layanan, mengirim pemberitahuan operasional/legal, dan memenuhi kewajiban hukum.",
+      "Kami memproses informasi untuk membuat dan mengamankan akun, mengoperasikan dan menyinkronkan TycoonX, memberikan dan merestore pembelian sah, mencegah duplicate delivery dan fraud, mendeteksi cheating atau exploit, menyelidiki insiden, memperbaiki game state yang tidak sah, memberi support, memoderasi community feature, menegakkan Terms dan Community Standards, mendiagnosis masalah teknis, meningkatkan Layanan, mengirim pemberitahuan operasional/legal, dan memenuhi kewajiban hukum. Kami juga menggunakan layanan AI untuk memoderasi konten komunitas, menjawab permintaan support, menjalankan asisten dalam game, menerjemahkan teks atas permintaan, dan menulis berita dalam game, serta menampilkan iklan reward opsional.",
     ],
   },
   {
     title: "Dasar hukum",
     body: [
-      "Jika GDPR atau hukum serupa berlaku, kami mengandalkan dasar hukum yang sesuai untuk processing tertentu: pelaksanaan kontrak untuk gameplay, account access, purchase delivery, dan support; legitimate interests untuk security, anti-fraud, game integrity, diagnostics, proportionate community moderation, dan legal defense sepanjang tidak dikalahkan oleh hak atau kepentingan Anda; legal obligations untuk required recordkeeping dan permintaan otoritas; serta consent apabila hukum mewajibkannya untuk optional processing.",
+      "Jika GDPR atau hukum serupa berlaku, kami mengandalkan dasar hukum yang sesuai untuk processing tertentu: pelaksanaan kontrak untuk gameplay, account access, purchase delivery, dan support; legitimate interests untuk security, anti-fraud, game integrity, diagnostics, proportionate community moderation, dan legal defense sepanjang tidak dikalahkan oleh hak atau kepentingan Anda; legal obligations untuk required recordkeeping dan permintaan otoritas; serta consent apabila hukum mewajibkannya untuk optional processing, seperti iklan yang dipersonalisasi serta penyimpanan atau pembacaan informasi pada perangkat Anda untuk keperluan iklan jika Section 25 TDDDG Jerman atau aturan ePrivacy serupa mewajibkan consent.",
       "Sekadar menggunakan TycoonX tidak dianggap sebagai consent untuk processing yang secara hukum memerlukan consent. Jika consent diperlukan, kami memintanya secara terpisah dan consent dapat ditarik untuk processing di masa depan.",
     ],
   },
@@ -45,7 +45,32 @@ const sections = [
       "Kami tidak menjual personal data. Kami hanya dapat membagikan apa yang secara wajar diperlukan kepada service provider yang mendukung hosting, database, authentication, storage, analytics, diagnostics, moderation, communications, notification, atau security; kepada platform/payment partner seperti Apple, Google, Xsolla, atau authorized provider lain untuk purchase validation, restoration, refund, revocation, fraud, dan dispute; kepada player lain ketika Anda sengaja menggunakan public/social features; kepada otoritas jika diwajibkan hukum; serta kepada pihak dalam lawful business transfer.",
       "Apple, Google, Xsolla, bank, card network, atau payment participant lain dapat bertindak sebagai independent controller untuk bagian tertentu dari processing pembayaran, fraud, tax, account, atau platform mereka sendiri. Privacy notice dan legal obligations mereka sendiri berlaku pada independent processing tersebut. TycoonX saat ini menggunakan infrastruktur seperti Supabase untuk sebagian backend, dan service provider tunduk pada applicable contractual dan legal safeguards.",
       "Jika platform rules mengharuskannya, third party yang menerima user data dari CK-Labs harus memberikan tingkat perlindungan yang sama atau setara untuk data tersebut sebagaimana dijelaskan dalam Policy ini dan diwajibkan oleh platform rules yang berlaku.",
-      "Third-party AI services tidak dikecualikan dari aturan ini. Jika TycoonX menggunakan third-party AI service dengan cara yang melibatkan sharing personal data, CK-Labs akan mengungkapkan sharing tersebut dan memperoleh explicit permission sebelum mengirim atau membagikan data jika platform rules atau hukum yang berlaku mengharuskannya. Provider tersebut harus dibatasi pada authorized purposes dan tunduk pada privacy serta security safeguards yang sesuai.",
+      "Layanan AI pihak ketiga tidak dikecualikan dari aturan ini. Layanan AI yang digunakan TycoonX, beserta data yang diterimanya, dijelaskan di bagian Layanan AI di bawah.",
+    ],
+  },
+  {
+    title: "Layanan AI",
+    body: [
+      "TycoonX menggunakan layanan AI pihak ketiga untuk fitur-fitur di bawah ini. Saat suatu fitur berjalan, kami mengirim kepada provider teks atau gambar yang dibutuhkan serta konteks minimum yang diperlukan, seperti ID pemain atau display name, bahasa, dan catatan game yang relevan dengan permintaan. Kami tidak mengirim alamat email, password, atau data pembayaran Anda kepada provider AI.",
+      "Moderasi komunitas (OpenAI): pesan chat, display name, teks profil, buku, surat, postingan, karya seni, dan laporan yang Anda kirim atau publikasikan diperiksa untuk spam, penipuan, pelecehan, ujaran kebencian, konten seksual, kekerasan, dan konten lain yang dilarang oleh Ketentuan dan Community Standards.",
+      "Support Center (OpenAI): pesan dan lampiran tiket Anda, serta catatan akun dan game yang diperlukan untuk menjawab pertanyaan, digunakan untuk menyusun atau mengirim balasan dari TycoonX AI dan menyiapkan kasus untuk staf.",
+      "Asisten dalam game (OpenAI): pertanyaan yang Anda ajukan kepada asisten dan informasi game yang diperlukan untuk menjawabnya.",
+      "Terjemahan (OpenAI, Google Gemini, DeepL, dan OpenRouter sebagai layanan routing untuk model-model ini): teks yang Anda minta TycoonX terjemahkan. Satu permintaan dapat dikirim ke lebih dari satu provider tersebut agar jawaban tercepat dapat digunakan.",
+      "Berita dan event dalam game (OpenAI): pesan chat publik, postingan publik, display name, dan aktivitas game publik digunakan untuk menulis edisi berita dalam game dan membantu menilai entri event. Edisi berita dapat menyebut display name dan mengutip pesan publik.",
+      "Lamaran peran (OpenAI): jawaban Anda dalam wawancara AI saat Anda melamar peran komunitas.",
+      "Balasan dari TycoonX AI di Support Center, jawaban asisten dalam game, dan edisi berita dalam game dihasilkan oleh AI.",
+      "Kami menggunakan layanan API bisnis dari provider tersebut. Berdasarkan ketentuan itu, provider memproses data atas nama kami, tidak boleh menggunakannya untuk melatih model mereka, dan hanya boleh menyimpannya selama jangka waktu terbatas untuk pemantauan penyalahgunaan atau jika diwajibkan hukum. Provider dapat memproses data di Amerika Serikat.",
+      "Kami mengandalkan pelaksanaan kontrak untuk fitur yang Anda gunakan atas permintaan (terjemahan, asisten, dan support) serta legitimate interests kami untuk moderasi, keamanan, dan berita dalam game. Moderasi merupakan syarat penggunaan fitur komunitas; terjemahan dan asisten bersifat opsional. Anda dapat mengajukan keberatan atas processing yang didasarkan pada legitimate interests.",
+      "Hasil AI dapat secara otomatis menyembunyikan, menahan, atau mengarsipkan konten tertentu. Pembatasan akun dan ban, putusan pengadilan dan officer, serta keputusan refund atau kompensasi tidak diputuskan oleh AI saja. Jika Anda merasa konten dihapus karena kesalahan, hubungi TycoonX Support atau gunakan banding dalam aplikasi, dan seseorang akan meninjaunya.",
+    ],
+  },
+  {
+    title: "Iklan",
+    body: [
+      "TycoonX menampilkan iklan reward opsional, misalnya saat Anda memilih menonton iklan untuk mendapatkan energi. Iklan hanya ditampilkan ketika Anda memilih untuk menontonnya. Kami menggunakan Google AdMob (Google Ireland Limited di EEA dan Swiss, Google LLC di tempat lain), yang bertindak sebagai independent controller untuk processing periklanannya sendiri berdasarkan Kebijakan Privasi Google.",
+      "Saat iklan diminta, Google dapat menerima alamat IP Anda, jenis perangkat, sistem operasi, versi aplikasi, bahasa, perkiraan lokasi yang diturunkan dari alamat IP, permintaan iklan, impresi, klik, tayangan yang diselesaikan dan event reward, pilihan consent Anda, serta device advertising identifier (IDFA di iOS, Advertising ID di Android) jika pengaturan dan pilihan Anda mengizinkan.",
+      "Di EEA, Inggris, dan Swiss, TycoonX menampilkan pesan consent Google sebelum iklan apa pun diminta. Iklan hanya dipersonalisasi jika Anda setuju. Jika Anda tidak setuju, Google dapat menampilkan iklan non-personalisasi atau terbatas, yang tetap menggunakan data perangkat dan teknis untuk menayangkan iklan, membatasi frekuensi tayang, mencegah fraud, dan mengukur kinerja. Di iOS, advertising identifier Anda hanya digunakan jika Anda mengizinkan pelacakan pada prompt pelacakan Apple.",
+      "Anda dapat mengubah pilihan kapan saja di TycoonX melalui Profil, Opsi privasi (jika ditampilkan untuk wilayah Anda), di iOS melalui Pengaturan, Privasi & Keamanan, Pelacakan, dan di Android melalui Setelan, Privasi, Iklan. Penarikan consent tidak memengaruhi processing sebelumnya. Menolak iklan yang dipersonalisasi tidak menghilangkan opsi menonton iklan reward.",
     ],
   },
   {
@@ -59,7 +84,7 @@ const sections = [
   {
     title: "Transfer internasional",
     body: [
-      "TycoonX dan sebagian provider dapat memproses informasi di luar negara tempat tinggal Anda. Jika GDPR atau pembatasan transfer serupa berlaku, kami menggunakan legal transfer mechanism yang sesuai jika diperlukan, seperti adequacy decision, Standard Contractual Clauses, atau recognized safeguard lain. International transfer tidak semata-mata didasarkan pada pernyataan bahwa penggunaan TycoonX berarti consent.",
+      "TycoonX dan sebagian provider dapat memproses informasi di luar negara tempat tinggal Anda. Jika GDPR atau pembatasan transfer serupa berlaku, kami menggunakan legal transfer mechanism yang sesuai jika diperlukan, seperti adequacy decision, Standard Contractual Clauses, atau recognized safeguard lain. International transfer tidak semata-mata didasarkan pada pernyataan bahwa penggunaan TycoonX berarti consent. Ini mencakup provider AI dan periklanan yang dijelaskan di atas, yang dapat memproses data di Amerika Serikat; untuk transfer ini kami mengandalkan EU-U.S. Data Privacy Framework jika provider tersertifikasi di dalamnya, dan jika tidak, Standard Contractual Clauses.",
       "Jika hukum yang berlaku memberi Anda hak atas informasi mengenai safeguards untuk international transfer, Anda dapat menghubungi TycoonX Support untuk meminta informasi lebih lanjut atau salinan safeguards yang tersedia, tunduk pada lawful redactions dan third-party confidentiality requirements.",
     ],
   },
@@ -67,7 +92,7 @@ const sections = [
     title: "Retensi data",
     body: [
       "Kami menyimpan personal data hanya selama secara wajar diperlukan untuk tujuannya dan untuk periode tambahan yang diwajibkan atau diizinkan hukum. Active account/game data dapat disimpan selama account aktif; support records selama reasonable follow-up dan dispute period; purchase, refund, entitlement, restore, accounting, dan tax records selama legally required, contract-performance, fraud-prevention, atau dispute-related period; serta security, anti-fraud, exploit, moderation, dan audit records selama reasonable period yang diperlukan untuk melindungi Layanan, menyelidiki insiden, atau membela klaim.",
-      "Private communications tidak disimpan tanpa batas hanya karena pernah ditinjau untuk moderation. Retention lebih lama harus memiliki lawful need tersendiri seperti active dispute, safety investigation, legal claim, atau legal obligation. Backup dapat tetap ada selama limited backup lifecycle sebelum dihapus atau ditimpa. Anonymized atau genuinely aggregated data dapat disimpan jika tidak lagi mengidentifikasi seseorang.",
+      "Private communications tidak disimpan tanpa batas hanya karena pernah ditinjau untuk moderation. Retention lebih lama harus memiliki lawful need tersendiri seperti active dispute, safety investigation, legal claim, atau legal obligation. Backup dapat tetap ada selama limited backup lifecycle sebelum dihapus atau ditimpa. Anonymized atau genuinely aggregated data dapat disimpan jika tidak lagi mengidentifikasi seseorang. Provider AI hanya menyimpan data permintaan selama jangka waktu terbatas yang diizinkan oleh ketentuan API bisnis mereka, biasanya untuk pemantauan penyalahgunaan, kecuali hukum mewajibkan lebih lama.",
     ],
   },
   {
@@ -102,7 +127,7 @@ const sections = [
   {
     title: "Keamanan dan moderasi otomatis",
     body: [
-      "TycoonX dapat menggunakan automated rules, signals, atau systems untuk mengidentifikasi suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, atau conduct lain yang dapat mengancam users atau Service. Automated signals dapat memicu review, temporary restriction, moderation, atau investigation.",
+      "TycoonX dapat menggunakan automated rules, signals, atau systems untuk mengidentifikasi suspicious activity, spam, fraud, abusive content, exploit patterns, invalid purchases, atau conduct lain yang dapat mengancam users atau Service. Automated signals dapat memicu review, temporary restriction, moderation, atau investigation. Konten komunitas juga diperiksa oleh moderasi AI sebagaimana dijelaskan di bagian Layanan AI.",
       "Jika applicable law membatasi solely automated decisions yang menghasilkan legal atau similarly significant effects, CK-Labs akan menerapkan safeguards yang diwajibkan, termasuk human involvement atau review jika hukum mengharuskannya. Rights terkait decisions tersebut tetap tidak terpengaruh.",
     ],
   },
@@ -131,7 +156,7 @@ export default function IndonesianTycoonXPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Kebijakan Privasi</h1>
-          <p className="text-zinc-500 text-sm">Terakhir diperbarui 27 Agustus 2026</p>
+          <p className="text-zinc-500 text-sm">Terakhir diperbarui 2 Desember 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">Kebijakan Privasi ini menjelaskan cara CK-Labs, operator TycoonX, memproses personal data saat Anda menggunakan aplikasi mobile atau web TycoonX, situs web, layanan dukungan, fitur komunitas, dan layanan online terkait.</p>
         </div>
       </div>

@@ -22,13 +22,13 @@ const sections = [
   {
     title: "Hvorfor vi behandler opplysninger",
     body: [
-      "Vi behandler opplysninger for å opprette og sikre kontoer, drive og synkronisere TycoonX, levere og gjenopprette gyldige kjøp, hindre dobbeltlevering og svindel, oppdage juks eller utnyttelse av feil, undersøke hendelser, korrigere ugyldig spilltilstand, yte support, moderere fellesskapsfunksjoner, håndheve vilkårene og fellesskapsreglene, diagnostisere tekniske problemer, forbedre tjenesten, sende driftsmessige eller juridiske meldinger og oppfylle rettslige forpliktelser.",
+      "Vi behandler opplysninger for å opprette og sikre kontoer, drive og synkronisere TycoonX, levere og gjenopprette gyldige kjøp, hindre dobbeltlevering og svindel, oppdage juks eller utnyttelse av feil, undersøke hendelser, korrigere ugyldig spilltilstand, yte support, moderere fellesskapsfunksjoner, håndheve vilkårene og fellesskapsreglene, diagnostisere tekniske problemer, forbedre tjenesten, sende driftsmessige eller juridiske meldinger og oppfylle rettslige forpliktelser. Vi bruker også AI-tjenester til å moderere fellesskapsinnhold, besvare supporthenvendelser, drive assistenten i spillet, oversette tekst på forespørsel og skrive nyheter i spillet, og vi viser valgfri belønningsreklame.",
     ],
   },
   {
     title: "Rettslig grunnlag",
     body: [
-      "Når GDPR eller tilsvarende regler gjelder, bruker vi det rettslige grunnlaget som passer til den konkrete behandlingen: oppfyllelse av avtale for spill, kontotilgang, levering av kjøp og support; berettigede interesser for sikkerhet, svindelforebygging, spillintegritet, diagnostikk, forholdsmessig moderering og rettslig forsvar når disse interessene ikke overstyres av dine rettigheter; rettslige forpliktelser for nødvendig dokumentasjon og myndighetskrav; og samtykke når loven krever det for valgfri behandling.",
+      "Når GDPR eller tilsvarende regler gjelder, bruker vi det rettslige grunnlaget som passer til den konkrete behandlingen: oppfyllelse av avtale for spill, kontotilgang, levering av kjøp og support; berettigede interesser for sikkerhet, svindelforebygging, spillintegritet, diagnostikk, forholdsmessig moderering og rettslig forsvar når disse interessene ikke overstyres av dine rettigheter; rettslige forpliktelser for nødvendig dokumentasjon og myndighetskrav; og samtykke når loven krever det for valgfri behandling, for eksempel personalisert reklame og lagring eller lesing av opplysninger på enheten din til reklameformål der § 25 i den tyske TDDDG eller tilsvarende ePrivacy-regler krever samtykke.",
       "Det å bruke TycoonX regnes ikke i seg selv som samtykke til behandling som etter loven krever samtykke. Når samtykke er nødvendig, ber vi om det særskilt, og du kan trekke det tilbake for fremtidig behandling.",
     ],
   },
@@ -45,7 +45,32 @@ const sections = [
       "Vi selger ikke personopplysninger. Vi kan dele det som med rimelighet er nødvendig med tjenesteleverandører for hosting, databaser, autentisering, lagring, analyse, diagnostikk, moderering, kommunikasjon, varslinger eller sikkerhet; plattform- og betalingspartnere som Apple, Google, Xsolla eller andre autoriserte leverandører for kjøpsvalidering, gjenoppretting, refusjoner, tilbakekallinger, svindel og tvister; andre spillere når du bevisst bruker offentlige eller sosiale spillfunksjoner; myndigheter når loven krever det; og parter i en lovlig virksomhetsoverdragelse.",
       "Apple, Google, Xsolla, banker, kortnettverk eller andre betalingsaktører kan være selvstendige behandlingsansvarlige for deler av sin egen behandling knyttet til betaling, svindel, skatt, konto eller plattform. Deres egne personvernerklæringer og rettslige forpliktelser gjelder for slik selvstendig behandling. TycoonX bruker for tiden infrastruktur som Supabase for deler av backend-tjenestene, og tjenesteleverandører er underlagt relevante kontraktsmessige og rettslige sikkerhetstiltak.",
       "Når plattformregler krever det, skal tredjeparter som mottar brukerdata fra CK-Labs gi samme eller et tilsvarende beskyttelsesnivå for opplysningene de mottar fra CK-Labs som det som beskrives i denne policyen og kreves etter de aktuelle plattformreglene.",
-      "Tredjeparts AI-tjenester er ikke unntatt fra disse reglene. Hvis TycoonX bruker en ekstern AI-tjeneste på en måte som innebærer deling av personopplysninger, vil CK-Labs opplyse om delingen og innhente uttrykkelig tillatelse før opplysningene overføres eller deles når gjeldende plattformregler eller lov krever det. En slik leverandør skal begrenses til autoriserte formål og være underlagt egnede personvern- og sikkerhetstiltak.",
+      "Tredjeparts AI-tjenester er ikke unntatt fra disse reglene. AI-tjenestene TycoonX bruker, og opplysningene de mottar, er beskrevet i avsnittet AI-tjenester nedenfor.",
+    ],
+  },
+  {
+    title: "AI-tjenester",
+    body: [
+      "TycoonX bruker AI-tjenester fra tredjeparter til funksjonene nedenfor. Når en funksjon kjører, sender vi leverandøren teksten eller bildet den trenger og den minste nødvendige konteksten, for eksempel spiller-ID eller visningsnavn, språk og spillopplysninger som er relevante for forespørselen. Vi sender ikke e-postadressen din, passordet ditt eller betalingsopplysningene dine til AI-leverandører.",
+      "Moderering av fellesskapet (OpenAI): chatmeldinger, visningsnavn, profiltekst, bøker, brev, innlegg, kunstverk og rapporter du sender eller publiserer, kontrolleres for spam, svindel, trakassering, hatytringer, seksuelt innhold, vold og annet innhold som er forbudt i Vilkårene og fellesskapsreglene.",
+      "Supportsenter (OpenAI): supportsakens meldinger og vedlegg, samt kontoopplysninger og spillopplysninger som trengs for å besvare spørsmålet, brukes til å utarbeide eller sende svar fra TycoonX AI og til å forberede saker for ansatte.",
+      "Assistent i spillet (OpenAI): spørsmålene du stiller assistenten, og spillopplysningene som trengs for å svare.",
+      "Oversettelse (OpenAI, Google Gemini, DeepL og OpenRouter som rutingtjeneste for disse modellene): teksten du ber TycoonX oversette. En forespørsel kan sendes til mer enn én av disse leverandørene slik at det raskeste svaret kan brukes.",
+      "Nyheter og arrangementer i spillet (OpenAI): offentlige chatmeldinger, offentlige innlegg, visningsnavn og offentlig spillaktivitet brukes til å skrive nyhetsutgaver i spillet og til å hjelpe til med å vurdere bidrag til arrangementer. Nyhetsutgavene kan nevne visningsnavn og sitere offentlige meldinger.",
+      "Rollesøknader (OpenAI): svarene dine i AI-intervjuet når du søker på en rolle i fellesskapet.",
+      "Svar fra TycoonX AI i Supportsenteret, svar fra assistenten i spillet og nyhetsutgaver i spillet er generert av AI.",
+      "Vi bruker leverandørenes forretnings-API-tjenester. Etter disse vilkårene behandler leverandørene opplysningene på våre vegne, har ikke lov til å bruke dem til å trene modellene sine, og kan bare lagre dem i en begrenset periode for overvåking av misbruk eller når loven krever det. Leverandørene kan behandle opplysningene i USA.",
+      "Vi bygger på avtaleoppfyllelse for funksjoner du bruker etter forespørsel (oversettelse, assistenten og support) og på våre berettigede interesser for moderering, sikkerhet og nyheter i spillet. Moderering er en forutsetning for å bruke fellesskapsfunksjonene; oversettelse og assistenten er valgfrie. Du kan protestere mot behandling som bygger på berettigede interesser.",
+      "AI-resultater kan automatisk skjule, holde tilbake eller arkivere enkeltstående innhold. Kontobegrensninger og utestengelser, avgjørelser fra domstol og offiserer og beslutninger om refusjon eller kompensasjon tas ikke av AI alene. Hvis du mener innhold er fjernet ved en feil, kan du kontakte TycoonX Support eller bruke klagefunksjonen i appen, og en person vil gjennomgå saken.",
+    ],
+  },
+  {
+    title: "Reklame",
+    body: [
+      "TycoonX viser valgfri belønningsreklame, for eksempel når du velger å se en annonse for å få energi. Annonser vises bare når du selv velger å se en. Vi bruker Google AdMob (Google Ireland Limited i EØS og Sveits, Google LLC ellers), som opptrer som selvstendig behandlingsansvarlig for sin egen annonsebehandling etter Googles personvernerklæring.",
+      "Når en annonse forespørres, kan Google motta IP-adressen din, enhetstype, operativsystem, appversjon, språk, omtrentlig plassering utledet fra IP-adressen, annonseforespørsler, visninger, klikk, fullførte visninger og belønningshendelser, samtykkevalgene dine og enhetens annonseidentifikator (IDFA på iOS, annonse-ID på Android) når innstillingene og valgene dine tillater det.",
+      "I EØS, Storbritannia og Sveits viser TycoonX Googles samtykkemelding før noen annonse forespørres. Annonser personaliseres bare hvis du samtykker. Hvis du ikke samtykker, kan Google vise ikke-personaliserte eller begrensede annonser, som fortsatt bruker enhets- og tekniske data til å levere annonser, begrense hvor ofte en annonse vises, forhindre svindel og måle ytelse. På iOS brukes annonseidentifikatoren din bare hvis du tillater sporing i Apples sporingsforespørsel.",
+      "Du kan endre valget når som helst i TycoonX under Profil, Personvernvalg (der det vises for din region), på iOS under Innstillinger, Personvern og sikkerhet, Sporing, og på Android under Innstillinger, Personvern, Annonser. Å trekke tilbake samtykke påvirker ikke tidligere behandling. Å avslå personaliserte annonser fjerner ikke muligheten til å se belønningsannonser.",
     ],
   },
   {
@@ -59,7 +84,7 @@ const sections = [
   {
     title: "Internasjonale overføringer",
     body: [
-      "TycoonX og enkelte leverandører kan behandle opplysninger utenfor landet der du bor. Når GDPR eller tilsvarende begrensninger for internasjonale overføringer gjelder, bruker vi ved behov en egnet rettslig overføringsmekanisme, som en beslutning om tilstrekkelig beskyttelsesnivå, EUs standard personvernbestemmelser eller en annen anerkjent garanti. Internasjonale overføringer bygger ikke bare på en påstand om at bruk av TycoonX innebærer samtykke.",
+      "TycoonX og enkelte leverandører kan behandle opplysninger utenfor landet der du bor. Når GDPR eller tilsvarende begrensninger for internasjonale overføringer gjelder, bruker vi ved behov en egnet rettslig overføringsmekanisme, som en beslutning om tilstrekkelig beskyttelsesnivå, EUs standard personvernbestemmelser eller en annen anerkjent garanti. Internasjonale overføringer bygger ikke bare på en påstand om at bruk av TycoonX innebærer samtykke. Dette gjelder også AI- og reklameleverandørene beskrevet ovenfor, som kan behandle opplysninger i USA. For slike overføringer bygger vi på EU–USA-rammeverket for personvern (Data Privacy Framework) når leverandøren er sertifisert under det, og ellers på standard personvernbestemmelser.",
       "Når gjeldende lov gir deg rett til informasjon om garantiene som brukes ved en internasjonal overføring, kan du kontakte TycoonX Support for mer informasjon eller en tilgjengelig kopi av relevante garantier, med forbehold for lovlige sladdinger og tredjeparts konfidensialitetskrav.",
     ],
   },
@@ -67,7 +92,7 @@ const sections = [
     title: "Lagringstid",
     body: [
       "Vi beholder personopplysninger bare så lenge det med rimelighet er nødvendig for formålet og i ytterligere perioder som kreves eller tillates ved lov. Aktive konto- og spilldata kan lagres mens kontoen er aktiv; supportopplysninger i en rimelig periode for oppfølging og tvister; opplysninger om kjøp, refusjon, rettigheter, gjenoppretting, regnskap og skatt i perioder som kreves etter lov eller er nødvendige for avtaleoppfyllelse, svindelforebygging eller tvister; og sikkerhets-, svindel-, exploit-, modererings- og revisjonslogger i en rimelig periode som er nødvendig for å beskytte tjenesten, undersøke hendelser eller forsvare krav.",
-      "Privat kommunikasjon lagres ikke på ubestemt tid bare fordi den en gang ble gjennomgått som ledd i moderering. Lengre lagring må ha et eget lovlig behov, som en aktiv tvist, sikkerhetsundersøkelse, rettskrav eller rettslig forpliktelse. Sikkerhetskopier kan bestå i en begrenset backup-syklus før de slettes eller overskrives. Anonymiserte eller reelt aggregerte data kan beholdes når de ikke lenger identifiserer en person.",
+      "Privat kommunikasjon lagres ikke på ubestemt tid bare fordi den en gang ble gjennomgått som ledd i moderering. Lengre lagring må ha et eget lovlig behov, som en aktiv tvist, sikkerhetsundersøkelse, rettskrav eller rettslig forpliktelse. Sikkerhetskopier kan bestå i en begrenset backup-syklus før de slettes eller overskrives. Anonymiserte eller reelt aggregerte data kan beholdes når de ikke lenger identifiserer en person. AI-leverandører lagrer forespørselsdata bare i den begrensede perioden som tillates etter deres forretnings-API-vilkår, vanligvis for overvåking av misbruk, med mindre loven krever lengre lagring.",
     ],
   },
   {
@@ -102,7 +127,7 @@ const sections = [
   {
     title: "Automatisert sikkerhet og moderering",
     body: [
-      "TycoonX kan bruke automatiserte regler, signaler eller systemer for å identifisere mistenkelig aktivitet, spam, svindel, krenkende innhold, exploit-mønstre, ugyldige kjøp eller annen atferd som kan true brukere eller tjenesten. Automatiserte signaler kan føre til gjennomgang, midlertidige begrensninger, moderering eller etterforskning.",
+      "TycoonX kan bruke automatiserte regler, signaler eller systemer for å identifisere mistenkelig aktivitet, spam, svindel, krenkende innhold, exploit-mønstre, ugyldige kjøp eller annen atferd som kan true brukere eller tjenesten. Automatiserte signaler kan føre til gjennomgang, midlertidige begrensninger, moderering eller etterforskning. Fellesskapsinnhold kontrolleres også av AI-moderering, som beskrevet i avsnittet AI-tjenester.",
       "Når gjeldende lov begrenser utelukkende automatiserte avgjørelser som har rettsvirkning eller tilsvarende betydelig virkning, vil CK-Labs bruke de sikkerhetstiltakene som kreves, blant annet menneskelig involvering eller gjennomgang der loven krever det. Rettigheter knyttet til slike avgjørelser berøres ikke.",
     ],
   },

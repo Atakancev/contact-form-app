@@ -22,13 +22,13 @@ const sections = [
   {
     title: 'Pourquoi nous traitons ces informations',
     body: [
-      'Nous traitons les informations afin de créer et sécuriser les comptes, faire fonctionner et synchroniser TycoonX, livrer et restaurer les achats valides, empêcher les attributions en double et la fraude, détecter la triche ou les exploits, enquêter sur les incidents, corriger un état de jeu invalide, fournir le support, modérer les fonctions communautaires, faire respecter les Conditions d’utilisation et les Règles communautaires, diagnostiquer les problèmes techniques, améliorer le Service, envoyer des informations opérationnelles ou juridiques et respecter nos obligations légales.',
+      'Nous traitons les informations afin de créer et sécuriser les comptes, faire fonctionner et synchroniser TycoonX, livrer et restaurer les achats valides, empêcher les attributions en double et la fraude, détecter la triche ou les exploits, enquêter sur les incidents, corriger un état de jeu invalide, fournir le support, modérer les fonctions communautaires, faire respecter les Conditions d’utilisation et les Règles communautaires, diagnostiquer les problèmes techniques, améliorer le Service, envoyer des informations opérationnelles ou juridiques et respecter nos obligations légales. Nous utilisons aussi des services d’IA pour modérer les contenus communautaires, répondre aux demandes d’assistance, faire fonctionner l’assistant intégré au jeu, traduire des textes à la demande et rédiger des actualités du jeu, et nous affichons des publicités avec récompense facultatives.',
     ],
   },
   {
     title: 'Bases juridiques',
     body: [
-      'Lorsque le RGPD ou une règle similaire s’applique, nous utilisons la base juridique adaptée au traitement concerné : exécution du contrat pour le gameplay, l’accès au compte, la livraison des achats et le support ; intérêts légitimes pour la sécurité, la lutte contre la fraude, l’intégrité du jeu, les diagnostics, une modération proportionnée et la défense de droits lorsque ces intérêts ne sont pas supplantés par les droits des personnes ; obligations légales pour les enregistrements obligatoires ou demandes d’autorités ; et consentement lorsque la loi l’exige pour un traitement facultatif.',
+      'Lorsque le RGPD ou une règle similaire s’applique, nous utilisons la base juridique adaptée au traitement concerné : exécution du contrat pour le gameplay, l’accès au compte, la livraison des achats et le support ; intérêts légitimes pour la sécurité, la lutte contre la fraude, l’intégrité du jeu, les diagnostics, une modération proportionnée et la défense de droits lorsque ces intérêts ne sont pas supplantés par les droits des personnes ; obligations légales pour les enregistrements obligatoires ou demandes d’autorités ; et consentement lorsque la loi l’exige pour un traitement facultatif, par exemple pour la publicité personnalisée et pour le stockage ou la lecture d’informations sur votre appareil à des fins publicitaires lorsque l’article 25 du TDDDG allemand ou des règles ePrivacy similaires exigent un consentement.',
       'Le simple fait d’utiliser TycoonX n’est pas considéré comme un consentement à un traitement qui nécessite légalement un consentement. Lorsque celui-ci est requis, nous le demandons séparément et il peut être retiré pour l’avenir.',
     ],
   },
@@ -44,6 +44,32 @@ const sections = [
     body: [
       'Nous ne vendons pas les données personnelles. Nous pouvons partager uniquement ce qui est raisonnablement nécessaire avec des prestataires qui prennent en charge l’hébergement, les bases de données, l’authentification, le stockage, l’analyse, les diagnostics, la modération, les communications, les notifications ou la sécurité ; avec des partenaires de plateforme ou de paiement tels qu’Apple, Google, Xsolla ou d’autres prestataires autorisés pour la validation des achats, la restauration, les remboursements, les révocations, la fraude et les litiges ; avec d’autres joueurs lorsque vous utilisez volontairement des fonctions publiques ou sociales ; avec les autorités lorsque la loi l’impose ; et avec les parties concernées par un transfert d’activité légal.',
       'Apple, Google, Xsolla, des banques, réseaux de cartes ou autres participants au paiement peuvent agir comme responsables du traitement indépendants pour certaines de leurs propres opérations de paiement, lutte contre la fraude, fiscalité, gestion de compte ou de plateforme. Leurs propres politiques de confidentialité et obligations légales s’appliquent alors à ces traitements indépendants. TycoonX utilise actuellement notamment une infrastructure telle que Supabase pour certaines parties de son backend, et les prestataires sont soumis aux garanties contractuelles et légales applicables.',
+      'Les services d’IA tiers ne sont pas exemptés de ces règles. Les services d’IA utilisés par TycoonX et les données qu’ils reçoivent sont décrits dans la section Services d’IA ci-dessous.',
+    ],
+  },
+  {
+    title: 'Services d’IA',
+    body: [
+      'TycoonX utilise des services d’IA tiers pour les fonctions ci-dessous. Lorsqu’une fonction est exécutée, nous envoyons au prestataire le texte ou l’image dont il a besoin ainsi que le contexte minimal nécessaire, tel qu’un identifiant de joueur ou un nom d’affichage, la langue et les données de jeu pertinentes pour la demande. Nous n’envoyons pas votre adresse e-mail, votre mot de passe ou vos données de paiement aux prestataires d’IA.',
+      'Modération communautaire (OpenAI) : les messages de chat, noms d’affichage, textes de profil, livres, lettres, publications, œuvres et signalements que vous envoyez ou publiez sont vérifiés afin de détecter le spam, les arnaques, le harcèlement, les discours haineux, les contenus sexuels, la violence et les autres contenus interdits par les Conditions d’utilisation et les Règles communautaires.',
+      'Centre d’assistance (OpenAI) : les messages et pièces jointes de votre ticket, ainsi que les données de compte et de jeu nécessaires pour répondre à la question, servent à rédiger ou envoyer des réponses de l’IA TycoonX et à préparer des dossiers pour l’équipe.',
+      'Assistant intégré au jeu (OpenAI) : les questions que vous posez à l’assistant et les informations de jeu nécessaires pour y répondre.',
+      'Traduction (OpenAI, Google Gemini, DeepL, et OpenRouter comme service d’acheminement vers ces modèles) : le texte que vous demandez à TycoonX de traduire. Une demande peut être envoyée à plusieurs de ces prestataires afin d’utiliser la réponse la plus rapide.',
+      'Actualités et événements du jeu (OpenAI) : les messages publics du chat, les publications publiques, les noms d’affichage et l’activité publique du jeu servent à rédiger les numéros d’actualités du jeu et à aider à évaluer les participations aux événements. Les numéros d’actualités peuvent mentionner des noms d’affichage et citer des messages publics.',
+      'Candidatures à un rôle (OpenAI) : vos réponses lors de l’entretien avec l’IA lorsque vous candidatez à un rôle communautaire.',
+      'Les réponses de l’IA TycoonX dans le Centre d’assistance, les réponses de l’assistant intégré au jeu et les numéros d’actualités du jeu sont générés par l’IA.',
+      'Nous utilisons les services d’API professionnels de ces prestataires. Selon leurs conditions, les prestataires traitent les données pour notre compte, ne peuvent pas les utiliser pour entraîner leurs modèles et ne peuvent les conserver que pendant une durée limitée à des fins de détection d’abus ou lorsque la loi l’exige. Les prestataires peuvent traiter les données aux États-Unis.',
+      'Nous nous fondons sur l’exécution du contrat pour les fonctions que vous utilisez à votre demande (traduction, assistant et assistance) et sur nos intérêts légitimes pour la modération, la sécurité et les actualités du jeu. La modération est une condition d’utilisation des fonctions communautaires ; la traduction et l’assistant sont facultatifs. Vous pouvez vous opposer au traitement fondé sur des intérêts légitimes.',
+      'Les résultats de l’IA peuvent masquer, mettre en attente ou archiver automatiquement des contenus individuels. Les restrictions de compte et bannissements, les décisions des tribunaux et des officiers, ainsi que les décisions de remboursement ou de compensation ne sont pas prises par l’IA seule. Si vous pensez qu’un contenu a été retiré par erreur, contactez le Support TycoonX ou utilisez le recours intégré à l’application, et une personne l’examinera.',
+    ],
+  },
+  {
+    title: 'Publicité',
+    body: [
+      'TycoonX affiche des publicités avec récompense facultatives, par exemple lorsque vous choisissez de regarder une publicité pour recevoir de l’énergie. Les publicités ne s’affichent que lorsque vous choisissez d’en regarder une. Nous utilisons Google AdMob (Google Ireland Limited dans l’EEE et en Suisse, Google LLC ailleurs), qui agit en tant que responsable du traitement indépendant pour son propre traitement publicitaire conformément aux Règles de confidentialité de Google.',
+      'Lorsqu’une publicité est demandée, Google peut recevoir votre adresse IP, le type d’appareil, le système d’exploitation, la version de l’application, la langue, une localisation approximative déduite de l’adresse IP, les demandes de publicité, les impressions, les clics, les visionnages terminés et les événements de récompense, vos choix de consentement, ainsi que l’identifiant publicitaire de l’appareil (IDFA sur iOS, identifiant publicitaire sur Android) lorsque vos réglages et vos choix le permettent.',
+      'Dans l’EEE, au Royaume-Uni et en Suisse, TycoonX affiche le message de consentement de Google avant toute demande de publicité. Les publicités ne sont personnalisées que si vous l’acceptez. Si vous refusez, Google peut afficher des publicités non personnalisées ou limitées, qui utilisent néanmoins des données techniques et d’appareil pour diffuser les publicités, limiter la fréquence d’affichage, prévenir la fraude et mesurer les performances. Sur iOS, votre identifiant publicitaire n’est utilisé que si vous autorisez le suivi dans la demande de suivi d’Apple.',
+      'Vous pouvez modifier votre choix à tout moment dans TycoonX sous Profil, Options de confidentialité (lorsqu’elles sont affichées pour votre région), sur iOS sous Réglages, Confidentialité et sécurité, Suivi, et sur Android sous Paramètres, Confidentialité, Publicités. Le retrait du consentement n’affecte pas les traitements antérieurs. Refuser les publicités personnalisées ne supprime pas la possibilité de regarder des publicités avec récompense.',
     ],
   },
   {
@@ -57,7 +83,7 @@ const sections = [
   {
     title: 'Transferts internationaux',
     body: [
-      'TycoonX et certains prestataires peuvent traiter des informations en dehors de votre pays de résidence. Lorsque le RGPD ou une autre règle limite ces transferts, nous utilisons un mécanisme juridique approprié lorsque cela est nécessaire, par exemple une décision d’adéquation, les clauses contractuelles types ou une autre garantie reconnue. Un transfert international n’est pas fondé uniquement sur l’idée que l’utilisation de TycoonX vaudrait consentement.',
+      'TycoonX et certains prestataires peuvent traiter des informations en dehors de votre pays de résidence. Lorsque le RGPD ou une autre règle limite ces transferts, nous utilisons un mécanisme juridique approprié lorsque cela est nécessaire, par exemple une décision d’adéquation, les clauses contractuelles types ou une autre garantie reconnue. Un transfert international n’est pas fondé uniquement sur l’idée que l’utilisation de TycoonX vaudrait consentement. Cela inclut les prestataires d’IA et de publicité décrits ci-dessus, qui peuvent traiter des données aux États-Unis ; pour ces transferts, nous nous appuyons sur le Cadre de protection des données UE–États-Unis lorsque le prestataire y est certifié et, à défaut, sur les clauses contractuelles types.',
       'Lorsque le droit applicable vous donne le droit d’obtenir des informations sur les garanties utilisées pour un transfert international, vous pouvez contacter le Support TycoonX afin de demander des informations complémentaires ou une copie disponible des garanties pertinentes, sous réserve des occultations légales et obligations de confidentialité envers des tiers.',
     ],
   },
@@ -65,7 +91,7 @@ const sections = [
     title: 'Durée de conservation',
     body: [
       'Nous conservons les données personnelles uniquement pendant la durée raisonnablement nécessaire à leur finalité ainsi que pendant les périodes supplémentaires exigées ou autorisées par la loi. Les données de compte et de jeu actives peuvent être conservées tant que le compte est actif ; les dossiers de support pendant une durée raisonnable permettant le suivi et le traitement des litiges ; les données d’achat, remboursement, droit, restauration, comptabilité et fiscalité pendant les périodes nécessaires au respect de la loi, à l’exécution du contrat, à la prévention de la fraude ou à la gestion d’un litige ; et les journaux de sécurité, lutte contre la fraude, exploits, modération et audit pendant une durée raisonnable nécessaire à la protection du Service, l’enquête sur un incident ou la défense de droits.',
-      'Les communications privées ne sont pas conservées indéfiniment simplement parce qu’elles ont été examinées une fois dans le cadre d’une modération. Une conservation plus longue doit reposer sur un besoin licite distinct, par exemple un litige en cours, une enquête de sécurité, une réclamation juridique ou une obligation légale. Les sauvegardes peuvent subsister pendant un cycle de sauvegarde limité avant suppression ou écrasement. Les données anonymisées ou véritablement agrégées peuvent être conservées lorsqu’elles ne permettent plus d’identifier une personne.',
+      'Les communications privées ne sont pas conservées indéfiniment simplement parce qu’elles ont été examinées une fois dans le cadre d’une modération. Une conservation plus longue doit reposer sur un besoin licite distinct, par exemple un litige en cours, une enquête de sécurité, une réclamation juridique ou une obligation légale. Les sauvegardes peuvent subsister pendant un cycle de sauvegarde limité avant suppression ou écrasement. Les données anonymisées ou véritablement agrégées peuvent être conservées lorsqu’elles ne permettent plus d’identifier une personne. Les prestataires d’IA ne conservent les données des demandes que pendant la durée limitée autorisée par leurs conditions d’API professionnelles, généralement à des fins de détection d’abus, sauf si la loi exige une durée plus longue.',
     ],
   },
   {
@@ -100,7 +126,7 @@ const sections = [
   {
     title: 'Sécurité et modération automatisées',
     body: [
-      'TycoonX peut utiliser des règles, signaux ou systèmes automatisés afin d’identifier une activité suspecte, du spam, une fraude, du contenu abusif, des schémas d’exploit, des achats invalides ou d’autres comportements susceptibles de menacer les utilisateurs ou le Service. Ces signaux automatisés peuvent conduire à une vérification, une restriction temporaire, une modération ou une enquête.',
+      'TycoonX peut utiliser des règles, signaux ou systèmes automatisés afin d’identifier une activité suspecte, du spam, une fraude, du contenu abusif, des schémas d’exploit, des achats invalides ou d’autres comportements susceptibles de menacer les utilisateurs ou le Service. Ces signaux automatisés peuvent conduire à une vérification, une restriction temporaire, une modération ou une enquête. Les contenus communautaires sont aussi vérifiés par une modération par IA, comme décrit dans la section Services d’IA.',
       'Lorsque le droit applicable limite les décisions prises exclusivement de manière automatisée qui produisent des effets juridiques ou des effets similaires importants, CK-Labs applique les garanties requises, notamment une intervention ou un examen humain lorsque la loi l’impose. Les droits liés à ce type de décision restent inchangés.',
     ],
   },
@@ -129,7 +155,7 @@ export default function FrenchTycoonXPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs · Français</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Politique de confidentialité</h1>
-          <p className="text-zinc-500 text-sm">Dernière mise à jour : 25 août 2026</p>
+          <p className="text-zinc-500 text-sm">Dernière mise à jour : 2 décembre 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             La présente Politique explique comment CK-Labs, exploitant de TycoonX, traite les données personnelles lorsque vous utilisez les applications mobiles ou web TycoonX, les sites web, le support, les fonctions communautaires et les services en ligne associés.
           </p>

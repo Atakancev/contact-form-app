@@ -26,6 +26,7 @@ const sections = [
       'Hesap oluşturmak, doğrulamak ve güvenli tutmak; TycoonX’i çalıştırmak ve kalıcı oyun durumunu senkronize etmek; Elmaslar ve VIP gibi ücretli içerikleri teslim etmek, geri yüklemek, doğrulamak ve uzlaştırmak için bilgi işleriz.',
       'Ayrıca mükerrer teslimatı, sahte makbuzları, ters ibraz kötüye kullanımını, hileyi, açık istismarını, yetkisiz aktarımı ve hesap ele geçirmeyi önlemek; olayları incelemek; bozulmuş veya geçersiz oyun durumunu düzeltmek; destek ve itiraz süreçlerini yürütmek; topluluk özelliklerini denetlemek; teknik sorunları teşhis etmek; hizmeti geliştirmek; güvenlik, satın alma, destek, yasal veya operasyonel bildirimleri göndermek ve yasal yükümlülükleri yerine getirmek için veri işleyebiliriz.',
       'Gerektiğinde hukuki talepleri oluşturmak, kullanmak veya savunmak amacıyla da ilgili verileri işleyebiliriz.',
+      'Ayrıca topluluk içeriklerini denetlemek, destek taleplerini yanıtlamak, oyun içi asistanı çalıştırmak, istek üzerine metin çevirmek ve oyun içi haberler yazmak için yapay zekâ hizmetleri kullanırız; ayrıca isteğe bağlı ödüllü reklamlar gösteririz.',
     ],
   },
   {
@@ -35,7 +36,7 @@ const sections = [
       'Sözleşmenin ifası: hesap erişimi, oyun hizmeti, senkronize oyun durumu, satın alma teslimi, geçerli hakların geri yüklenmesi ve destek gibi sizden talep edilen Hizmeti sunmak için gerekli işlemler.',
       'Meşru menfaatler: hesapları ve altyapıyı koruma, dolandırıcılık ve hileyi önleme, oyun ekonomisinin bütünlüğünü koruma, teknik sorunları teşhis etme, hukuki talepleri savunma, ölçülü topluluk moderasyonu ve TycoonX’i geliştirme gibi amaçlar; ancak bu menfaatler hak ve özgürlükleriniz karşısında üstün gelmediğinde.',
       'Yasal yükümlülük: muhasebe, vergi, tüketici koruması, geçerli makam talepleri ve kanunen gerekli kayıt tutma gibi zorunlu işlemler.',
-      'Açık rıza: belirli pazarlama, çerez, analiz veya isteğe bağlı özellikler gibi hukuken rıza gerektiren işlemler. Rızanızı geleceğe yönelik olarak istediğiniz zaman geri çekebilirsiniz. TycoonX’i yalnızca kullanmanız, hukuken rıza gerektiren bir işleme verilmiş rıza olarak kabul edilmez.',
+      'Açık rıza: belirli pazarlama, çerez, analiz veya isteğe bağlı özellikler gibi hukuken rıza gerektiren işlemler; bunlara kişiselleştirilmiş reklamcılık ile Alman TDDDG’nin 25. maddesi veya benzer ePrivacy kuralları uyarınca rıza gerektiğinde reklam amacıyla cihazınızda bilgi saklanması ya da bu bilgilere erişilmesi de dahildir. Rızanızı geleceğe yönelik olarak istediğiniz zaman geri çekebilirsiniz. TycoonX’i yalnızca kullanmanız, hukuken rıza gerektiren bir işleme verilmiş rıza olarak kabul edilmez.',
     ],
   },
   {
@@ -56,6 +57,32 @@ const sections = [
       'Herkese açık veya çok oyunculu özelliklerde bilinçli olarak paylaştığınız profil bilgileri, sohbetler, sıralamalar, şirket üyeliği, pazar ilanları veya herkese açık oyun hareketleri diğer oyuncular tarafından görülebilir.',
       'Hukuken zorunlu olduğunda, güvenliği sağlamak, dolandırıcılığı önlemek, olayları incelemek veya hukuki talepleri oluşturmak, kullanmak ya da savunmak için gerekli olduğunda yetkili mercilerle veya diğer yasal alıcılarla bilgi paylaşabiliriz.',
       'TycoonX veya CK-Labs yeniden yapılandırılır, satılır, birleşir, finanse edilir veya devredilirse ilgili bilgiler geçerli veri koruma hukukuna, gerekli bildirime ve diğer güvencelere tabi olarak bu işlemin parçası şeklinde aktarılabilir.',
+      'Üçüncü taraf yapay zekâ hizmetleri bu kurallardan muaf değildir. TycoonX’in kullandığı yapay zekâ hizmetleri ve aldıkları veriler aşağıdaki Yapay Zekâ Hizmetleri bölümünde açıklanmıştır.',
+    ],
+  },
+  {
+    title: 'Yapay Zekâ Hizmetleri',
+    body: [
+      'TycoonX, aşağıdaki özellikler için üçüncü taraf yapay zekâ hizmetleri kullanır. Bir özellik çalıştığında sağlayıcıya gereken metni veya görseli ve gereken asgari bağlamı, örneğin oyuncu kimliğini veya görünen adı, dili ve isteğe ilişkin oyun kayıtlarını göndeririz. Yapay zekâ sağlayıcılarına e-posta adresinizi, parolanızı veya ödeme bilgilerinizi göndermeyiz.',
+      'Topluluk moderasyonu (OpenAI): gönderdiğiniz veya yayımladığınız sohbet mesajları, görünen adlar, profil metinleri, kitaplar, mektuplar, gönderiler, sanat eserleri ve raporlar; spam, dolandırıcılık, taciz, nefret söylemi, cinsel içerik, şiddet ve TycoonX Koşulları ile Topluluk Standartları’nın yasakladığı diğer içerikler bakımından kontrol edilir.',
+      'Destek Merkezi (OpenAI): destek talebi mesajlarınız ve ekleriniz ile soruyu yanıtlamak için gereken hesap ve oyun kayıtları, TycoonX yapay zekâsından yanıt taslağı hazırlamak veya göndermek ve personel için dosyalar hazırlamak amacıyla kullanılır.',
+      'Oyun içi asistan (OpenAI): asistana sorduğunuz sorular ve bunları yanıtlamak için gereken oyun bilgileri.',
+      'Çeviri (OpenAI, Google Gemini, DeepL ve bu modeller için yönlendirme hizmeti olarak OpenRouter): TycoonX’ten çevirmesini istediğiniz metin. En hızlı yanıtın kullanılabilmesi için bir istek bu sağlayıcılardan birden fazlasına gönderilebilir.',
+      'Oyun içi haberler ve etkinlikler (OpenAI): herkese açık sohbet mesajları, herkese açık gönderiler, görünen adlar ve herkese açık oyun etkinliği; oyun içi haber sayılarını yazmak ve etkinlik katılımlarının değerlendirilmesine yardımcı olmak için kullanılır. Haber sayılarında görünen adlar anılabilir ve herkese açık mesajlardan alıntı yapılabilir.',
+      'Rol başvuruları (OpenAI): bir topluluk rolüne başvurduğunuzda yapay zekâ mülakatındaki yanıtlarınız.',
+      'Destek Merkezi’ndeki TycoonX yapay zekâsı yanıtları, oyun içi asistanın cevapları ve oyun içi haber sayıları yapay zekâ tarafından üretilir.',
+      'Bu sağlayıcıların kurumsal API hizmetlerini kullanırız. Bu şartlar uyarınca sağlayıcılar verileri bizim adımıza işler, verileri modellerini eğitmek için kullanamaz ve yalnızca kötüye kullanım izleme amacıyla veya hukukun gerektirdiği ölçüde sınırlı bir süre saklayabilir. Sağlayıcılar verileri Amerika Birleşik Devletleri’nde işleyebilir.',
+      'Talebiniz üzerine kullandığınız özellikler (çeviri, asistan ve destek) için sözleşmenin ifasına; moderasyon, güvenlik ve oyun içi haberler için meşru menfaatlerimize dayanırız. Moderasyon topluluk özelliklerini kullanmanın bir koşuludur; çeviri ve asistan isteğe bağlıdır. Meşru menfaate dayanan işlemeye itiraz edebilirsiniz.',
+      'Yapay zekâ sonuçları tek tek içerikleri otomatik olarak gizleyebilir, bekletebilir veya arşivleyebilir. Hesap kısıtlamaları ve yasaklar, mahkeme ve görevli kararları ile iade veya tazminat kararları yalnızca yapay zekâ tarafından verilmez. Bir içeriğin yanlışlıkla kaldırıldığını düşünüyorsanız TycoonX Destek ile iletişime geçin veya uygulama içi itirazı kullanın; bir kişi inceleyecektir.',
+    ],
+  },
+  {
+    title: 'Reklamlar',
+    body: [
+      'TycoonX, örneğin enerji kazanmak için reklam izlemeyi seçtiğinizde gösterilen isteğe bağlı ödüllü reklamlar sunar. Reklamlar yalnızca siz izlemeyi seçtiğinizde gösterilir. Google AdMob’u kullanırız (AEA ve İsviçre’de Google Ireland Limited, diğer yerlerde Google LLC); Google, kendi reklam işlemesi bakımından Google Gizlilik Politikası uyarınca bağımsız veri sorumlusu olarak hareket eder.',
+      'Reklam istendiğinde Google; IP adresinizi, cihaz türünü, işletim sistemini, uygulama sürümünü, dili, IP adresinden türetilen yaklaşık konumu, reklam isteklerini, gösterimleri, tıklamaları, tamamlanan izlemeleri ve ödül olaylarını, rıza tercihlerinizi ve ayarlarınız ile tercihleriniz izin verdiğinde cihazın reklam tanımlayıcısını (iOS’ta IDFA, Android’de Reklam Kimliği) alabilir.',
+      'AEA, Birleşik Krallık ve İsviçre’de TycoonX, herhangi bir reklam istenmeden önce Google’ın rıza mesajını gösterir. Reklamlar yalnızca kabul ederseniz kişiselleştirilir. Kabul etmezseniz Google, reklamları sunmak, bir reklamın ne sıklıkta gösterileceğini sınırlamak, dolandırıcılığı önlemek ve performansı ölçmek için yine cihaz ve teknik verileri kullanan kişiselleştirilmemiş veya sınırlı reklamlar gösterebilir. iOS’ta reklam tanımlayıcınız yalnızca Apple’ın izleme istemine izin verirseniz kullanılır.',
+      'Tercihinizi istediğiniz zaman TycoonX’te Profil, Gizlilik seçenekleri bölümünden (bölgeniz için gösterildiğinde), iOS’ta Ayarlar, Gizlilik ve Güvenlik, İzleme bölümünden ve Android’de Ayarlar, Gizlilik, Reklamlar bölümünden değiştirebilirsiniz. Rızanın geri çekilmesi önceki işlemeyi etkilemez. Kişiselleştirilmiş reklamları reddetmek ödüllü reklam izleme seçeneğini ortadan kaldırmaz.',
     ],
   },
   {
@@ -70,7 +97,7 @@ const sections = [
     title: 'Uluslararası veri aktarımları',
     body: [
       'TycoonX ve bazı hizmet sağlayıcıları verileri ikamet ettiğiniz ülkenin dışında işleyebilir.',
-      'GDPR veya benzer aktarım kısıtlamaları uygulandığında, gerektiği ölçüde yeterlilik kararı, Standart Sözleşme Maddeleri veya hukuken tanınan başka bir uygun aktarım mekanizması kullanırız. Uluslararası aktarım yalnızca “TycoonX’i kullanmak rızadır” yaklaşımına dayanmaz.',
+      'GDPR veya benzer aktarım kısıtlamaları uygulandığında, gerektiği ölçüde yeterlilik kararı, Standart Sözleşme Maddeleri veya hukuken tanınan başka bir uygun aktarım mekanizması kullanırız. Uluslararası aktarım yalnızca “TycoonX’i kullanmak rızadır” yaklaşımına dayanmaz. Bu durum yukarıda açıklanan yapay zekâ ve reklam sağlayıcılarını da kapsar; bu sağlayıcılar verileri Amerika Birleşik Devletleri’nde işleyebilir. Bu aktarımlarda, sağlayıcı AB-ABD Veri Gizliliği Çerçevesi (EU-U.S. Data Privacy Framework) kapsamında sertifikalıysa bu çerçeveye, aksi halde Standart Sözleşme Maddeleri’ne dayanırız.',
       'Geçerli hukuk size kullanılan aktarım güvenceleri hakkında bilgi isteme hakkı veriyorsa TycoonX Destek ile iletişime geçerek, hukuka uygun karartmalar ve üçüncü taraf gizliliği saklı kalmak üzere, daha fazla bilgi veya mevcut güvencelerin bir kopyasını talep edebilirsiniz.',
     ],
   },
@@ -81,7 +108,7 @@ const sections = [
       'Aktif hesap ve oyun verileri hesap aktif kaldığı sürece ve Hizmeti sunmak için gerektiği müddetçe; destek kayıtları takip, ihtilaf, kötüye kullanım veya hukuki talepler için makul bir süre; satın alma, iade, hak, geri yükleme, işlem, muhasebe ve vergi kayıtları ise yasal, sözleşmesel, dolandırıcılık önleme veya ihtilaf amaçlı süreler boyunca saklanabilir.',
       'Güvenlik, dolandırıcılık önleme, açık istismarı, moderasyon ve denetim kayıtları Hizmeti korumak, tekrar eden kötüye kullanımı tespit etmek, olayları incelemek veya talepleri savunmak için makul bir süre saklanabilir.',
       'Özel iletişimler yalnızca bir kez moderasyon için incelendi diye süresiz saklanmaz. Daha uzun saklama için aktif ihtilaf, güvenlik incelemesi, hukuki talep veya yasal yükümlülük gibi ayrı ve geçerli bir gerekçe bulunmalıdır.',
-      'Yedekler sınırlı yedekleme yaşam döngüsü boyunca silinmeden veya üzerine yazılmadan önce kalabilir. Bir kişiyi artık belirlemeyen anonimleştirilmiş veya gerçekten toplulaştırılmış veriler daha uzun tutulabilir.',
+      'Yedekler sınırlı yedekleme yaşam döngüsü boyunca silinmeden veya üzerine yazılmadan önce kalabilir. Bir kişiyi artık belirlemeyen anonimleştirilmiş veya gerçekten toplulaştırılmış veriler daha uzun tutulabilir. Yapay zekâ sağlayıcıları, hukuk daha uzun süre gerektirmedikçe, istek verilerini yalnızca kurumsal API şartlarının izin verdiği sınırlı süre, genellikle kötüye kullanım izleme amacıyla saklar.',
       'Hesap silindiğinde artık gerekli olmayan kişisel verileri, yasal saklama yükümlülükleri, geçerli hakların geri yüklenmesi için gereken asgari kanıtlar ve teknik yedekleme döngüleri saklı kalmak üzere siler veya anonimleştiririz.',
     ],
   },
@@ -123,7 +150,7 @@ const sections = [
     title: 'Otomatik güvenlik ve moderasyon',
     body: [
       'TycoonX; şüpheli faaliyet, spam, dolandırıcılık, kötüye kullanım içeren içerik, açık istismarı örüntüleri, geçersiz satın alımlar veya kullanıcıları ya da Hizmeti tehdit edebilecek başka davranışları belirlemek için otomatik kurallar, sinyaller veya sistemler kullanabilir.',
-      'Otomatik sinyaller inceleme, geçici kısıtlama, moderasyon veya soruşturmayı tetikleyebilir.',
+      'Otomatik sinyaller inceleme, geçici kısıtlama, moderasyon veya soruşturmayı tetikleyebilir. Topluluk içerikleri ayrıca Yapay Zekâ Hizmetleri bölümünde açıklandığı şekilde yapay zekâ moderasyonuyla da kontrol edilir.',
       'Geçerli hukuk yalnızca otomatik işlemeye dayanan ve hukuki veya benzer ölçüde önemli sonuç doğuran kararları sınırlandırıyorsa CK-Labs, hukukun gerektirdiği yerlerde insan müdahalesi veya incelemesi dahil gerekli güvenceleri uygular.',
     ],
   },
@@ -153,7 +180,7 @@ export default function TycoonXTurkishPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs · Türkçe</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Gizlilik Politikası</h1>
-          <p className="text-zinc-500 text-sm">Son güncelleme: 25 Ağustos 2026</p>
+          <p className="text-zinc-500 text-sm">Son güncelleme: 2 Aralık 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             Bu Gizlilik Politikası, TycoonX’in işletmecisi CK-Labs’ın TycoonX mobil ve web uygulamalarını, internet sitelerini, destek hizmetlerini, topluluk özelliklerini ve bağlantılı çevrim içi hizmetleri kullandığınızda kişisel verilerinizi nasıl işlediğini açıklar. Hukuken rıza gereken işlemlerde rızanız ayrıca istenir; TycoonX’i kullanmanız tek başına böyle bir rıza sayılmaz.
           </p>
