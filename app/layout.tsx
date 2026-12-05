@@ -12,6 +12,7 @@ import RealMoneyTradingNotice from "./tycoonx-legal/RealMoneyTradingNotice";
 import OfficialPurchaseRefundNotice from "./tycoonx-legal/OfficialPurchaseRefundNotice";
 import ControllerIdentityPrivacyNotice from "./tycoonx-legal/ControllerIdentityPrivacyNotice";
 import PersonalDataBreachPrivacyNotice from "./tycoonx-legal/PersonalDataBreachPrivacyNotice";
+import SiteFooter from "./SiteFooter";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -53,6 +54,7 @@ export default function RootLayout({
         <OfficialPurchaseRefundNotice />
         <ControllerIdentityPrivacyNotice />
         <PersonalDataBreachPrivacyNotice />
+        <SiteFooter />
       </body>
     </html>
   );

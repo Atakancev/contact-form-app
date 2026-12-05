@@ -46,6 +46,11 @@ export default function TycoonXImpressum() {
           </section>
 
           <section className="rounded-xl border border-white/10 bg-[#111111] p-6">
+            <h2 className="text-xl font-semibold mb-4">Umsatzsteuer-ID</h2>
+            <p className="text-zinc-300">Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE464268003</p>
+          </section>
+
+          <section className="rounded-xl border border-white/10 bg-[#111111] p-6">
             <h2 className="text-xl font-semibold mb-4">Kontaktstelle nach dem Digital Services Act</h2>
             <p className="text-zinc-300 leading-relaxed mb-3">
               Soweit die Kontaktstellenpflichten nach Artikel 11 oder Artikel 12 der Verordnung (EU) 2022/2065 (Digital Services Act, DSA) auf die jeweilige TycoonX-Funktion anwendbar sind, ist die elektronische Kontaktstelle von CK-Labs:
@@ -83,11 +88,13 @@ export default function TycoonXImpressum() {
               <a href="/tycoonx-security" className="text-indigo-400 hover:text-indigo-300 transition">Security & Vulnerability Reporting</a>
               <a href="/tyconx-support" className="text-indigo-400 hover:text-indigo-300 transition">Support</a>
               <a href="/tycoonx-legal" className="text-indigo-400 hover:text-indigo-300 transition">Legal Languages</a>
+              <a href="/datenschutz" className="text-indigo-400 hover:text-indigo-300 transition">Website-Datenschutz</a>
+              <a href="/cookies" className="text-indigo-400 hover:text-indigo-300 transition">Cookies</a>
             </div>
           </section>
         </div>
 
-        <p className="text-zinc-600 text-xs mt-8">Stand: 28. August 2026</p>
+        <p className="text-zinc-600 text-xs mt-8">Stand: 5. Dezember 2026</p>
       </div>
     </main>
   );
