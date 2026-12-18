@@ -8,11 +8,12 @@ export const metadata: Metadata = {
 const link = 'text-emerald-400 underline underline-offset-4 hover:text-emerald-300';
 const sections: [string, string][] = [
   ['About the game', "Lilly's Grove is a garden game provided by Atakan Cevik, trading as CK-Labs, Germany. These terms cover your use of the app. Apple App Store or Google Play terms also apply to your download."],
-  ['Playing and saving', 'You may play offline. Your garden is saved on your device. Online garden backup, friend visits and garden transfer require an internet connection and may be unavailable from time to time. Keep a transfer code private; it can move your garden to another device and expires after 24 hours.'],
-  ['Your garden and shared content', 'You may choose a garden name and write a short stall sign. Do not use these fields to impersonate someone, infringe another person’s rights, or share private information. If you use friend features, other players may see your garden name, level and shared garden.'],
-  ['Fair use', 'Do not interfere with the game or its service, attempt unauthorized access, exploit errors, or use automated tools to disrupt the online features. Contact us to report a problem.'],
+  ['Playing and saving', 'The child-focused release is a single-player game that works offline. Your garden is saved on your device. Online garden backup, friend visits and garden transfers are turned off in this release. Earlier limited test builds may have included online features.'],
+  ['Your garden', 'You may choose a garden name and write a short stall sign. These remain in your local game save in the child-focused release. Please do not include personal or contact information in them.'],
+  ['Fair use', 'Do not interfere with the game, attempt unauthorized access, exploit errors, or use automated tools to disrupt the game. Contact us to report a problem.'],
   ['Game content', "The app, characters, artwork, music and software are owned by CK-Labs or its licensors. You may use the app for personal, non-commercial entertainment in line with these terms and the rules of the store where you downloaded it."],
-  ['Availability and changes', 'We may update the game, change features, or temporarily suspend online services for maintenance or security. Local play remains available where the installed version supports it. We will use reasonable efforts to announce material changes to these terms.'],
+  ['Children and caregivers', 'The game is designed for children and does not include player-to-player communication or online sharing in the child-focused release. Parents and guardians can contact CK-Labs with questions about the game or these terms.'],
+  ['Availability and changes', 'We may update the game or change its features. The game may be unavailable from time to time for maintenance or technical reasons. We will update these terms if the game’s features materially change.'],
   ['Liability and mandatory rights', 'Nothing in these terms limits liability where applicable law does not allow it to be limited, or removes consumer rights that apply to you.'],
   ['Contact', 'For questions about these terms, email info@ck-labs.de.'],
 ];
