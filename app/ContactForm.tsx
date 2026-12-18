@@ -11,6 +11,7 @@ const PROJECTS = [
   { label: 'TycoonX', icon: 'https://www.atakancevik.com/_next/image?url=%2Ftyconx.jpg&w=128&q=75' },
   { label: 'MafiaX', icon: 'https://www.atakancevik.com/_next/image?url=%2Fmafiax.jpg&w=128&q=75' },
   { label: 'CountFit', icon: 'https://www.atakancevik.com/_next/image?url=%2Fcountfit.jpg&w=128&q=75' },
+  { label: "Lilly's Grove", icon: null },
   { label: 'Memori', icon: 'https://www.atakancevik.com/_next/image?url=%2Fmemori.jpg&w=128&q=75' },
   { label: 'Keşan App', icon: null },
   { label: 'ChatCity', icon: null },
