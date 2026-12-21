@@ -12,19 +12,22 @@ export default function Cookies() {
       badge="CK Labs"
       title="Cookies & Endgerätezugriffe"
       intro="Informationen nach § 25 TDDDG und Art. 13 DSGVO darüber, welche Informationen diese Website auf Ihrem Endgerät speichert oder ausliest."
-      updated="5. Dezember 2026"
+      updated="22. Dezember 2026"
     >
       <Section title="Kurzfassung / Summary">
         <p>
-          Diese Website verwendet <strong className="text-white">keine</strong> Analyse-,
-          Tracking-, Werbe- oder Marketing-Cookies und keine vergleichbaren Technologien. Es werden
-          ausschließlich technisch unbedingt erforderliche Speicherzugriffe eingesetzt. Diese sind
-          nach § 25 Abs. 2 Nr. 2 TDDDG einwilligungsfrei; daher zeigen wir kein Cookie-Banner an.
+          Diese Website setzt Analyse-Cookies <strong className="text-white">nur mit Ihrer
+          Einwilligung</strong> ein, und zwar ausschließlich auf den Seiten mit Spielneuigkeiten und
+          Guides unter <em>/updates</em> (Google Analytics 4, Einwilligung über die Schaltfläche
+          „Besucherstatistik erlauben“ am Seitenende). Werbe- oder Marketing-Cookies verwenden wir
+          nicht. Alle anderen Speicherzugriffe sind technisch unbedingt erforderlich bzw. von Ihnen
+          ausdrücklich gewünscht (§ 25 Abs. 2 Nr. 2 TDDDG).
         </p>
         <p className="text-zinc-400 text-sm">
-          This website uses no analytics, tracking, advertising or marketing cookies. Only strictly
-          necessary technologies are used, which do not require consent under § 25(2) no. 2 TDDDG,
-          so no cookie banner is shown.
+          Analytics cookies are used only with your consent and only on the /updates game guide
+          pages (Google Analytics 4, opt-in button at the bottom of the page). No advertising or
+          marketing cookies are used. Everything else is strictly necessary or explicitly requested
+          by you.
         </p>
       </Section>
 
@@ -51,6 +54,24 @@ export default function Cookies() {
                   Einmal-Token für die jeweilige Formularübermittlung; keine dauerhaften Cookies
                 </td>
               </tr>
+              <tr className="border-b border-white/5 align-top">
+                <td className="py-2 pr-4">Google Analytics 4 (<code>_ga</code>, <code>_ga_J65W5YD24W</code>)</td>
+                <td className="py-2 pr-4">Besucherstatistik der Guide-Seiten; nur nach Einwilligung</td>
+                <td className="py-2 pr-4">Nur unter /updates</td>
+                <td className="py-2">Bis zu 2 Jahre bzw. bis zum Widerruf (Cookies werden beim Ausschalten gelöscht)</td>
+              </tr>
+              <tr className="border-b border-white/5 align-top">
+                <td className="py-2 pr-4">Lokaler Speicher <code>updates-analytics-consent</code></td>
+                <td className="py-2 pr-4">Merkt sich Ihre Entscheidung zur Besucherstatistik</td>
+                <td className="py-2 pr-4">Nur unter /updates</td>
+                <td className="py-2">Bis Sie ihn im Browser löschen</td>
+              </tr>
+              <tr className="border-b border-white/5 align-top">
+                <td className="py-2 pr-4">Lokaler Speicher <code>updates-lang-dismiss</code></td>
+                <td className="py-2 pr-4">Blendet den Sprachhinweis aus, nachdem Sie ihn angeklickt haben</td>
+                <td className="py-2 pr-4">Nur unter /updates</td>
+                <td className="py-2">Bis Sie ihn im Browser löschen</td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -62,20 +83,16 @@ export default function Cookies() {
 
       <Section title="Rechtsgrundlage">
         <p>
-          Der Speicherzugriff durch Turnstile ist unbedingt erforderlich, damit wir den von Ihnen
-          ausdrücklich gewünschten Dienst (Absenden eines Formulars) sicher bereitstellen können
-          (§ 25 Abs. 2 Nr. 2 TDDDG). Die damit verbundene Verarbeitung personenbezogener Daten
-          erfolgt auf Grundlage unseres berechtigten Interesses am Schutz vor Missbrauch
-          (Art. 6 Abs. 1 lit. f DSGVO). Einzelheiten finden Sie in unserer{' '}
-          <A href="/datenschutz">Datenschutzerklärung</A>.
+          Der Speicherzugriff durch Turnstile und die beiden Einträge im lokalen Speicher sind
+          unbedingt erforderlich bzw. dienen einer von Ihnen ausdrücklich gewünschten Funktion
+          (§ 25 Abs. 2 Nr. 2 TDDDG). Die Verarbeitung durch Turnstile erfolgt auf Grundlage unseres
+          berechtigten Interesses am Schutz vor Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
         </p>
-      </Section>
-
-      <Section title="Änderungen">
         <p>
-          Sollten wir künftig einwilligungspflichtige Technologien (z. B. Webanalyse) einsetzen,
-          holen wir vorher Ihre Einwilligung über ein Consent-Banner ein und aktualisieren diese
-          Seite.
+          Google Analytics 4 setzen wir nur mit Ihrer Einwilligung ein (§ 25 Abs. 1 TDDDG,
+          Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit über „Besucherstatistik ist an.
+          Ausschalten“ am Seitenende widerrufen. Einzelheiten finden Sie in unserer{' '}
+          <A href="/datenschutz#analytics">Datenschutzerklärung</A>.
         </p>
       </Section>
     </LegalPage>

@@ -19,7 +19,7 @@ export default function Datenschutz() {
           <A href="/tyconx-privacy-policy">TycoonX Privacy Policy</A>.
         </>
       }
-      updated="21. Dezember 2026"
+      updated="22. Dezember 2026"
     >
       <Section title="1. Verantwortlicher">
         <p>
@@ -82,7 +82,7 @@ export default function Datenschutz() {
             Nach der Eintragung senden wir Ihnen eine Bestätigungs-E-Mail mit einem Link
             (Double-Opt-in). Erst wenn Sie diesen Link anklicken, nehmen wir Sie in die Warteliste
             auf. Nicht bestätigte Eintragungen löschen wir nach 30 Tagen. Die E-Mails werden über
-            Resend (Plus Five Five, Inc., USA) versendet. Jede E-Mail enthält einen Abmeldelink.
+            Plunk bzw. Resend (Plus Five Five, Inc., USA) versendet; Plunk nutzt dafür Amazon SES in der EU. Jede E-Mail enthält einen Abmeldelink.
           </p>
           <p>
             Die Daten werden in einer Datenbank bei Supabase, Inc. (USA) mit Serverstandort
@@ -92,7 +92,7 @@ export default function Datenschutz() {
           <p>
             <em>English:</em> If you join the CrownX waitlist, we store your email address, language,
             the page you came from (if any), the consent wording and the time of signup, and use them
-            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
+            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
             stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing
             info@ck-labs.de or using the unsubscribe link in our emails.
           </p>
@@ -114,20 +114,57 @@ export default function Datenschutz() {
 
       <Section title="5. Übermittlung in Drittländer">
         <p>
-          Vercel, Resend, Cloudflare und Supabase haben ihren Sitz in den USA. Eine Übermittlung erfolgt auf
+          Vercel, Resend, Cloudflare und Supabase sowie Google LLC (nur bei eingewilligter Webanalyse) haben ihren Sitz in den USA. Eine Übermittlung erfolgt auf
           Grundlage des Angemessenheitsbeschlusses der EU-Kommission zum EU-U.S. Data Privacy
           Framework (Art. 45 DSGVO), soweit der Anbieter zertifiziert ist, und im Übrigen auf
           Grundlage von EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO).
         </p>
       </Section>
 
-      <Section title="6. Keine Analyse, kein Tracking, keine Werbung">
-        <p>
-          Diese Website setzt keine Webanalyse-, Tracking- oder Werbedienste ein und erstellt keine
-          Nutzungsprofile. Schriftarten werden lokal ausgeliefert. Eine automatisierte
-          Entscheidungsfindung einschließlich Profiling (Art. 22 DSGVO) findet nicht statt.
-        </p>
-      </Section>
+      <div id="analytics" className="scroll-mt-6">
+        <Section title="6. Webanalyse mit Einwilligung (Google Analytics 4) / Analytics">
+          <p>
+            Auf den Seiten mit Spielneuigkeiten und Guides unter <em>/updates</em> (auf kurzai.com,
+            atakancevik.com und ck-labs.de) können Sie über die Schaltfläche „Besucherstatistik
+            erlauben“ am Seitenende freiwillig in eine Webanalyse mit Google Analytics 4 einwilligen.
+            Ohne Ihre Einwilligung wird Google Analytics nicht geladen und es werden keine
+            Analyse-Cookies gesetzt. Auf allen übrigen Seiten dieser Website findet keine Webanalyse
+            statt.
+          </p>
+          <p>
+            Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Nach
+            Ihrer Einwilligung erfasst Google Analytics, welche Seiten Sie aufrufen, Ihre ungefähre
+            Herkunft, Gerät, Browser und Sprache sowie die Seite, von der Sie kamen, und speichert dazu
+            die Cookies <code>_ga</code> und <code>_ga_J65W5YD24W</code> (Speicherdauer bis zu
+            2 Jahre). Die Auswertung nutzen wir nur, um zu verstehen, welche Inhalte gelesen werden.
+            Google Signals und die Personalisierung von Werbung sind deaktiviert; wir setzen keine
+            Werbung ein. Die Analysedaten werden bei Google höchstens 14 Monate aufbewahrt.
+            Dabei kann eine Übermittlung an Google LLC in den USA stattfinden; Google LLC ist unter
+            dem EU-U.S. Data Privacy Framework zertifiziert (Art. 45 DSGVO).
+          </p>
+          <p>
+            Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG).
+            Sie können sie jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie am Seitenende
+            auf „Besucherstatistik ist an. Ausschalten“ klicken; dabei werden die Analyse-Cookies
+            gelöscht. Ihre Auswahl wird im lokalen Speicher Ihres Browsers gespeichert
+            (<code>updates-analytics-consent</code>). Weitere Informationen:{' '}
+            <A href="https://policies.google.com/privacy">Datenschutzerklärung von Google</A>.
+          </p>
+          <p>
+            Schriftarten werden lokal ausgeliefert. Eine automatisierte Entscheidungsfindung
+            einschließlich Profiling (Art. 22 DSGVO) findet nicht statt.
+          </p>
+          <p>
+            <em>English:</em> On the game guide pages under /updates you can opt in to Google
+            Analytics 4 with the button at the bottom of the page. Nothing is loaded and no analytics
+            cookies (<code>_ga</code>, <code>_ga_J65W5YD24W</code>, up to 2 years) are set before you
+            opt in. Google signals and ad personalisation are off, data is kept for at most 14 months,
+            and transfers to Google LLC (USA) rely on the EU-U.S. Data Privacy Framework. Legal basis
+            is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG); you can withdraw it at any time with
+            the same button, which deletes the cookies. No other page of this website uses analytics.
+          </p>
+        </Section>
+      </div>
 
       <Section title="7. Ihre Rechte">
         <p>Sie haben jederzeit das Recht auf:</p>
