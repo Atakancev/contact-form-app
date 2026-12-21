@@ -1,0 +1,30 @@
+# CK Labs Games
+
+> Guides and updates for three online multiplayer mobile games by CK Labs (Cologne, Germany): CrownX, TycoonX and MafiaX. Pages are available in English, German and Turkish.
+
+## CrownX – Medieval kingdom strategy
+
+Build your town, plan raids on the world map and grow with a guild that shortens timers, fills weekly chests and hunts relics together.
+
+- Where to play: Join the waitlist: https://kurzai.com/crownx-waitlist, Android closed test: https://play.google.com/apps/testing/com.cklabs.crownx
+- [CrownX guild guide: Guild Help, weekly chests, tech and relics](https://www.ck-labs.de/updates/en/crownx-83.html): CrownX guilds reward everyday cooperation: shorten timers, fill weekly chests, fund shared technology and hunt relics that strengthen every member.
+- [CrownX raids: build a shortlist worth coming back to](https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html): A good target can slip off your radar while you’re deciding where to send your army. CrownX’s Raid List gives you a place to keep those leads, along with the troops you used on your last attack.
+
+## TycoonX – Multiplayer business tycoon
+
+Start from zero, build supply chains with 400+ products, run a company with real players and take it public in one shared, player-driven economy.
+
+- Where to play: App Store: https://apps.apple.com/app/id6755660496, Google Play: https://play.google.com/store/apps/details
+- [A multiplayer company game where your co-founders are real: how companies work in TycoonX](https://www.atakancevik.com/updates/en/tycoonx-multiplayer-company-game.html): Want a multiplayer company game where you build a business with other players? How TycoonX companies work: founding, permissions, supply requests, reports, a virtual IPO and dividends.
+- [What makes the best multiplayer tycoon game? A checklist, and how TycoonX measures up](https://www.atakancevik.com/updates/en/best-multiplayer-tycoon-game.html): Looking for the best multiplayer tycoon game on iPhone or Android? Five things to check before you commit, and how TycoonX handles each with real players, supply chains and companies.
+
+## MafiaX – Online mafia strategy RPG
+
+Start on the street, take on jobs, join a Family, fly between 9 countries to trade and fight your way up the leaderboard against other players.
+
+- Where to play: App Store: https://apps.apple.com/app/id6744557816
+
+## More
+
+- [All guides](https://www.ck-labs.de/updates/index.html)
+- RSS: https://kurzai.com/updates/en.xml, https://kurzai.com/updates/de.xml, https://kurzai.com/updates/tr.xml

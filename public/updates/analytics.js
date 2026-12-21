@@ -31,6 +31,6 @@
     }
     location.reload();
   });
-  document.querySelector('main').append(button);
+  (document.getElementById('analytics-slot') || document.querySelector('main')).append(button);
   if (allowed) start();
 })();
