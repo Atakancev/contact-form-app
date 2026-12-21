@@ -19,7 +19,7 @@ export default function Datenschutz() {
           <A href="/tyconx-privacy-policy">TycoonX Privacy Policy</A>.
         </>
       }
-      updated="5. Dezember 2026"
+      updated="21. Dezember 2026"
     >
       <Section title="1. Verantwortlicher">
         <p>
@@ -66,6 +66,33 @@ export default function Datenschutz() {
         </p>
       </Section>
 
+      <div id="crownx-waitlist" className="scroll-mt-6">
+        <Section title="3a. CrownX-Warteliste / CrownX waitlist">
+          <p>
+            Wenn Sie sich auf der <A href="/crownx-waitlist">CrownX-Warteliste</A> eintragen,
+            speichern wir Ihre E-Mail-Adresse, die gewählte Sprache, ggf. die Herkunftsseite
+            (z. B. ein Artikel), den Wortlaut Ihrer Einwilligung und den Zeitpunkt der Eintragung.
+            Wir nutzen diese Daten ausschließlich, um Sie über den Start von CrownX und über
+            Testzugänge zu informieren. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a
+            DSGVO). Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen,
+            z. B. per E-Mail an <A href="mailto:info@ck-labs.de">info@ck-labs.de</A> oder über den
+            Abmeldelink in unseren E-Mails.
+          </p>
+          <p>
+            Die Daten werden in einer Datenbank bei Supabase, Inc. (USA) mit Serverstandort
+            Frankfurt am Main (EU) gespeichert. Wir löschen Ihre Daten, sobald Sie sich abmelden oder
+            die Warteliste nach dem Start von CrownX nicht mehr benötigt wird.
+          </p>
+          <p>
+            <em>English:</em> If you join the CrownX waitlist, we store your email address, language,
+            the page you came from (if any), the consent wording and the time of signup, and use them
+            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). Data is
+            stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing
+            info@ck-labs.de or using the unsubscribe link in our emails.
+          </p>
+        </Section>
+      </div>
+
       <Section title="4. Schutz vor Spam: Cloudflare Turnstile">
         <p>
           Zum Schutz unserer Formulare vor Spam und automatisierten Angriffen setzen wir Cloudflare
@@ -81,7 +108,7 @@ export default function Datenschutz() {
 
       <Section title="5. Übermittlung in Drittländer">
         <p>
-          Vercel, Resend und Cloudflare haben ihren Sitz in den USA. Eine Übermittlung erfolgt auf
+          Vercel, Resend, Cloudflare und Supabase haben ihren Sitz in den USA. Eine Übermittlung erfolgt auf
           Grundlage des Angemessenheitsbeschlusses der EU-Kommission zum EU-U.S. Data Privacy
           Framework (Art. 45 DSGVO), soweit der Anbieter zertifiziert ist, und im Übrigen auf
           Grundlage von EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO).
