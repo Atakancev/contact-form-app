@@ -41,11 +41,6 @@ export function unsubscribeUrl(token: string, locale: WaitlistLocale) {
 const e = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export async function sendConfirmationEmail(email: string, locale: WaitlistLocale, token: string): Promise<boolean> {
-  const key = process.env.RESEND_API_KEY;
-  if (!key) {
-    console.error('crownx-waitlist: RESEND_API_KEY missing');
-    return false;
-  }
   const m = MAIL[locale];
   const confirm = confirmUrl(token, locale);
   const unsub = unsubscribeUrl(token, locale);
@@ -62,21 +57,58 @@ export async function sendConfirmationEmail(email: string, locale: WaitlistLocal
 </table></td></tr></table></body></html>`;
   const text = `${m.heading}\n\n${m.body}\n\n${m.button}: ${confirm}\n\n${m.ignore}\n\n${m.unsubscribe}: ${unsub}\n${m.footer}`;
 
-  const resend = new Resend(key);
-  const { error } = await resend.emails.send({
-    from: process.env.CROWNX_WAITLIST_FROM || DEFAULT_FROM,
-    to: email,
-    replyTo: REPLY_TO,
-    subject: m.subject,
-    html,
-    text,
-    headers: {
-      'List-Unsubscribe': `<${SITE_URL}/api/crownx-waitlist/unsubscribe?t=${token}&l=${locale}>`,
-      'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
-    },
+  const from = process.env.CROWNX_WAITLIST_FROM || DEFAULT_FROM;
+  const unsubHeaders = {
+    'List-Unsubscribe': `<${SITE_URL}/api/crownx-waitlist/unsubscribe?t=${token}&l=${locale}>`,
+    'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
+  };
+  const mail = { to: email, from, subject: m.subject, html, text, headers: unsubHeaders, token };
+
+  // Plunk first when its key is configured, Resend as fallback (or the other way round).
+  const providers = process.env.PLUNK_SECRET_KEY ? [sendWithPlunk, sendWithResend] : [sendWithResend, sendWithPlunk];
+  for (const send of providers) {
+    if (await send(mail)) return true;
+  }
+  return false;
+}
+
+type Mail = { to: string; from: string; subject: string; html: string; text: string; headers: Record<string, string>; token: string };
+
+function parseFrom(from: string) {
+  const m = from.match(/^\s*(.*?)\s*<([^>]+)>\s*$/);
+  return m ? { name: m[1] || undefined, email: m[2] } : { email: from.trim() };
+}
+
+async function sendWithResend(mail: Mail): Promise<boolean> {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return false;
+  const { error } = await new Resend(key).emails.send({
+    from: mail.from, to: mail.to, replyTo: REPLY_TO, subject: mail.subject, html: mail.html, text: mail.text, headers: mail.headers,
   });
   if (error) {
-    console.error('crownx-waitlist: confirmation email failed', error.name, error.message);
+    console.error('crownx-waitlist: Resend failed', error.name, error.message);
+    return false;
+  }
+  return true;
+}
+
+async function sendWithPlunk(mail: Mail): Promise<boolean> {
+  const key = process.env.PLUNK_SECRET_KEY;
+  if (!key) return false;
+  const res = await fetch('https://next-api.useplunk.com/v1/send', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${key}`,
+      'Content-Type': 'application/json',
+      'Idempotency-Key': `crownx-confirm-${mail.token}-${Math.floor(Date.now() / 600000)}`,
+    },
+    body: JSON.stringify({
+      to: mail.to, from: parseFrom(mail.from), reply: REPLY_TO, subject: mail.subject, body: mail.html,
+      headers: mail.headers, subscribed: false,
+    }),
+  });
+  if (!res.ok) {
+    console.error('crownx-waitlist: Plunk failed', res.status, (await res.text().catch(() => '')).slice(0, 300));
     return false;
   }
   return true;
