@@ -7,6 +7,7 @@
 Build your town, plan raids on the world map and grow with a guild that shortens timers, fills weekly chests and hunts relics together.
 
 - Where to play: Join the waitlist: https://kurzai.com/crownx-waitlist, Android closed test: https://play.google.com/apps/testing/com.cklabs.crownx
+- [Medieval kingdom strategy game defense: how war works in CrownX](https://www.ck-labs.de/updates/en/crownx-85.html): Defend provinces in CrownX with supply wagons, real unit stats, walls, watchtowers and smarter march planning in this medieval strategy guide.
 - [CrownX guild guide: Guild Help, weekly chests, tech and relics](https://www.ck-labs.de/updates/en/crownx-83.html): CrownX guilds reward everyday cooperation: shorten timers, fill weekly chests, fund shared technology and hunt relics that strengthen every member.
 - [CrownX raids: build a shortlist worth coming back to](https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html): A good target can slip off your radar while you’re deciding where to send your army. CrownX’s Raid List gives you a place to keep those leads, along with the troops you used on your last attack.
 
