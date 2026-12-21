@@ -53,9 +53,9 @@ export async function sendConfirmationEmail(email: string, locale: WaitlistLocal
 <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#c9d0dd">${e(m.body)}</p>
 <a href="${confirm}" style="display:inline-block;background:#f5c451;color:#1a1204;font-weight:700;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:12px">${e(m.button)}</a>
 <p style="margin:24px 0 0;font-size:13px;line-height:1.6;color:#8a93a6">${e(m.ignore)}</p></td></tr>
-<tr><td style="padding:24px 32px 28px;font-size:12px;line-height:1.6;color:#6b7386">${e(m.footer)}<br><a href="${unsub}" style="color:#8a93a6">${e(m.unsubscribe)}</a></td></tr>
+<tr><td style="padding:24px 32px 28px;font-size:12px;line-height:1.6;color:#6b7386">${e(m.footer)} · <a href="${SITE_URL}/impressum" style="color:#8a93a6">${e(m.imprint)}</a> · <a href="${SITE_URL}/datenschutz#crownx-waitlist" style="color:#8a93a6">${e(m.privacy)}</a> · <a href="${unsub}" style="color:#8a93a6">${e(m.unsubscribe)}</a></td></tr>
 </table></td></tr></table></body></html>`;
-  const text = `${m.heading}\n\n${m.body}\n\n${m.button}: ${confirm}\n\n${m.ignore}\n\n${m.unsubscribe}: ${unsub}\n${m.footer}`;
+  const text = `${m.heading}\n\n${m.body}\n\n${m.button}: ${confirm}\n\n${m.ignore}\n\n${m.unsubscribe}: ${unsub}\n${m.footer} · ${m.imprint}: ${SITE_URL}/impressum`;
 
   const from = process.env.CROWNX_WAITLIST_FROM || DEFAULT_FROM;
   const unsubHeaders = {

@@ -131,7 +131,7 @@ export const COPY: Record<WaitlistLocale, Copy> = {
 
 type MailCopy = {
   subject: string; preheader: string; heading: string; body: string; button: string; ignore: string;
-  unsubscribe: string; footer: string;
+  unsubscribe: string; footer: string; imprint: string; privacy: string;
 };
 
 export const MAIL: Record<WaitlistLocale, MailCopy> = {
@@ -143,7 +143,7 @@ export const MAIL: Record<WaitlistLocale, MailCopy> = {
     button: 'Confirm my email',
     ignore: 'If you did not sign up, just ignore this email. You will not be added.',
     unsubscribe: 'Unsubscribe',
-    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Germany',
+    footer: 'CK Labs', imprint: 'Imprint', privacy: 'Privacy',
   },
   de: {
     subject: 'Bestätige deinen Platz auf der CrownX-Warteliste',
@@ -153,7 +153,7 @@ export const MAIL: Record<WaitlistLocale, MailCopy> = {
     button: 'E-Mail-Adresse bestätigen',
     ignore: 'Du hast dich nicht angemeldet? Dann ignoriere diese E-Mail einfach. Du wirst nicht eingetragen.',
     unsubscribe: 'Abmelden',
-    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Deutschland',
+    footer: 'CK Labs', imprint: 'Impressum', privacy: 'Datenschutz',
   },
   tr: {
     subject: 'CrownX bekleme listesindeki yerini onayla',
@@ -163,7 +163,7 @@ export const MAIL: Record<WaitlistLocale, MailCopy> = {
     button: 'E-postamı onayla',
     ignore: 'Kaydolmadıysan bu e-postayı yok say. Listeye eklenmeyeceksin.',
     unsubscribe: 'Abonelikten çık',
-    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Almanya',
+    footer: 'CK Labs', imprint: 'Künye', privacy: 'Gizlilik',
   },
 };
 
