@@ -23,6 +23,7 @@ type Copy = {
   sending: string;
   successTitle: string;
   successBody: string;
+  alreadyBody: string;
   invalidEmail: string;
   needConsent: string;
   needCaptcha: string;
@@ -53,8 +54,9 @@ export const COPY: Record<WaitlistLocale, Copy> = {
     privacyLink: 'Privacy policy',
     submit: 'Join the waitlist',
     sending: 'Joining…',
-    successTitle: 'You are on the list.',
-    successBody: 'We will email you when CrownX opens to more players. Nothing else is needed for now.',
+    successTitle: 'Check your inbox.',
+    successBody: 'We sent you an email. Click the link in it to confirm your spot on the CrownX waitlist. If you don’t see it, check your spam folder.',
+    alreadyBody: 'This address is already on the CrownX waitlist, or we sent a confirmation link a few minutes ago. Check your inbox and spam folder.',
     invalidEmail: 'Please enter a valid email address.',
     needConsent: 'Please tick the box so we are allowed to email you.',
     needCaptcha: 'Please complete the human check.',
@@ -83,8 +85,9 @@ export const COPY: Record<WaitlistLocale, Copy> = {
     privacyLink: 'Datenschutzerklärung',
     submit: 'Auf die Warteliste',
     sending: 'Wird eingetragen…',
-    successTitle: 'Du stehst auf der Liste.',
-    successBody: 'Wir schreiben dir, sobald CrownX für mehr Spieler öffnet. Mehr musst du gerade nicht tun.',
+    successTitle: 'Schau in dein Postfach.',
+    successBody: 'Wir haben dir eine E-Mail geschickt. Klick auf den Link darin, um deinen Platz auf der CrownX-Warteliste zu bestätigen. Nichts gekommen? Schau im Spam-Ordner nach.',
+    alreadyBody: 'Diese Adresse steht schon auf der CrownX-Warteliste, oder wir haben dir vor ein paar Minuten einen Bestätigungslink geschickt. Schau in dein Postfach und in den Spam-Ordner.',
     invalidEmail: 'Bitte gib eine gültige E-Mail-Adresse ein.',
     needConsent: 'Bitte setz das Häkchen, damit wir dir schreiben dürfen.',
     needCaptcha: 'Bitte schließ die Sicherheitsprüfung ab.',
@@ -113,8 +116,9 @@ export const COPY: Record<WaitlistLocale, Copy> = {
     privacyLink: 'Gizlilik politikası',
     submit: 'Bekleme listesine katıl',
     sending: 'Ekleniyor…',
-    successTitle: 'Listedesin.',
-    successBody: 'CrownX daha fazla oyuncuya açıldığında sana e-posta göndereceğiz. Şimdilik başka bir şey yapmana gerek yok.',
+    successTitle: 'Gelen kutunu kontrol et.',
+    successBody: 'Sana bir e-posta gönderdik. CrownX bekleme listesindeki yerini onaylamak için içindeki bağlantıya tıkla. Göremiyorsan spam klasörüne bak.',
+    alreadyBody: 'Bu adres zaten CrownX bekleme listesinde ya da birkaç dakika önce bir onay bağlantısı gönderdik. Gelen kutunu ve spam klasörünü kontrol et.',
     invalidEmail: 'Lütfen geçerli bir e-posta adresi gir.',
     needConsent: 'Sana e-posta gönderebilmemiz için lütfen kutucuğu işaretle.',
     needCaptcha: 'Lütfen insan doğrulamasını tamamla.',
@@ -124,3 +128,69 @@ export const COPY: Record<WaitlistLocale, Copy> = {
     updatesLink: 'CrownX rehberlerini ve haberlerini oku',
   },
 };
+
+type MailCopy = {
+  subject: string; preheader: string; heading: string; body: string; button: string; ignore: string;
+  unsubscribe: string; footer: string;
+};
+
+export const MAIL: Record<WaitlistLocale, MailCopy> = {
+  en: {
+    subject: 'Confirm your spot on the CrownX waitlist',
+    preheader: 'One click and you are on the list.',
+    heading: 'One click to join the CrownX waitlist',
+    body: 'Thanks for signing up. Please confirm your email address so we can tell you when CrownX opens to more players and when test access is available.',
+    button: 'Confirm my email',
+    ignore: 'If you did not sign up, just ignore this email. You will not be added.',
+    unsubscribe: 'Unsubscribe',
+    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Germany',
+  },
+  de: {
+    subject: 'Bestätige deinen Platz auf der CrownX-Warteliste',
+    preheader: 'Ein Klick, und du stehst auf der Liste.',
+    heading: 'Ein Klick zur CrownX-Warteliste',
+    body: 'Danke für deine Anmeldung. Bitte bestätige deine E-Mail-Adresse, damit wir dir Bescheid geben dürfen, sobald CrownX für mehr Spieler öffnet und Testzugänge verfügbar sind.',
+    button: 'E-Mail-Adresse bestätigen',
+    ignore: 'Du hast dich nicht angemeldet? Dann ignoriere diese E-Mail einfach. Du wirst nicht eingetragen.',
+    unsubscribe: 'Abmelden',
+    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Deutschland',
+  },
+  tr: {
+    subject: 'CrownX bekleme listesindeki yerini onayla',
+    preheader: 'Tek tıkla listedesin.',
+    heading: 'CrownX bekleme listesine tek tıkla katıl',
+    body: 'Kaydolduğun için teşekkürler. CrownX daha fazla oyuncuya açıldığında ve test erişimi olduğunda sana haber verebilmemiz için lütfen e-posta adresini onayla.',
+    button: 'E-postamı onayla',
+    ignore: 'Kaydolmadıysan bu e-postayı yok say. Listeye eklenmeyeceksin.',
+    unsubscribe: 'Abonelikten çık',
+    footer: 'CK Labs · Prämonstratenserstraße 80 · 51069 Köln · Almanya',
+  },
+};
+
+type PageCopy = { confirmedTitle: string; confirmedBody: string; invalidTitle: string; invalidBody: string;
+  unsubTitle: string; unsubBody: string; unsubButton: string; unsubDoneTitle: string; unsubDoneBody: string; back: string };
+
+export const PAGES: Record<WaitlistLocale, PageCopy> = {
+  en: {
+    confirmedTitle: 'You are on the CrownX waitlist.', confirmedBody: 'Thanks for confirming. We will email you when CrownX opens to more players.',
+    invalidTitle: 'This link no longer works.', invalidBody: 'It may have expired or already been used to unsubscribe. You can sign up again on the waitlist page.',
+    unsubTitle: 'Leave the CrownX waitlist?', unsubBody: 'We will stop emailing you about CrownX.', unsubButton: 'Unsubscribe',
+    unsubDoneTitle: 'You have been unsubscribed.', unsubDoneBody: 'We will not email you about CrownX again. You can rejoin any time.', back: 'Back to the CrownX waitlist',
+  },
+  de: {
+    confirmedTitle: 'Du stehst auf der CrownX-Warteliste.', confirmedBody: 'Danke für die Bestätigung. Wir schreiben dir, sobald CrownX für mehr Spieler öffnet.',
+    invalidTitle: 'Dieser Link funktioniert nicht mehr.', invalidBody: 'Er ist vielleicht abgelaufen oder wurde schon zum Abmelden benutzt. Du kannst dich auf der Wartelisten-Seite neu eintragen.',
+    unsubTitle: 'Von der CrownX-Warteliste abmelden?', unsubBody: 'Wir schicken dir dann keine E-Mails mehr zu CrownX.', unsubButton: 'Abmelden',
+    unsubDoneTitle: 'Du bist abgemeldet.', unsubDoneBody: 'Wir schreiben dir nicht mehr zu CrownX. Du kannst dich jederzeit wieder eintragen.', back: 'Zurück zur CrownX-Warteliste',
+  },
+  tr: {
+    confirmedTitle: 'CrownX bekleme listesindesin.', confirmedBody: 'Onayladığın için teşekkürler. CrownX daha fazla oyuncuya açıldığında sana e-posta göndereceğiz.',
+    invalidTitle: 'Bu bağlantı artık çalışmıyor.', invalidBody: 'Süresi dolmuş ya da abonelikten çıkmak için kullanılmış olabilir. Bekleme listesi sayfasından tekrar kaydolabilirsin.',
+    unsubTitle: 'CrownX bekleme listesinden çıkmak mı istiyorsun?', unsubBody: 'Sana CrownX hakkında e-posta göndermeyi bırakacağız.', unsubButton: 'Abonelikten çık',
+    unsubDoneTitle: 'Abonelikten çıktın.', unsubDoneBody: 'Sana CrownX hakkında bir daha e-posta göndermeyeceğiz. İstediğin zaman tekrar katılabilirsin.', back: 'CrownX bekleme listesine dön',
+  },
+};
+
+export function toLocale(v: unknown): WaitlistLocale {
+  return WAITLIST_LOCALES.includes(v as WaitlistLocale) ? (v as WaitlistLocale) : 'en';
+}

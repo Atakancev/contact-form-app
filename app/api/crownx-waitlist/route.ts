@@ -1,7 +1,10 @@
 import { NextResponse } from 'next/server';
-import { COPY, WAITLIST_LOCALES, WaitlistLocale } from '../../crownx-waitlist/copy';
+import { COPY, toLocale } from '../../crownx-waitlist/copy';
+import { sendConfirmationEmail, waitlistRpc } from '../../crownx-waitlist/server';
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+type JoinResult = { status: string; token?: string; send?: boolean };
 
 export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
@@ -10,7 +13,7 @@ export async function POST(request: Request) {
   }
 
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
-  const locale: WaitlistLocale = WAITLIST_LOCALES.includes(body.locale) ? body.locale : 'en';
+  const locale = toLocale(body.locale);
   const source = typeof body.source === 'string' ? body.source.slice(0, 200) : '';
 
   if (!email || email.length > 254 || !emailRegex.test(email)) {
@@ -30,33 +33,29 @@ export async function POST(request: Request) {
     return NextResponse.json({ code: 'captcha' }, { status: 400 });
   }
 
-  const url = process.env.CROWNX_SUPABASE_URL;
-  const key = process.env.CROWNX_SUPABASE_PUBLISHABLE_KEY;
-  const secret = process.env.CROWNX_WAITLIST_SECRET;
-  if (!url || !key || !secret) {
-    return NextResponse.json({ code: 'not_configured' }, { status: 500 });
-  }
-
-  // The consent text is taken from our own copy, never from the client, so the
+  // The consent text comes from our own copy, never from the client, so the
   // stored record shows exactly what the visitor agreed to.
-  const res = await fetch(`${url}/rest/v1/rpc/join_crownx_waitlist`, {
-    method: 'POST',
-    headers: { apikey: key, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      p_secret: secret,
-      p_email: email,
-      p_locale: locale,
-      p_source: source || null,
-      p_consent_text: COPY[locale].consent,
-    }),
+  const result = await waitlistRpc<JoinResult>('join_crownx_waitlist_v2', {
+    p_email: email,
+    p_locale: locale,
+    p_source: source || null,
+    p_consent_text: COPY[locale].consent,
   });
-  const result = await res.json().catch(() => null);
 
-  if (!res.ok) {
+  if (!result) {
     return NextResponse.json({ code: 'server' }, { status: 502 });
   }
-  if (result !== 'ok') {
-    return NextResponse.json({ code: result ?? 'server' }, { status: 400 });
+  if (result.status !== 'ok') {
+    return NextResponse.json({ code: result.status }, { status: 400 });
   }
-  return NextResponse.json({ success: true });
+
+  if (!result.send || !result.token) {
+    return NextResponse.json({ success: true, state: 'already' });
+  }
+
+  const sent = await sendConfirmationEmail(email, locale, result.token);
+  if (!sent) {
+    return NextResponse.json({ code: 'email_failed' }, { status: 502 });
+  }
+  return NextResponse.json({ success: true, state: 'sent' });
 }

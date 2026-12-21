@@ -13,7 +13,7 @@ export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
   const [token, setToken] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const [done, setDone] = useState(false);
+  const [done, setDone] = useState<'' | 'sent' | 'already'>('');
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -32,7 +32,7 @@ export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
-        setDone(true);
+        setDone(data.state === 'already' ? 'already' : 'sent');
         const w = window as unknown as { gtag?: (...args: unknown[]) => void };
         w.gtag?.('event', 'generate_lead', { game: 'crownx', locale });
       } else if (data.code === 'invalid_email') {
@@ -53,7 +53,7 @@ export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
     return (
       <div className="rounded-2xl border border-amber-400/30 bg-amber-400/10 p-6" role="status">
         <h2 className="text-xl font-semibold text-amber-200">{t.successTitle}</h2>
-        <p className="mt-2 text-zinc-300">{t.successBody}</p>
+        <p className="mt-2 text-zinc-300">{done === 'already' ? t.alreadyBody : t.successBody}</p>
         <p className="mt-4 text-sm text-zinc-400">
           {t.androidNow}{' '}
           <a className="text-amber-300 underline" href={PLAY_CLOSED_TEST_URL} rel="noopener noreferrer">

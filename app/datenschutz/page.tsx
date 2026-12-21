@@ -79,6 +79,12 @@ export default function Datenschutz() {
             Abmeldelink in unseren E-Mails.
           </p>
           <p>
+            Nach der Eintragung senden wir Ihnen eine Bestätigungs-E-Mail mit einem Link
+            (Double-Opt-in). Erst wenn Sie diesen Link anklicken, nehmen wir Sie in die Warteliste
+            auf. Nicht bestätigte Eintragungen löschen wir nach 30 Tagen. Die E-Mails werden über
+            Resend (Plus Five Five, Inc., USA) versendet. Jede E-Mail enthält einen Abmeldelink.
+          </p>
+          <p>
             Die Daten werden in einer Datenbank bei Supabase, Inc. (USA) mit Serverstandort
             Frankfurt am Main (EU) gespeichert. Wir löschen Ihre Daten, sobald Sie sich abmelden oder
             die Warteliste nach dem Start von CrownX nicht mehr benötigt wird.
@@ -86,7 +92,7 @@ export default function Datenschutz() {
           <p>
             <em>English:</em> If you join the CrownX waitlist, we store your email address, language,
             the page you came from (if any), the consent wording and the time of signup, and use them
-            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). Data is
+            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
             stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing
             info@ck-labs.de or using the unsubscribe link in our emails.
           </p>
