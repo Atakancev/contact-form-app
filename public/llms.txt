@@ -36,7 +36,7 @@ Start on the street, take on jobs, join a Family, fly between 9 countries to tra
 - [IslandX](https://www.atakancevik.com/islandx): chat and dance island, waitlist open
 - [CountFit](https://www.atakancevik.com/countfit): sets and reps tracker for iPhone
 - [Memori](https://www.atakancevik.com/memori): offline daily selfie journal for iPhone
-- [Sosyal Keşan](https://www.atakancevik.com/sosyal-kesan): local social network for Keşan, Turkey
+- [Sosyal Trakya](https://www.atakancevik.com/sosyal-trakya): local social network for Edirne, Kırklareli and Tekirdağ in Thrace, Turkey, on iPhone and Android (formerly Sosyal Keşan)
 - Support: https://kurzai.com
 
 ## More
