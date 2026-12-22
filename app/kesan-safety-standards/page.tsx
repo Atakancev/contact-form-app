@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Çocuk Güvenliği ve Güvenlik Standartları | Keşan",
+  title: "Çocuk Güvenliği ve Güvenlik Standartları | Sosyal Trakya",
   description:
-    "Keşan'ın çocukların cinsel istismarı ve cinsel sömürüsünü önlemeye yönelik güvenlik standartları.",
+    "Sosyal Trakya'nın çocukların cinsel istismarı ve cinsel sömürüsünü önlemeye yönelik güvenlik standartları.",
 };
 
 const sections = [
@@ -11,7 +11,7 @@ const sections = [
     title: "1. Sıfır tolerans",
     content: (
       <p>
-        Keşan, çocukların cinsel istismarı ve cinsel sömürüsü (CSAM), çocukları
+        Sosyal Trakya, çocukların cinsel istismarı ve cinsel sömürüsü (CSAM), çocukları
         cinsel amaçlarla kandırma veya hazırlama (grooming), cinsel içerikli
         iletişim, cinsel hizmet teklifleri ve çocuklara yönelik diğer her türlü
         cinsel zararlı davranış için sıfır tolerans uygular. Bu tür içeriklerin
@@ -75,7 +75,7 @@ const sections = [
     title: "5. İletişim ve sorumlu ekip",
     content: (
       <p>
-        Keşan&apos;ın güvenlik ve çocuk güvenliği konularındaki iletişim noktası
+        Sosyal Trakya&apos;nın güvenlik ve çocuk güvenliği konularındaki iletişim noktası
         CK-Labs&apos;tır. Güvenlik bildirimleri, politika soruları veya yetkili
         makamların talepleri için:
       </p>
@@ -85,7 +85,7 @@ const sections = [
     title: "6. Kapsam ve güncellemeler",
     content: (
       <p>
-        Bu standartlar Keşan uygulamasındaki profil, paylaşım, yorum, anket,
+        Bu standartlar Sosyal Trakya uygulamasındaki profil, paylaşım, yorum, anket,
         etkinlik, işletme katkısı, mesajlaşma ve diğer topluluk özelliklerini
         kapsar. Güvenlik uygulamalarımız veya yasal gereklilikler değiştikçe
         bu sayfayı güncelleyebiliriz.
@@ -102,22 +102,22 @@ export default function KesanSafetyStandards() {
           <div className="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-3 py-1 mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-indigo-400" />
             <span className="text-indigo-400 text-xs font-medium tracking-wide">
-              CK-Labs · Keşan
+              CK-Labs · Sosyal Trakya
             </span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">
             Çocuk güvenliği ve güvenlik standartları
           </h1>
-          <p className="text-zinc-500 text-sm">Son güncelleme: 25 Temmuz 2026</p>
+          <p className="text-zinc-500 text-sm">Son güncelleme: 22 Aralık 2026</p>
         </div>
       </div>
 
       <div className="max-w-2xl mx-auto px-4 py-12 space-y-1">
         <div className="rounded-xl border border-indigo-500/20 bg-indigo-500/5 p-6 mb-6">
           <p className="text-zinc-300 text-sm leading-relaxed">
-            Bu sayfa, Keşan&apos;ın çocukların cinsel istismarı ve cinsel
+            Bu sayfa, Sosyal Trakya&apos;nın (eski adıyla Sosyal Keşan) çocukların cinsel istismarı ve cinsel
             sömürüsünü önlemeye yönelik yayımlanmış güvenlik standartlarıdır.
-            Keşan&apos;da çocukların güvenliği ve her türlü cinsel istismar veya
+            Sosyal Trakya&apos;da çocukların güvenliği ve her türlü cinsel istismar veya
             sömürüye karşı hızlı bildirim ve müdahale esastır.
           </p>
         </div>

@@ -11,7 +11,7 @@ export default function Impressum() {
     <LegalPage
       badge="CK Labs"
       title="Impressum / Legal Notice"
-      intro="Anbieterinformationen für diese Website und alle hier veröffentlichten Seiten zu den Apps und Spielen von CK Labs (u. a. TycoonX, MafiaX, WarX, TradeRoad Online, Lingata, Scanata, CountFit, ChatCity, Memori, Keşan)."
+      intro="Anbieterinformationen für diese Website und alle hier veröffentlichten Seiten zu den Apps und Spielen von CK Labs (u. a. TycoonX, MafiaX, WarX, TradeRoad Online, Lingata, Scanata, CountFit, ChatCity, Memori, Sosyal Trakya)."
       updated="5. Dezember 2026"
     >
       <Section title="Angaben gemäß § 5 DDG">
