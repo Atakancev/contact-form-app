@@ -4,6 +4,7 @@ import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { BrandFonts, BrandTitle, Headline, brandVars } from "./brand";
+import StoreBar, { Arrow, StoreIcon, storeKind, type StoreLink } from "./StoreBar";
 import s from "./gamepage.module.css";
 import { GAMES, MAIN_HOST, type GameData, type GameSlug, type SiteId } from "./games";
 
@@ -43,7 +44,12 @@ export function gameMetadata(slug: GameSlug): Metadata {
 
 function Cta({ c, g, site }: { c: GameData["ctas"][number]; g: GameData; site: SiteId }) {
   const href = c.waitlist ? waitlist(g, site, c.waitlist) : c.href!;
-  return <a href={href} className={c.primary ? s.primary : s.secondary} rel={c.waitlist ? undefined : "noopener"}>{c.label}</a>;
+  const store = storeKind(c.href);
+  return (
+    <a href={href} className={c.primary ? s.primary : s.secondary} rel={c.waitlist ? undefined : "noopener"}>
+      {store && <StoreIcon kind={store} size={18} />}{c.label}
+    </a>
+  );
 }
 
 export default function GamePage({ slug, site }: { slug: GameSlug; site: Site }) {
@@ -54,7 +60,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
     "--bg1": t.bg[0], "--bg2": t.bg[1], "--bg3": t.bg[2], "--accent": t.accent, "--accent2": t.accent2,
     "--title1": t.title1, "--titleShadow": t.titleShadow, "--ink": t.ink, "--muted": t.muted, "--panel": t.panel,
     "--line": t.line, "--btnInk": t.btnInk, "--btnShadow": t.btnShadow, "--sec1": t.sec[0], "--sec2": t.sec[1],
-    "--secShadow": t.sec[2], "--secInk": t.secInk, "--bullet": `"${t.bullet}"`,
+    "--secShadow": t.sec[2], "--secInk": t.secInk, "--bullet": `url(${asset(g, "icons/bullet.webp")})`,
     "--heroBg": `url(${asset(g, "bg.webp")})`,
   } as CSSProperties;
   const shot = (n: number) => asset(g, `shot-${n}.webp`);
@@ -62,6 +68,13 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   const Root = site.id === "cklabs" ? "div" : "main";
   const soon = g.status === "soon";
   const mainCta = soon ? waitlist(g, site.id) : g.ctas[0].href!;
+  const barLinks: StoreLink[] = [
+    ...(soon ? [{ kind: "waitlist" as const, href: mainCta }] : []),
+    ...g.ctas.flatMap((c) => {
+      const kind = storeKind(c.href);
+      return kind ? [{ kind, href: c.href!, label: soon ? "Closed test on" : undefined }] : [];
+    }),
+  ];
   const ld = (n: string) => `${canonicalUrl(g)}#${n}`;
   const jsonLd = [
     {
@@ -94,7 +107,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className={s.nav}>
-        <a href={site.home.href} className={s.back}>← {site.home.label}</a>
+        <a href={site.home.href} className={s.back}><Arrow dir="left" /> {site.home.label}</a>
         <a href={mainCta} className={s.navCta}>{soon ? "Join the waitlist" : g.ctas[0].label}</a>
       </nav>
 
@@ -131,7 +144,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       <section className={s.promises} aria-label={`Why ${g.name}`}>
         {g.promises.map((p) => (
           <div key={p.title} className={s.promise}>
-            <span className={s.pIcon} aria-hidden>{p.icon}</span>
+            <Image src={asset(g, `icons/${p.icon}.webp`)} alt="" width={64} height={64} className={s.pIcon} />
             <h2>{p.title}</h2>
             <p>{p.text}</p>
           </div>
@@ -187,7 +200,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
               </a>
             ))}
           </div>
-          <p className={s.small}><a href={g.guides.hub}>All game updates and guides →</a></p>
+          <p className={s.small}><a href={g.guides.hub}>All game updates and guides <Arrow /></a></p>
         </section>
       )}
 
@@ -209,6 +222,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
           ))}
         </span>
       </footer>
+      <StoreBar icon={asset(g, "icon.jpg")} name={g.name} note={g.claim} links={barLinks} />
     </Root>
   );
 }

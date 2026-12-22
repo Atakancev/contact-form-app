@@ -7,7 +7,7 @@ type Cta = { label: string; href?: string; waitlist?: "en" | "de" | "tr"; primar
 type Theme = {
   bg: [string, string, string]; accent: string; accent2: string; title1: string; titleShadow: string;
   ink: string; muted: string; panel: string; line: string; btnInk: string; btnShadow: string;
-  sec: [string, string, string]; secInk: string; bullet: string;
+  sec: [string, string, string]; secInk: string;
 };
 export type GameData = {
   slug: GameSlug; name: string; route: string; status: "live" | "soon";
@@ -26,7 +26,7 @@ export type GameData = {
 
 const waitlistCtas = (playTest?: string): Cta[] => [
   { label: "Join the waitlist", waitlist: "en", primary: true },
-  ...(playTest ? [{ label: "▶ Android closed test", href: playTest }] : []),
+  ...(playTest ? [{ label: "Android closed test", href: playTest }] : []),
 ];
 const finalWaitlist: Cta[] = [
   { label: "Join the waitlist (EN)", waitlist: "en", primary: true },
@@ -51,10 +51,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "A medieval kingdom strategy game where you can be #1 without paying. Build, raise an army, fight real players for your nation. Then sleep, rest and still rule.",
     ctas: waitlistCtas(CROWNX_TEST),
     promises: [
-      { icon: "🛡️", title: "Night Watch", text: "Your walls defend ×2 from midnight to 7 AM while you sleep." },
-      { icon: "🏝️", title: "Free Rest", text: "Going on holiday? Rest your kingdom for 1 to 30 days, free." },
-      { icon: "👑", title: "Fair perks", text: "Paid perks buy comfort, never power. Be #1 without paying." },
-      { icon: "⚔️", title: "Real players", text: "Every lord on the map is a real person. No bots." },
+      { icon: "shield", title: "Night Watch", text: "Your walls defend ×2 from midnight to 7 AM while you sleep." },
+      { icon: "rest", title: "Free Rest", text: "Going on holiday? Rest your kingdom for 1 to 30 days, free." },
+      { icon: "scales", title: "Fair perks", text: "Paid perks buy comfort, never power. Be #1 without paying." },
+      { icon: "swords", title: "Real players", text: "Every lord on the map is a real person. No bots." },
     ],
     features: [
       { shot: 2, kicker: "Build · Grow · Rule", title: "Build your kingdom", text: "Start with a small village and grow it into a castle town. Farms, mines, barracks and walls all feed one goal: a kingdom strong enough to claim the crown.", points: ["Upgrade buildings and grow your resources", "Village, map, chat and ranks in one tap"] },
@@ -85,7 +85,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "How do I play CrownX now?", a: "Android players can join the closed test on Google Play. Everyone else can join the waitlist and get an email when CrownX launches." },
     ],
     os: "Android", genre: ["Strategy", "MMO", "Medieval"], playMode: "MultiPlayer", support: "https://kurzai.com/crownx-support",
-    theme: { bg: ["#3a1d12", "#170b08", "#0e0705"], accent: "#f4c75a", accent2: "#e0a02c", title1: "#fff3c4", titleShadow: "#5a2a0c", ink: "#f6ecd6", muted: "#c9b99a", panel: "rgba(36,20,14,.78)", line: "rgba(244,199,90,.28)", btnInk: "#2a1206", btnShadow: "#8a4f12", sec: ["#c8352b", "#8e1c16", "#4f0d0a"], secInk: "#f6ecd6", bullet: "♛" },
+    theme: { bg: ["#3a1d12", "#170b08", "#0e0705"], accent: "#f4c75a", accent2: "#e0a02c", title1: "#fff3c4", titleShadow: "#5a2a0c", ink: "#f6ecd6", muted: "#c9b99a", panel: "rgba(36,20,14,.78)", line: "rgba(244,199,90,.28)", btnInk: "#2a1206", btnShadow: "#8a4f12", sec: ["#c8352b", "#8e1c16", "#4f0d0a"], secInk: "#f6ecd6" },
   },
 
   tycoonx: {
@@ -99,10 +99,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "Farm, mine, write, paint, play. Grow crops, turn them into products and sell them to real players. Hire people, win tenders and become the most powerful CEO in town.",
     ctas: [{ label: "App Store", href: TYCOONX_IOS, primary: true }, { label: "Google Play", href: TYCOONX_PLAY }],
     promises: [
-      { icon: "🎮", title: "Free to play", text: "Download free on iPhone, iPad and Android." },
-      { icon: "🌍", title: "180+ countries", text: "Trade and play with real people from all over the world." },
-      { icon: "🚫", title: "No forced ads", text: "Play without ads popping up in your face." },
-      { icon: "⚖️", title: "No pay-to-win", text: "Your empire grows from your choices, not your wallet." },
+      { icon: "gamepad", title: "Free to play", text: "Download free on iPhone, iPad and Android." },
+      { icon: "globe", title: "180+ countries", text: "Trade and play with real people from all over the world." },
+      { icon: "muted", title: "No forced ads", text: "Play without ads popping up in your face." },
+      { icon: "scales", title: "No pay-to-win", text: "Your empire grows from your choices, not your wallet." },
     ],
     features: [
       { shot: 2, kicker: "Step 1", title: "Grow crops", text: "Plant fields and collect cash. Onions, wheat and more: every harvest is the first link in your supply chain.", points: ["Plant fields, collect cash", "Collect everything in one tap"] },
@@ -137,7 +137,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Simulation", "Tycoon", "Strategy"], playMode: "MultiPlayer", downloadUrl: [TYCOONX_IOS, TYCOONX_PLAY],
     sameAs: ["https://www.instagram.com/tycoonxgame/", "https://facebook.com/tycoonxgame", "https://www.youtube.com/@tycoonxgame", "https://www.tiktok.com/@tycoonxgame", "https://www.reddit.com/r/TycoonX/"],
     support: "https://kurzai.com/tyconx-support", iosAppId: "6755660496",
-    theme: { bg: ["#1b2747", "#0c1222", "#070b16"], accent: "#7ee03a", accent2: "#3fa80c", title1: "#ffe066", titleShadow: "#1f4a05", ink: "#f2f6ff", muted: "#a9b6d3", panel: "rgba(24,34,60,.85)", line: "rgba(126,224,58,.3)", btnInk: "#0d2300", btnShadow: "#2c6e05", sec: ["#3b82f6", "#1d4ed8", "#11307f"], secInk: "#ffffff", bullet: "★" },
+    theme: { bg: ["#1b2747", "#0c1222", "#070b16"], accent: "#7ee03a", accent2: "#3fa80c", title1: "#ffe066", titleShadow: "#1f4a05", ink: "#f2f6ff", muted: "#a9b6d3", panel: "rgba(24,34,60,.85)", line: "rgba(126,224,58,.3)", btnInk: "#0d2300", btnShadow: "#2c6e05", sec: ["#3b82f6", "#1d4ed8", "#11307f"], secInk: "#ffffff" },
   },
 
   mafiax: {
@@ -151,10 +151,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "An online mafia strategy RPG. Gear up, own the city one property at a time, train your inner circle and fight rival families for casino dominance. Every move, every opportunity.",
     ctas: [{ label: "App Store", href: MAFIAX_IOS, primary: true }],
     promises: [
-      { icon: "🕴️", title: "Real players", text: "Every rival and every ally is a real person." },
-      { icon: "🎮", title: "Free to play", text: "Download free. VIP and Diamonds are optional." },
-      { icon: "🎰", title: "Family wars", text: "Rival families fight for casino dominance." },
-      { icon: "📈", title: "Live economy", text: "Crypto prices and trades move in real time." },
+      { icon: "players", title: "Real players", text: "Every rival and every ally is a real person." },
+      { icon: "diamond", title: "Free to play", text: "Download free. VIP and Diamonds are optional." },
+      { icon: "family", title: "Family wars", text: "Rival families fight for casino dominance." },
+      { icon: "market", title: "Live economy", text: "Crypto prices and trades move in real time." },
     ],
     features: [
       { shot: 2, kicker: "Your empire, your rules", title: "Gear up. Take control.", text: "Fill your inventory with weapons and gear to push your strength and defense higher.", points: ["Upgradeable gear slots", "Strength and defense stats"] },
@@ -177,7 +177,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "Where can I download MafiaX?", a: "MafiaX is free on the App Store for iPhone and iPad." },
     ],
     os: "iOS", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS], support: "https://kurzai.com/mafiax-support", iosAppId: "6744557816",
-    theme: { bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff", bullet: "♠" },
+    theme: { bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff" },
   },
 
   "countfit-online": {
@@ -191,10 +191,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "The fitness app that feels like a game. A coach counts every rep with you, your total weight turns into animals, and you climb leagues with friends from all over the world.",
     ctas: waitlistCtas(),
     promises: [
-      { icon: "✨", title: "Smart Coach", text: "Personalised plans built for you." },
-      { icon: "🎁", title: "Daily chests", text: "Open a chest every day for XP and streak freezes." },
-      { icon: "🏆", title: "Leagues", text: "Beat your friends and climb leagues worldwide." },
-      { icon: "⌚", title: "Apple Watch & Health", text: "Works with Apple Watch and Apple Health." },
+      { icon: "coach", title: "Smart Coach", text: "Personalised plans built for you." },
+      { icon: "chest", title: "Daily chests", text: "Open a chest every day for XP and streak freezes." },
+      { icon: "league", title: "Leagues", text: "Beat your friends and climb leagues worldwide." },
+      { icon: "watch", title: "Apple Watch & Health", text: "Works with Apple Watch and Apple Health." },
     ],
     features: [
       { shot: 2, kicker: "Train · Win · Level up", title: "Workouts that feel like a game", text: "Your home screen shows today's workout, your streak and your daily chest. One tap starts training.", points: ["Keep your streak alive", "Build a new plan in 60 seconds"] },
@@ -216,7 +216,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I get it?", a: "Join the waitlist and we will email you when CountFit Online launches." },
     ],
     os: "iOS", genre: ["Health & Fitness"], category: "HealthApplication", support: "https://kurzai.com/countfit-support",
-    theme: { bg: ["#16322a", "#0b1512", "#060b09"], accent: "#3ee07a", accent2: "#19b357", title1: "#c6ffd9", titleShadow: "#063d1c", ink: "#f1f6f3", muted: "#a4b8ad", panel: "rgba(18,30,26,.85)", line: "rgba(62,224,122,.28)", btnInk: "#03210f", btnShadow: "#0b6b31", sec: ["#8b5cf6", "#6d28d9", "#3b1286"], secInk: "#ffffff", bullet: "✓" },
+    theme: { bg: ["#16322a", "#0b1512", "#060b09"], accent: "#3ee07a", accent2: "#19b357", title1: "#c6ffd9", titleShadow: "#063d1c", ink: "#f1f6f3", muted: "#a4b8ad", panel: "rgba(18,30,26,.85)", line: "rgba(62,224,122,.28)", btnInk: "#03210f", btnShadow: "#0b6b31", sec: ["#8b5cf6", "#6d28d9", "#3b1286"], secInk: "#ffffff" },
   },
 
   "lillys-grove": {
@@ -230,10 +230,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "A cozy garden game. Tap to harvest, cuddle a kitty, puppy and bunny, cook pies and jam, and sell them at your own shop. Then set sail, catch a monster fish and explore the magic woods.",
     ctas: waitlistCtas(),
     promises: [
-      { icon: "🌻", title: "Plant · Grow · Play", text: "Fill your garden beds with crops and flowers." },
-      { icon: "🐶", title: "Cute pets", text: "A kitty, a puppy and a bunny to cuddle." },
-      { icon: "🥧", title: "Cozy cooking", text: "Pies, jam and cake from your own harvest." },
-      { icon: "🎁", title: "Daily surprises", text: "Trophies and gifts every day." },
+      { icon: "plant", title: "Plant · Grow · Play", text: "Fill your garden beds with crops and flowers." },
+      { icon: "pets", title: "Cute pets", text: "A kitty, a puppy and a bunny to cuddle." },
+      { icon: "pie", title: "Cozy cooking", text: "Pies, jam and cake from your own harvest." },
+      { icon: "gift", title: "Daily surprises", text: "Trophies and gifts every day." },
     ],
     features: [
       { shot: 2, kicker: "Pick yummy crops", title: "Tap tap, harvest!", text: "Tomatoes, strawberries, sunflowers and more. Tap your beds to harvest and plant again.", points: ["Lots of crops and flowers", "Tap to harvest"] },
@@ -255,7 +255,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I play?", a: "Join the waitlist and we will email you when Lilly's Grove launches." },
     ],
     os: "iOS, Android", genre: ["Casual", "Simulation"], support: "https://kurzai.com/lillys-grove-support",
-    theme: { bg: ["#fff7d9", "#ffeac2", "#fbe0b0"], accent: "#ff8a5b", accent2: "#e8553a", title1: "#ffd166", titleShadow: "#8a4a1c", ink: "#4a3222", muted: "#7a5a43", panel: "rgba(255,255,255,.78)", line: "rgba(138,74,28,.2)", btnInk: "#4a2410", btnShadow: "#b5542a", sec: ["#7cc36b", "#4f9a3f", "#2f6a25"], secInk: "#ffffff", bullet: "✿" },
+    theme: { bg: ["#fff7d9", "#ffeac2", "#fbe0b0"], accent: "#ff8a5b", accent2: "#e8553a", title1: "#ffd166", titleShadow: "#8a4a1c", ink: "#4a3222", muted: "#7a5a43", panel: "rgba(255,255,255,.78)", line: "rgba(138,74,28,.2)", btnInk: "#4a2410", btnShadow: "#b5542a", sec: ["#7cc36b", "#4f9a3f", "#2f6a25"], secInk: "#ffffff" },
   },
 
   islandx: {
@@ -269,10 +269,10 @@ export const GAMES: Record<GameSlug, GameData> = {
     lead: "A magic island where friends from every country meet. Step into a jazz club, a library lounge or a neon nightclub, chat in any language and dance together.",
     ctas: waitlistCtas(),
     promises: [
-      { icon: "🌍", title: "Any language", text: "Messages are translated into your language." },
-      { icon: "🧑‍🎤", title: "So many characters", text: "Pick your look from a big cast of characters." },
-      { icon: "🔑", title: "Private rooms", text: "Your own room, open only to friends you invite." },
-      { icon: "🛡️", title: "Safe & friendly", text: "Report and block anyone. AI residents are always labelled." },
+      { icon: "translate", title: "Any language", text: "Messages are translated into your language." },
+      { icon: "friends", title: "So many characters", text: "Pick your look from a big cast of characters." },
+      { icon: "key", title: "Private rooms", text: "Your own room, open only to friends you invite." },
+      { icon: "shield", title: "Safe & friendly", text: "Report and block anyone. AI residents are always labelled." },
     ],
     features: [
       { shot: 2, kicker: "Friends from every country", title: "Meet the world", text: "Walk into the Grand Jazz Club and see who is there. Every place has its own crowd, so there is always someone new to meet.", points: ["Rooms with live crowds", "Style, music and gifts on hand"] },
@@ -294,7 +294,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I play?", a: "Join the waitlist and we will email you when IslandX launches." },
     ],
     os: "iOS, Android", genre: ["Social", "Casual"], playMode: "MultiPlayer", support: "https://kurzai.com/chatcity-support",
-    theme: { bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff", bullet: "✦" },
+    theme: { bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff" },
   },
 };
 
