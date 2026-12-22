@@ -11,6 +11,7 @@ Build your town, plan raids on the world map and grow with a guild that shortens
 - [CrownX guild guide: Guild Help, weekly chests, tech and relics](https://www.ck-labs.de/updates/en/crownx-83.html): CrownX guilds reward everyday cooperation: shorten timers, fill weekly chests, fund shared technology and hunt relics that strengthen every member.
 - [CrownX raids: build a shortlist worth coming back to](https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html): A good target can slip off your radar while you’re deciding where to send your army. CrownX’s Raid List gives you a place to keep those leads, along with the troops you used on your last attack.
 
+- [A medieval kingdom strategy game built around guilds: CrownX](https://www.ck-labs.de/updates/en/crownx-118.html): CrownX is a medieval kingdom strategy game where guilds grow through shared help, production bonuses and seasonal elections, with free rest for up to 30 days.
 ## TycoonX – Multiplayer business tycoon
 
 Start from zero, build supply chains with 400+ products, run a company with real players and take it public in one shared, player-driven economy.
