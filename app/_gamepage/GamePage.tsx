@@ -1,0 +1,208 @@
+// Shared game one-pager. Source of truth lives in the scratch folder `gamepage-src/`;
+// the same files are copied into atakancevik.com, kurzai.com and ck-labs.de (app/_gamepage/).
+import type { CSSProperties } from "react";
+import type { Metadata } from "next";
+import Image from "next/image";
+import { Cinzel, Fredoka, Playfair_Display } from "next/font/google";
+import s from "./gamepage.module.css";
+import { GAMES, MAIN_HOST, type GameData, type GameSlug, type SiteId } from "./games";
+
+const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "800"], display: "swap" });
+const fredoka = Fredoka({ subsets: ["latin"], weight: ["500", "700"], display: "swap" });
+const playfair = Playfair_Display({ subsets: ["latin"], weight: ["700", "900"], display: "swap" });
+const FONTS = { cinzel, fredoka, playfair };
+
+export type Site = {
+  id: SiteId;
+  home: { label: string; href: string };
+  legal: { label: string; href: string }[];
+};
+
+const WAITLIST = "https://kurzai.com/waitlist";
+function waitlist(g: GameData, site: SiteId, lang: "en" | "de" | "tr" = "en") {
+  const base = g.slug === "crownx" ? "https://kurzai.com/crownx-waitlist" : `${WAITLIST}/${g.slug}`;
+  return `${base}${lang === "en" ? "" : `/${lang}`}?src=${site}-${g.slug}`;
+}
+export const canonicalUrl = (g: GameData) => `${MAIN_HOST}${g.route}`;
+const asset = (g: GameData, f: string) => `/games/${g.slug}/${f}`;
+
+export function gameMetadata(slug: GameSlug): Metadata {
+  const g = GAMES[slug];
+  const url = canonicalUrl(g);
+  const og = `${MAIN_HOST}${asset(g, "og.jpg")}`;
+  return {
+    title: g.metaTitle,
+    description: g.description,
+    keywords: g.keywords,
+    authors: [{ name: "Atakan Cevik", url: MAIN_HOST }],
+    alternates: { canonical: url },
+    openGraph: { title: g.ogTitle, description: g.ogDescription, url, siteName: g.name, type: "website",
+      images: [{ url: og, width: 1200, height: 630, alt: g.name }] },
+    twitter: { card: "summary_large_image", title: g.ogTitle, description: g.ogDescription, images: [og] },
+    robots: { index: true, follow: true },
+  };
+}
+
+function Cta({ c, g, site }: { c: GameData["ctas"][number]; g: GameData; site: SiteId }) {
+  const href = c.waitlist ? waitlist(g, site, c.waitlist) : c.href!;
+  return <a href={href} className={c.primary ? s.primary : s.secondary} rel={c.waitlist ? undefined : "noopener"}>{c.label}</a>;
+}
+
+export default function GamePage({ slug, site }: { slug: GameSlug; site: Site }) {
+  const g = GAMES[slug];
+  const font = FONTS[g.theme.font].className;
+  const t = g.theme;
+  const vars = {
+    "--bg1": t.bg[0], "--bg2": t.bg[1], "--bg3": t.bg[2], "--accent": t.accent, "--accent2": t.accent2,
+    "--title1": t.title1, "--titleShadow": t.titleShadow, "--ink": t.ink, "--muted": t.muted, "--panel": t.panel,
+    "--line": t.line, "--btnInk": t.btnInk, "--btnShadow": t.btnShadow, "--sec1": t.sec[0], "--sec2": t.sec[1],
+    "--secShadow": t.sec[2], "--secInk": t.secInk, "--bullet": `"${t.bullet}"`,
+    "--heroBg": `url(${asset(g, "bg.webp")})`,
+  } as CSSProperties;
+  const shot = (n: number) => asset(g, `shot-${n}.webp`);
+  // ck-labs.de already wraps every page in <main>.
+  const Root = site.id === "cklabs" ? "div" : "main";
+  const soon = g.status === "soon";
+  const mainCta = soon ? waitlist(g, site.id) : g.ctas[0].href!;
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": ["VideoGame", "MobileApplication"],
+      name: g.name, description: g.description, url: canonicalUrl(g),
+      image: `${MAIN_HOST}${asset(g, "icon.jpg")}`,
+      applicationCategory: g.category ?? "GameApplication",
+      operatingSystem: g.os, genre: g.genre,
+      ...(g.playMode ? { playMode: g.playMode } : {}),
+      ...(g.downloadUrl ? { downloadUrl: g.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
+      ...(g.sameAs ? { sameAs: g.sameAs } : {}),
+      author: { "@type": "Person", name: "Atakan Cevik", url: MAIN_HOST },
+      publisher: { "@type": "Organization", name: "CK Labs", url: "https://www.ck-labs.de" },
+      screenshot: g.shotAlt.map((_, i) => `${MAIN_HOST}${shot(i + 1)}`),
+    },
+    { "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+  ];
+
+  return (
+    <Root className={s.page} style={vars}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <nav className={s.nav}>
+        <a href={site.home.href} className={s.back}>← {site.home.label}</a>
+        <a href={mainCta} className={s.navCta}>{soon ? "Join the waitlist" : g.ctas[0].label}</a>
+      </nav>
+
+      <header className={s.hero}>
+        <div className={s.heroBg} aria-hidden />
+        <div className={s.heroInner}>
+          <div className={s.heroText}>
+            <div className={s.brand}>
+              <Image src={asset(g, "icon.jpg")} alt={`${g.name} app icon`} width={72} height={72} className={s.icon} priority />
+              <span className={s.badge}>{g.badge}</span>
+            </div>
+            <h1 className={`${font} ${s.title}`}>{g.name}</h1>
+            <p className={`${font} ${s.claim}`}>{g.claim}</p>
+            <p className={s.lead}>{g.lead}</p>
+            <div className={s.ctas}>{g.ctas.map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}</div>
+            {soon && (
+              <p className={s.langs}>
+                Waitlist also in <a href={waitlist(g, site.id, "de")}>Deutsch</a> · <a href={waitlist(g, site.id, "tr")}>Türkçe</a>
+              </p>
+            )}
+          </div>
+          <div className={s.heroArt}>
+            {g.chars ? (
+              <Image src={asset(g, "char-left.webp")} alt="" width={300} height={370} className={s.knight} aria-hidden />
+            ) : (
+              <Image src={shot(g.heroBack)} alt="" width={645} height={1398} className={s.heroShot2} aria-hidden />
+            )}
+            <Image src={shot(1)} alt={g.shotAlt[0]} width={645} height={1398} className={s.heroShot} priority />
+            {g.chars && <Image src={asset(g, "char-right.webp")} alt="" width={300} height={347} className={s.queen} aria-hidden />}
+          </div>
+        </div>
+      </header>
+
+      <section className={s.promises} aria-label={`Why ${g.name}`}>
+        {g.promises.map((p) => (
+          <div key={p.title} className={s.promise}>
+            <span className={s.pIcon} aria-hidden>{p.icon}</span>
+            <h2 className={font}>{p.title}</h2>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </section>
+
+      {g.features.map((f, i) => (
+        <section key={f.title} className={`${s.feature} ${i % 2 ? s.flip : ""}`}>
+          <div className={s.fShot}>
+            <Image src={shot(f.shot)} alt={g.shotAlt[f.shot - 1]} width={645} height={1398} loading="lazy" />
+          </div>
+          <div className={s.fText}>
+            <span className={s.kicker}>{f.kicker}</span>
+            <h2 className={`${font} ${s.fTitle}`}>{f.title}</h2>
+            <p>{f.text}</p>
+            <ul>{f.points.map((p) => <li key={p}>{p}</li>)}</ul>
+          </div>
+        </section>
+      ))}
+
+      <section className={s.gallerySec}>
+        <h2 className={`${font} ${s.h2}`}>All screenshots</h2>
+        <div className={s.gallery}>
+          {g.shotAlt.map((alt, i) => (
+            <a key={i} href={shot(i + 1)} className={s.gItem} target="_blank" rel="noopener">
+              <Image src={shot(i + 1)} alt={alt} width={645} height={1398} loading="lazy" />
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section className={s.final}>
+        {g.chars && <Image src={asset(g, "char-final.webp")} alt="" width={220} height={238} className={s.finalArt} aria-hidden />}
+        <h2 className={`${font} ${s.h2}`}>{g.finalTitle}</h2>
+        <p>{g.finalText}</p>
+        <div className={s.ctas} style={{ justifyContent: "center" }}>
+          {(g.finalCtas ?? g.ctas).map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}
+        </div>
+        {g.finalNote && <p className={s.small}>{g.finalNote.text} <a href={g.finalNote.href} rel="noopener">{g.finalNote.link}</a></p>}
+        {g.socials && (
+          <div className={s.socials}>{g.socials.map((x) => <a key={x.href} href={x.href} rel="noopener">{x.label}</a>)}</div>
+        )}
+      </section>
+
+      {g.guides && (
+        <section className={s.guides}>
+          <h2 className={`${font} ${s.h2}`}>{g.name} guides</h2>
+          <div className={s.guideGrid}>
+            {g.guides.items.map((x) => (
+              <a key={x.href} href={x.href} className={s.guide}>
+                <Image src={x.cover} alt="" width={600} height={315} loading="lazy" />
+                <span>{x.title}</span>
+              </a>
+            ))}
+          </div>
+          <p className={s.small}><a href={g.guides.hub}>All game updates and guides →</a></p>
+        </section>
+      )}
+
+      <section className={s.faq}>
+        <h2 className={`${font} ${s.h2}`}>FAQ</h2>
+        {g.faq.map((f) => (
+          <details key={f.q} className={s.qa}>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </section>
+
+      <footer className={s.footer}>
+        <span>{g.name} by <a href="https://www.ck-labs.de">CK Labs</a> · made by <a href={MAIN_HOST}>Atakan Cevik</a></span>
+        <span>
+          {[...(g.support ? [{ label: "Support", href: g.support }] : []), ...site.legal].map((l, i) => (
+            <span key={l.href}>{i > 0 && " · "}<a href={l.href}>{l.label}</a></span>
+          ))}
+        </span>
+      </footer>
+    </Root>
+  );
+}

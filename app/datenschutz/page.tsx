@@ -67,13 +67,17 @@ export default function Datenschutz() {
       </Section>
 
       <div id="crownx-waitlist" className="scroll-mt-6">
-        <Section title="3a. CrownX-Warteliste / CrownX waitlist">
+        <Section title="3a. Spiele-Wartelisten / Game waitlists">
           <p>
-            Wenn Sie sich auf der <A href="/crownx-waitlist">CrownX-Warteliste</A> eintragen,
-            speichern wir Ihre E-Mail-Adresse, die gewählte Sprache, ggf. die Herkunftsseite
+            Wir führen Wartelisten für Spiele und Apps, die noch nicht erschienen sind:{' '}
+            <A href="/crownx-waitlist">CrownX</A>, <A href="/waitlist/countfit-online">CountFit Online</A>,{' '}
+            <A href="/waitlist/lillys-grove">Lilly&apos;s Grove</A> und <A href="/waitlist/islandx">IslandX</A>.
+            Wenn Sie sich auf einer dieser Wartelisten eintragen, speichern wir Ihre E-Mail-Adresse,
+            das gewählte Spiel, die gewählte Sprache, ggf. die Herkunftsseite
             (z. B. ein Artikel), den Wortlaut Ihrer Einwilligung und den Zeitpunkt der Eintragung.
-            Wir nutzen diese Daten ausschließlich, um Sie über den Start von CrownX und über
-            Testzugänge zu informieren. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a
+            Wir nutzen diese Daten ausschließlich, um Sie über den Start des jeweiligen Spiels und
+            über Testzugänge zu informieren. Jede Warteliste ist getrennt; Sie erhalten nur E-Mails zu
+            dem Spiel, für das Sie sich eingetragen haben. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a
             DSGVO). Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen,
             z. B. per E-Mail an <A href="mailto:info@ck-labs.de">info@ck-labs.de</A> oder über den
             Abmeldelink in unseren E-Mails.
@@ -87,12 +91,12 @@ export default function Datenschutz() {
           <p>
             Die Daten werden in einer Datenbank bei Supabase, Inc. (USA) mit Serverstandort
             Frankfurt am Main (EU) gespeichert. Wir löschen Ihre Daten, sobald Sie sich abmelden oder
-            die Warteliste nach dem Start von CrownX nicht mehr benötigt wird.
+            die jeweilige Warteliste nach dem Start des Spiels nicht mehr benötigt wird.
           </p>
           <p>
-            <em>English:</em> If you join the CrownX waitlist, we store your email address, language,
+            <em>English:</em> We run separate waitlists for CrownX, CountFit Online, Lilly&apos;s Grove and IslandX. If you join one, we store your email address, the game, your language,
             the page you came from (if any), the consent wording and the time of signup, and use them
-            only to tell you about the CrownX launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
+            only to tell you about that game&apos;s launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
             stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing
             info@ck-labs.de or using the unsubscribe link in our emails.
           </p>

@@ -2,12 +2,14 @@
 
 import { useState, FormEvent } from 'react';
 import { Turnstile } from '@marsidev/react-turnstile';
-import { COPY, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
+import { WaitlistLocale } from './copy';
+import { GAMES, GameId, copyFor } from './games';
 
 const isValidEmail = (val: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim());
 
-export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
-  const t = COPY[locale];
+export default function WaitlistForm({ locale, game = 'crownx' }: { locale: WaitlistLocale; game?: GameId }) {
+  const t = copyFor(game, locale);
+  const androidUrl = GAMES[game].androidUrl;
   const [email, setEmail] = useState('');
   const [consent, setConsent] = useState(false);
   const [token, setToken] = useState('');
@@ -28,13 +30,13 @@ export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
       const res = await fetch('/api/crownx-waitlist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email.trim(), consent, locale, source, turnstileToken: token }),
+        body: JSON.stringify({ email: email.trim(), consent, locale, game, source, turnstileToken: token }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
         setDone(data.state === 'already' ? 'already' : 'sent');
         const w = window as unknown as { gtag?: (...args: unknown[]) => void };
-        w.gtag?.('event', 'generate_lead', { game: 'crownx', locale });
+        w.gtag?.('event', 'generate_lead', { game, locale });
       } else if (data.code === 'invalid_email') {
         setError(t.invalidEmail);
       } else if (data.code === 'captcha') {
@@ -54,12 +56,14 @@ export default function WaitlistForm({ locale }: { locale: WaitlistLocale }) {
       <div className="rounded-2xl border border-amber-400/30 bg-amber-400/10 p-6" role="status">
         <h2 className="text-xl font-semibold text-amber-200">{t.successTitle}</h2>
         <p className="mt-2 text-zinc-300">{done === 'already' ? t.alreadyBody : t.successBody}</p>
-        <p className="mt-4 text-sm text-zinc-400">
-          {t.androidNow}{' '}
-          <a className="text-amber-300 underline" href={PLAY_CLOSED_TEST_URL} rel="noopener noreferrer">
-            {t.androidLink}
-          </a>
-        </p>
+        {androidUrl && (
+          <p className="mt-4 text-sm text-zinc-400">
+            {t.androidNow}{' '}
+            <a className="text-amber-300 underline" href={androidUrl} rel="noopener noreferrer">
+              {t.androidLink}
+            </a>
+          </p>
+        )}
       </div>
     );
   }
