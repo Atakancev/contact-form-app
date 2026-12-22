@@ -25,7 +25,7 @@ export const GAMES: Record<GameId, Game> = {
     icon: '/waitlist-icons/countfit-online.png',
     text: {
       en: {
-        metaTitle: 'Join the CountFit Online waitlist – the fitness app that feels like a game',
+        metaTitle: 'CountFit Online waitlist – fitness that feels like a game',
         metaDescription: 'CountFit Online turns workouts into a game: a voice coach that counts every rep, daily chests, leagues and challenges with friends worldwide. Join the waitlist.',
         title: 'Get strong. Have fun.',
         lead: 'CountFit Online is the fitness app that feels like a game. A coach counts every rep with you, your total weight turns into animals, and you climb leagues with friends from all over the world. Leave your email and we will tell you when it launches.',
@@ -36,7 +36,7 @@ export const GAMES: Record<GameId, Game> = {
         ],
       },
       de: {
-        metaTitle: 'CountFit Online-Warteliste – die Fitness-App, die sich wie ein Spiel anfühlt',
+        metaTitle: 'CountFit Online-Warteliste – Fitness wie ein Spiel',
         metaDescription: 'CountFit Online macht Training zum Spiel: ein Sprach-Coach zählt jede Wiederholung, tägliche Truhen, Ligen und Challenges mit Freunden weltweit. Trag dich ein.',
         title: 'Werde stark. Hab Spaß.',
         lead: 'CountFit Online ist die Fitness-App, die sich wie ein Spiel anfühlt. Ein Coach zählt jede Wiederholung mit, dein Gesamtgewicht wird zu Tieren, und du steigst mit Freunden aus aller Welt in Ligen auf. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald die App startet.',
@@ -47,7 +47,7 @@ export const GAMES: Record<GameId, Game> = {
         ],
       },
       tr: {
-        metaTitle: 'CountFit Online bekleme listesi – oyun gibi hissettiren fitness uygulaması',
+        metaTitle: 'CountFit Online bekleme listesi – oyun gibi fitness',
         metaDescription: 'CountFit Online antrenmanı oyuna çeviriyor: her tekrarı sayan sesli koç, günlük sandıklar, ligler ve dünyanın her yerinden arkadaşlarla görevler. Bekleme listesine katıl.',
         title: 'Güçlen. Eğlen.',
         lead: 'CountFit Online oyun gibi hissettiren bir fitness uygulaması. Koç her tekrarı seninle sayar, kaldırdığın toplam ağırlık hayvanlara dönüşür ve dünyanın her yerinden arkadaşlarınla liglerde yükselirsin. E-posta adresini bırak, çıktığında sana haber verelim.',

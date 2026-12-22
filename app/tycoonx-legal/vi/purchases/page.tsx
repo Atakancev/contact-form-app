@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('vi', "Mua hàng & Hoàn tiền", 'purchases');
 const sections = [
   {
     title: "Các loại sản phẩm",

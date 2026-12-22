@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'MafiaX Privacy Policy',
-  description: 'Privacy policy for the MafiaX mobile app.',
+  description: 'How the MafiaX mobile game handles account, gameplay, chat and purchase data, and how to use your privacy rights.',
   alternates: {
     canonical: 'https://kurzai.com/mafiax-privacy-policy',
   },

@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { legalMetadata } from '../legal-metadata';
 import {
   isLegalLocale,
   legalHubCopy,
@@ -71,6 +72,11 @@ function documentHref(locale: string, document: string, fallback: string) {
 
 export function generateStaticParams() {
   return localeOrder.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return isLegalLocale(locale) ? legalMetadata(locale, legalHubCopy[locale].title) : {};
 }
 
 export default async function LocalizedTycoonXLegalHub({

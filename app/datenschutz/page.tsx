@@ -3,7 +3,7 @@ import { A, LegalPage, Section } from '../legal-ui';
 
 export const metadata: Metadata = {
   title: 'Datenschutzerklärung / Privacy – CK Labs Website',
-  description: 'Datenschutzerklärung für die Website von CK Labs.',
+  description: 'Welche Daten kurzai.com beim Kontaktformular, bei den Wartelisten und in den Guides verarbeitet, auf welcher Grundlage und welche Rechte du hast.',
 };
 
 export default function Datenschutz() {

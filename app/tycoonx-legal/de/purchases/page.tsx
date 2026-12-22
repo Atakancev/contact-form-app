@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('de', "Richtlinie zu Käufen & Erstattungen", 'purchases');
 const sections = [
   {
     title: "Produkttypen",

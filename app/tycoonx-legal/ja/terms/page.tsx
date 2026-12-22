@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ja', "利用規約", 'terms');
 const sections = [
   {
     title: 'TycoonXと本規約',

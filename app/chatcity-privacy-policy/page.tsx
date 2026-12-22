@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "ChatCity Privacy Policy | CK Labs",
+  description: "How ChatCity collects, uses and protects your data: account details, profile, city rooms, chat, retention and how to request deletion.",
+};
+
 const sections = [
   {
     title: 'Information We Collect',

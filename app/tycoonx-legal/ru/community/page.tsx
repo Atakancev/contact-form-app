@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ru', "Стандарты сообщества и модерация", 'community');
 const sections = [
   {
     title: "Где действует эта Политика",

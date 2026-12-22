@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Memori Privacy Policy | CK Labs",
+  description: "Memori keeps your selfies, albums and videos on your device. Read what the app stores locally and which permissions it uses.",
+};
+
 export default function MemoriPrivacyPolicy() {
   const sections = [
     {

@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('tr', "Topluluk Standartları ve Moderasyon", 'community');
 const sections = [
   {
     title: 'Bu Politika nerede geçerlidir',

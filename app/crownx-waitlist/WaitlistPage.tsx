@@ -4,6 +4,7 @@ import { WAITLIST_LOCALES, WaitlistLocale } from './copy';
 import { GAMES, GameId, copyFor, gamePath } from './games';
 
 const SITE = 'https://kurzai.com';
+const OG_LOCALE: Record<WaitlistLocale, string> = { en: 'en_US', de: 'de_DE', tr: 'tr_TR' };
 const LANG_NAMES: Record<WaitlistLocale, string> = { en: 'English', de: 'Deutsch', tr: 'Türkçe' };
 
 export function waitlistMetadata(locale: WaitlistLocale, game: GameId = 'crownx'): Metadata {
@@ -22,7 +23,9 @@ export function waitlistMetadata(locale: WaitlistLocale, game: GameId = 'crownx'
         'x-default': `${SITE}${waitlistPath('en')}`,
       },
     },
-    openGraph: { title: t.metaTitle, description: t.metaDescription, url, type: 'website', locale },
+    openGraph: { title: t.metaTitle, description: t.metaDescription, url, type: 'website', siteName: 'CK Labs', locale: OG_LOCALE[locale],
+      images: [{ url: `${SITE}/games/${game}/og.jpg`, width: 1200, height: 630, alt: GAMES[game].name }] },
+    twitter: { card: 'summary_large_image', title: t.metaTitle, description: t.metaDescription, images: [`${SITE}/games/${game}/og.jpg`] },
   };
 }
 
@@ -30,8 +33,20 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
   const t = copyFor(game, locale);
   const g = GAMES[game];
   const waitlistPath = (l: WaitlistLocale) => gamePath(game, l);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: t.metaTitle,
+    description: t.metaDescription,
+    url: `${SITE}${waitlistPath(locale)}`,
+    inLanguage: locale,
+    primaryImageOfPage: `${SITE}/games/${game}/og.jpg`,
+    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, url: `https://www.atakancevik.com/${game}` },
+    publisher: { '@type': 'Organization', '@id': 'https://www.ck-labs.de/#organization', name: 'CK Labs', url: 'https://www.ck-labs.de' },
+  };
   return (
     <main lang={locale} className="min-h-screen bg-[#0f0f0f] px-5 py-12 text-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="mx-auto max-w-xl">
         <nav aria-label="Languages" className="mb-10 text-sm text-zinc-500">
           {WAITLIST_LOCALES.map((l, i) => (

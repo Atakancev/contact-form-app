@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('id', "Standar Komunitas & Moderasi", 'community');
 const sections = [
   {
     title: "Cakupan Kebijakan ini",

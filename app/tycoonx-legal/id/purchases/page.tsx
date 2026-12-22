@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('id', "Kebijakan Pembelian & Pengembalian Dana", 'purchases');
 const sections = [
   {
     title: "Jenis produk",

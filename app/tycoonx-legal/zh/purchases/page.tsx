@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('zh', "购买与退款政策", 'purchases');
 const sections = [
   {
     title: '产品类型',

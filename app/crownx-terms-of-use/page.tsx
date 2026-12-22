@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'CrownX Terms of Use',
-  description: 'Terms of Use for CrownX, the online strategy game by CK-Labs.',
+  title: 'CrownX Terms of Use | CK Labs',
+  description: 'Terms of Use for CrownX, the medieval online strategy game by CK Labs: account, fair play, chat, purchases and contact.',
 };
 
 const sections: [string, string][] = [

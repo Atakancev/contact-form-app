@@ -1,4 +1,7 @@
+import { legalMetadata } from '../../legal-metadata';
 import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
+export const metadata = legalMetadata('zh_Hant', "隱私政策", 'privacy');
 
 const sections = [
   {
@@ -188,7 +191,7 @@ export default function TycoonXPrivacyPolicyZhHant() {
             <a href="/tyconx-support" className="inline-flex bg-indigo-600 hover:bg-indigo-500 transition text-white text-sm font-medium px-4 py-2 rounded-lg">TycoonX 客服</a>
             <a href="mailto:cevikdev@gmail.com" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">cevikdev@gmail.com</a>
             <a href="/tycoonx-legal/zh_Hant/terms" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">服務條款</a>
-            <a href="/tyconx-community-standards" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">社群標準</a>
+            <a href="/tycoonx-legal/zh_Hant/community" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">社群標準</a>
           </div>
           <p className="text-zinc-600 text-xs leading-relaxed mt-4">服務的適用法律聲明或經營者資訊頁面中，還必須提供法律要求的其他經營者身分與地址資訊。</p>
         </section>

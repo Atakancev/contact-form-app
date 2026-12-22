@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ko', "커뮤니티 기준 및 운영 정책", 'community');
 const sections = [
   {
     title: '이 정책이 적용되는 범위',

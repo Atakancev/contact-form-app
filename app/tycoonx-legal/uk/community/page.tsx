@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('uk', "Стандарти спільноти та політика модерації", 'community');
 const sections = [
   {
     title: "Де застосовуються ці Стандарти",

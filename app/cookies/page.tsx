@@ -3,7 +3,7 @@ import { A, LegalPage, Section } from '../legal-ui';
 
 export const metadata: Metadata = {
   title: 'Cookies – CK Labs',
-  description: 'Informationen zu Cookies und Speicherzugriffen nach § 25 TDDDG.',
+  description: 'Welche Cookies und Speicherzugriffe kurzai.com nutzt, wofür sie da sind und wie du die Einwilligung nach § 25 TDDDG ändern kannst.',
 };
 
 export default function Cookies() {

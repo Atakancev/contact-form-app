@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "CountFit Online Terms of Use | CK Labs",
+  description: "Terms of Use for CountFit Online: account, fitness and health safety, community content, acceptable use, liability and contact.",
+};
+
 const sections = [
   ["1. About these terms", "These Terms of Use govern your use of CountFit Online (\"CountFit\"), a workout planning, logging and social fitness app. By creating an account or using CountFit, you agree to these terms and the Privacy Policy. If you do not agree, do not use the app. The provider can be contacted at info@ck-labs.de."],
   ["2. Eligibility and account", "You must be at least 13 years old, or the higher minimum age required where you live. Use an email address you control and provide accurate information. Keep your sign-in codes and account access secure. You are responsible for activity under your account and must tell us if you suspect unauthorized use."],

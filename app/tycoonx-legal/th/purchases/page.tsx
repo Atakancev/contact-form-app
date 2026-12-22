@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('th', "การซื้อและการคืนเงิน", 'purchases');
 const sections = [
   {
     title: "ประเภทผลิตภัณฑ์",

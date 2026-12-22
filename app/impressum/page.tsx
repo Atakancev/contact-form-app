@@ -3,7 +3,7 @@ import { A, LegalPage, Section } from '../legal-ui';
 
 export const metadata: Metadata = {
   title: 'Impressum / Legal Notice – CK Labs',
-  description: 'Anbieterkennzeichnung gemäß § 5 DDG für CK Labs.',
+  description: 'Anbieterkennzeichnung gemäß § 5 DDG für CK Labs, die Website kurzai.com und die Spiele und Apps TycoonX, MafiaX, CrownX und CountFit.',
 };
 
 export default function Impressum() {

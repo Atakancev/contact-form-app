@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('zh', "社区标准与审核政策", 'community');
 const sections = [
   {
     title: '适用范围',

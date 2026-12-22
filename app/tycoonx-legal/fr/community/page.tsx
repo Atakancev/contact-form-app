@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('fr', "Règles communautaires et modération", 'community');
 const sections = [
   {
     title: 'Champ d’application de la présente Politique',

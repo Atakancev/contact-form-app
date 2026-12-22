@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('nb', "Vilkår for bruk", 'terms');
 const sections = [
   {
     title: "TycoonX og disse vilkårene",

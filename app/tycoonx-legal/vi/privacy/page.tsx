@@ -1,4 +1,7 @@
+import { legalMetadata } from '../../legal-metadata';
 import { profileVisibilitySections } from "../../profile-visibility-privacy";
+
+export const metadata = legalMetadata('vi', "Chính sách Quyền riêng tư", 'privacy');
 
 const sections = [
   {

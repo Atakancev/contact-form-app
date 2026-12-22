@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('pl', "Standardy społeczności i moderacja", 'community');
 const sections = [
   {
     title: "Zakres niniejszych Standardów",

@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
   title: "Lilly's Grove Terms of Use",
-  description: "Terms for using Lilly's Grove, a cozy garden game by CK-Labs.",
+  description: "Terms of Use for Lilly's Grove, the cozy garden game by CK Labs: using the game, your rights, limits and contact.",
 };
 
 const link = 'text-emerald-400 underline underline-offset-4 hover:text-emerald-300';

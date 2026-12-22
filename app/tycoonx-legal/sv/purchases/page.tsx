@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('sv', "Köp och återbetalningar", 'purchases');
 const sections = [
   {
     title: "Produkttyper",

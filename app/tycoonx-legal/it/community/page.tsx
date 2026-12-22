@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('it', "Standard della community e moderazione", 'community');
 const sections = [
   {
     title: "Ambito di applicazione",

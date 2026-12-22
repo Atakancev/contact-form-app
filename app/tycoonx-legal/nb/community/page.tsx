@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('nb', "Fellesskapsregler og moderering", 'community');
 const sections = [
   {
     title: "Hvor denne policyen gjelder",

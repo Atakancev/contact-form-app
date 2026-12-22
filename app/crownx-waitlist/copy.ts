@@ -66,7 +66,7 @@ export const COPY: Record<WaitlistLocale, Copy> = {
     updatesLink: 'Read CrownX guides and updates',
   },
   de: {
-    metaTitle: 'CrownX-Warteliste – Strategiespiel mit mittelalterlichem Königreich',
+    metaTitle: 'CrownX-Warteliste – Mittelalter-Strategiespiel',
     metaDescription:
       'CrownX ist ein mittelalterliches Strategiespiel: Stadt ausbauen, auf der Weltkarte plündern und mit deiner Gilde wachsen. Trag dich ein und erfahre, wann es losgeht.',
     eyebrow: 'CrownX · Warteliste',

@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "CountFit Privacy Policy | CK Labs",
+  description: "How CountFit handles account, profile and workout data, who can see it, how long it is kept and how to request deletion.",
+};
+
 const sections = [
   ["Who is responsible", "CountFit is provided by Cevik. For privacy questions or requests, contact info@ck-labs.de."],
   ["Information we process", "When you use CountFit, we process your email address for passwordless sign-in; profile details you provide such as name, username, birth year, sex, height, weight, country, language and fitness goals; workout plans, exercise logs, sets, repetitions, weights, durations, notes and progress statistics; and social features such as posts, comments, messages, friendships, challenges and notifications. We also process technical and security data needed to operate the service. Do not include more sensitive information in free-text fields than you intend to share."],

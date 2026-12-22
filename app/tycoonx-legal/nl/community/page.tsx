@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('nl', "Communityrichtlijnen en moderatie", 'community');
 const sections = [
   {
     title: "Waar dit beleid geldt",

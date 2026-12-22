@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('de', "Community Standards & Moderation", 'community');
 const sections = [
   {
     title: "Geltungsbereich dieser Community-Regeln",

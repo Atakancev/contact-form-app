@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ar', "المشتريات والاسترداد", 'purchases');
 const sections = [
   {
     title: "أنواع المنتجات",

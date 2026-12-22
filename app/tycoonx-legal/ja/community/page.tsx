@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ja', "コミュニティ基準・モデレーション", 'community');
 const sections = [
   {
     title: '本ポリシーの適用範囲',

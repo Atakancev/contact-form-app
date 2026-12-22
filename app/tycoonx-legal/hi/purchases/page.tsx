@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('hi', "खरीद और रिफंड नीति", 'purchases');
 const sections = [
   {
     title: "उत्पाद के प्रकार",

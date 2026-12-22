@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Sosyal Keşan Gizlilik Politikası | CK Labs",
+  description: "Sosyal Keşan uygulamasının hangi verileri işlediği, neden işlediği, ne kadar sakladığı ve veri haklarını nasıl kullanabileceğin.",
+};
+
 export default function KesanPrivacyPolicy() {
   const sections = [
     {

@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('fr', "Achats et remboursements", 'purchases');
 const sections = [
   {
     title: 'Types de produits',

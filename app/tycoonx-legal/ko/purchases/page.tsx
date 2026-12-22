@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ko', "구매 및 환불 정책", 'purchases');
 const sections = [
   {
     title: '상품 유형',

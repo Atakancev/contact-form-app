@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('hi', "Community Standards और Moderation", 'community');
 const sections = [
   {
     title: "यह Policy कहाँ लागू होती है",

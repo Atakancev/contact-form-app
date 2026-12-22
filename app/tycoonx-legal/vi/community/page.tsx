@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('vi', "Tiêu chuẩn Cộng đồng & Kiểm duyệt", 'community');
 const sections = [
   {
     title: "Phạm vi áp dụng của Chính sách này",

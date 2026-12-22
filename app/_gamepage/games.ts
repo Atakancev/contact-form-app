@@ -22,7 +22,7 @@ export type GameData = {
   guides?: { hub: string; items: { title: string; href: string; cover: string }[] };
   faq: { q: string; a: string }[];
   os: string; genre: string[]; category?: string; playMode?: string; downloadUrl?: string[]; sameAs?: string[];
-  support?: string; theme: Theme;
+  support?: string; iosAppId?: string; theme: Theme;
 };
 
 const waitlistCtas = (playTest?: string): Cta[] => [
@@ -43,8 +43,8 @@ const CROWNX_TEST = "https://play.google.com/apps/testing/com.cklabs.crownx";
 export const GAMES: Record<GameSlug, GameData> = {
   crownx: {
     slug: "crownx", name: "CrownX", route: "/crownx", status: "soon",
-    metaTitle: "CrownX: Medieval Kingdom Strategy Game, Be #1 Without Paying",
-    description: "CrownX is a free medieval kingdom strategy game. Build your kingdom, raise an army, fight real players for your nation and be #1 without paying. Night Watch, free Rest, guilds, chat and art auctions. Join the waitlist.",
+    metaTitle: "CrownX: Medieval Kingdom Strategy Game With Real Players",
+    description: "CrownX is a free medieval kingdom strategy game. Build your kingdom, raise an army, join a guild and fight real players for your nation. Join the waitlist.",
     keywords: ["CrownX", "medieval strategy game", "kingdom building game", "best mmo strategy game", "no pay to win strategy game", "multiplayer kingdom game", "castle game android", "guild war game", "real players no bots", "CK Labs"],
     ogTitle: "CrownX: Claim the crown, be #1 without paying",
     ogDescription: "Build your kingdom, raise your army, fight real players. Sleep easy with Night Watch. Join the CrownX waitlist.",
@@ -71,7 +71,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     heroBack: 10, chars: true,
     finalTitle: "Your kingdom waits", finalText: "Get one email when CrownX launches. No spam, unsubscribe any time.", finalCtas: finalWaitlist,
     finalNote: { text: "On Android?", link: "Join the closed test on Google Play.", href: CROWNX_TEST },
-    guides: { hub: "https://www.ck-labs.de/updates/", items: [
+    guides: { hub: "https://www.ck-labs.de/updates/index.html", items: [
       { title: "Guild guide: Guild Help, weekly chests, tech and relics", href: "https://www.ck-labs.de/updates/en/crownx-83.html", cover: "/updates/assets/cover-crownx-83.jpg" },
       { title: "Raids: build a shortlist worth coming back to", href: "https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html", cover: "/updates/assets/cover-crownx-save-a-raid-target.jpg" },
       { title: "How to defend your castle and provinces", href: "https://www.ck-labs.de/updates/en/crownx-85.html", cover: "/updates/assets/cover-crownx-85.jpg" },
@@ -92,7 +92,7 @@ export const GAMES: Record<GameSlug, GameData> = {
   tycoonx: {
     slug: "tycoonx", name: "TycoonX", route: "/tycoonx", status: "live",
     metaTitle: "TycoonX: Multiplayer Tycoon Game, Be a Tycoon at Anything",
-    description: "TycoonX is a free multiplayer tycoon game for iPhone and Android. Grow crops, make products, sell to real players, run a company, win tenders, paint, write and make music. No pay-to-win, no forced ads.",
+    description: "TycoonX is a free multiplayer tycoon game for iPhone and Android. Farm, make products, sell to real players and run a company. No forced ads.",
     keywords: ["TycoonX", "best tycoon game", "best multiplayer tycoon game", "multiplayer company game", "business simulator", "player driven economy", "idle tycoon", "no pay to win", "tycoon game iphone", "tycoon game android"],
     ogTitle: "TycoonX: Be a tycoon at anything",
     ogDescription: "Farm, mine, write, paint, play. Sell to real players and become the most powerful CEO. Free on iPhone and Android.",
@@ -124,7 +124,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { label: "YouTube", href: "https://www.youtube.com/@tycoonxgame" }, { label: "Facebook", href: "https://facebook.com/tycoonxgame" },
       { label: "Reddit", href: "https://www.reddit.com/r/TycoonX/" }, { label: "Discord", href: "https://discord.gg/9hyZXmAW7" },
     ],
-    guides: { hub: "https://www.atakancevik.com/updates/", items: [
+    guides: { hub: "https://www.ck-labs.de/updates/index.html", items: [
       { title: "What is the best multiplayer tycoon game?", href: "https://www.atakancevik.com/updates/en/best-multiplayer-tycoon-game.html", cover: "/updates/assets/cover-best-multiplayer-tycoon-game.jpg" },
       { title: "TycoonX: run a real multiplayer company", href: "https://www.atakancevik.com/updates/en/tycoonx-multiplayer-company-game.html", cover: "/updates/assets/cover-tycoonx-multiplayer-company-game.jpg" },
     ] },
@@ -137,15 +137,15 @@ export const GAMES: Record<GameSlug, GameData> = {
     ],
     os: "iOS, Android", genre: ["Simulation", "Tycoon", "Strategy"], playMode: "MultiPlayer", downloadUrl: [TYCOONX_IOS, TYCOONX_PLAY],
     sameAs: ["https://www.instagram.com/tycoonxgame/", "https://facebook.com/tycoonxgame", "https://www.youtube.com/@tycoonxgame", "https://www.tiktok.com/@tycoonxgame", "https://www.reddit.com/r/TycoonX/"],
-    support: "https://kurzai.com/tyconx-support",
+    support: "https://kurzai.com/tyconx-support", iosAppId: "6755660496",
     theme: { font: "fredoka", bg: ["#1b2747", "#0c1222", "#070b16"], accent: "#7ee03a", accent2: "#3fa80c", title1: "#ffe066", titleShadow: "#1f4a05", ink: "#f2f6ff", muted: "#a9b6d3", panel: "rgba(24,34,60,.85)", line: "rgba(126,224,58,.3)", btnInk: "#0d2300", btnShadow: "#2c6e05", sec: ["#3b82f6", "#1d4ed8", "#11307f"], secInk: "#ffffff", bullet: "★" },
   },
 
   mafiax: {
     slug: "mafiax", name: "MafiaX", route: "/mafia-x", status: "live",
     metaTitle: "MafiaX: Crime Empire RPG, Build Your Mafia Empire",
-    description: "MafiaX is a free online mafia strategy RPG for iPhone. Gear up, buy property, train your inner circle, pull off art heists, fight family wars, trade crypto and rule your empire. Real players, no pay-to-win.",
-    keywords: ["MafiaX", "Mafia X", "mafia game iOS", "crime RPG iPhone", "online mafia strategy", "gang game", "crime empire RPG", "family wars", "mafia game no pay to win"],
+    description: "MafiaX is a free online mafia RPG for iPhone. Buy property, gear up, train, pull off art heists and fight family wars against real players.",
+    keywords: ["MafiaX", "Mafia X", "mafia game iOS", "crime RPG iPhone", "online mafia strategy", "gang game", "crime empire RPG", "family wars"],
     ogTitle: "MafiaX: Build your empire",
     ogDescription: "Property, family, power. Gear up, fight family wars and rule the city. Free on iPhone.",
     badge: "Free on iPhone", claim: "Property · Family · Power",
@@ -153,7 +153,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     ctas: [{ label: "App Store", href: MAFIAX_IOS, primary: true }],
     promises: [
       { icon: "🕴️", title: "Real players", text: "Every rival and every ally is a real person." },
-      { icon: "⚖️", title: "No pay-to-win", text: "Your empire is built by strategy, not by your wallet." },
+      { icon: "🎮", title: "Free to play", text: "Download free. VIP and Diamonds are optional." },
       { icon: "🎰", title: "Family wars", text: "Rival families fight for casino dominance." },
       { icon: "📈", title: "Live economy", text: "Crypto prices and trades move in real time." },
     ],
@@ -172,18 +172,19 @@ export const GAMES: Record<GameSlug, GameData> = {
     finalTitle: "Rule your empire", finalText: "Free to download on iPhone and iPad.",
     faq: [
       { q: "What is MafiaX?", a: "MafiaX is a free online mafia strategy RPG for iPhone. You buy property, gear up, train, pull off heists, trade crypto and fight in family wars against real players." },
-      { q: "Is MafiaX pay-to-win?", a: "No. MafiaX is built around strategy, not paying to win." },
+      { q: "Is MafiaX free?", a: "Yes, MafiaX is free to download and play. Optional purchases are a VIP subscription with time-saving perks and Diamonds, which work as shortcuts: leave prison early, skip a task cooldown, refill health and energy or land a flight early. Optional rewarded ads give free health or energy." },
+      { q: "Who can play MafiaX?", a: "MafiaX is for players aged 18 and over." },
       { q: "Do I play against real people?", a: "Yes. Rivals, families and allies are real players." },
       { q: "Where can I download MafiaX?", a: "MafiaX is free on the App Store for iPhone and iPad." },
     ],
-    os: "iOS", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS], support: "https://kurzai.com/mafiax-support",
+    os: "iOS", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS], support: "https://kurzai.com/mafiax-support", iosAppId: "6744557816",
     theme: { font: "playfair", bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff", bullet: "♠" },
   },
 
   "countfit-online": {
     slug: "countfit-online", name: "CountFit Online", route: "/countfit-online", status: "soon",
     metaTitle: "CountFit Online: The Fitness App That Feels Like a Game",
-    description: "CountFit Online turns workouts into a game: a voice coach that counts every rep, daily chests, leagues, team challenges and friends from all over the world. Join the waitlist.",
+    description: "CountFit Online turns workouts into a game: a voice coach counts every rep, with daily chests, leagues and team challenges. Join the waitlist.",
     keywords: ["CountFit Online", "fitness app that feels like a game", "gamified workout app", "rep counter app", "workout tracker with friends", "fitness leaderboard", "voice coach workout", "apple watch workout app"],
     ogTitle: "CountFit Online: Get strong. Have fun.",
     ogDescription: "A voice coach that counts every rep, daily chests, leagues and challenges with friends. Join the waitlist.",
@@ -222,7 +223,7 @@ export const GAMES: Record<GameSlug, GameData> = {
   "lillys-grove": {
     slug: "lillys-grove", name: "Lilly's Grove", route: "/lillys-grove", status: "soon",
     metaTitle: "Lilly's Grove: Cozy Garden Game, Grow Your Dream Garden",
-    description: "Lilly's Grove is a cozy garden game. Harvest crops, cuddle pets, sell at your own shop, cook treats, set sail, catch monster fish and explore the magic woods. Join the waitlist.",
+    description: "Lilly's Grove is a cozy garden game. Harvest crops, cuddle pets, cook treats, run your own shop, sail and catch monster fish. Join the waitlist.",
     keywords: ["Lilly's Grove", "cozy garden game", "cozy farming game", "cute farm game", "garden game mobile", "relaxing farm game", "cooking and farming game", "pet game"],
     ogTitle: "Lilly's Grove: Grow your dream garden",
     ogDescription: "Plant, grow, play. Cuddle cute pets, cook yummy treats and explore the magic woods. Join the waitlist.",
@@ -261,7 +262,7 @@ export const GAMES: Record<GameSlug, GameData> = {
   islandx: {
     slug: "islandx", name: "IslandX", route: "/islandx", status: "soon",
     metaTitle: "IslandX: Chat & Dance Island, Make Friends From Every Country",
-    description: "IslandX is a magic island where friends from every country chat, dance and hang out. Chat in any language, choose your look, get your own private room, send gifts and solve escape puzzles together. Join the waitlist.",
+    description: "IslandX is a magic island where friends from every country chat, dance and hang out. Chat in any language and pick your look. Join the waitlist.",
     keywords: ["IslandX", "social game", "virtual world", "avatar chat game", "make friends online game", "dance game", "chat translate game", "multiplayer social island"],
     ogTitle: "IslandX: A magic island. Make friends, chat, dance.",
     ogDescription: "Chat in any language, pick your look and dance together with friends from every country. Join the waitlist.",

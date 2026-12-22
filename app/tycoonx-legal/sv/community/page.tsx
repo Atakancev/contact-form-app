@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('sv', "Community Standards och moderering", 'community');
 const sections = [
   {
     title: "Var denna policy gäller",

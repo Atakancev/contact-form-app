@@ -1,4 +1,8 @@
+import type { Metadata } from 'next';
 import { localeNames, localeOrder } from './legal-locales';
+import { legalAlternates } from './legal-metadata';
+
+export const metadata: Metadata = { alternates: { canonical: './', languages: legalAlternates() } };
 
 export default function TycoonXLegalLanguages() {
   return (

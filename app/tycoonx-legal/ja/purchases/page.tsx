@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('ja', "購入・返金ポリシー", 'purchases');
 const sections = [
   {
     title: '商品タイプ',

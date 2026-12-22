@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('tr', "Satın Alımlar ve İadeler Politikası", 'purchases');
 const sections = [
   {
     title: 'Ürün türleri',

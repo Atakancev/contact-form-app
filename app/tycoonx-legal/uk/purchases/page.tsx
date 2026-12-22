@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('uk', "Політика покупок і повернень", 'purchases');
 const sections = [
   {
     title: "Типи продуктів",

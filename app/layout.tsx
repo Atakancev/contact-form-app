@@ -25,9 +25,15 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// "./" resolves against each page's own path, so every page gets a self-referencing canonical.
 export const metadata: Metadata = {
-  title: "KurzAI",
-  description: "KurzAI",
+  metadataBase: new URL("https://kurzai.com"),
+  title: "CK Labs Support: TycoonX, MafiaX, CrownX & more",
+  description:
+    "Contact CK Labs about TycoonX, MafiaX, CrownX, CountFit, Memori and our other games and apps. Find support, waitlists and legal documents in one place.",
+  alternates: { canonical: "./" },
+  openGraph: { type: "website", siteName: "CK Labs", url: "./", images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "CK Labs games and apps" }] },
+  twitter: { card: "summary_large_image", images: ["/og.jpg"] },
 };
 
 export default function RootLayout({

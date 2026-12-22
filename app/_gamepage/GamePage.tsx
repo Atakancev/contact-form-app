@@ -40,6 +40,8 @@ export function gameMetadata(slug: GameSlug): Metadata {
       images: [{ url: og, width: 1200, height: 630, alt: g.name }] },
     twitter: { card: "summary_large_image", title: g.ogTitle, description: g.ogDescription, images: [og] },
     robots: { index: true, follow: true },
+    // Safari on iPhone shows the App Store banner for games that are live there.
+    ...(g.iosAppId ? { itunes: { appId: g.iosAppId } } : {}),
   };
 }
 
@@ -64,6 +66,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   const Root = site.id === "cklabs" ? "div" : "main";
   const soon = g.status === "soon";
   const mainCta = soon ? waitlist(g, site.id) : g.ctas[0].href!;
+  const ld = (n: string) => `${canonicalUrl(g)}#${n}`;
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -76,15 +79,21 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       ...(g.downloadUrl ? { downloadUrl: g.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
       ...(g.sameAs ? { sameAs: g.sameAs } : {}),
       author: { "@type": "Person", name: "Atakan Cevik", url: MAIN_HOST },
-      publisher: { "@type": "Organization", name: "CK Labs", url: "https://www.ck-labs.de" },
+      inLanguage: "en", "@id": ld("game"),
+      publisher: { "@type": "Organization", "@id": "https://www.ck-labs.de/#organization", name: "CK Labs", url: "https://www.ck-labs.de" },
       screenshot: g.shotAlt.map((_, i) => `${MAIN_HOST}${shot(i + 1)}`),
     },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Atakan Cevik", item: MAIN_HOST },
+        { "@type": "ListItem", position: 2, name: g.name, item: canonicalUrl(g) },
+      ] },
     { "@context": "https://schema.org", "@type": "FAQPage",
       mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
   ];
 
   return (
-    <Root className={s.page} style={vars}>
+    <Root lang="en" className={s.page} style={vars}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className={s.nav}>

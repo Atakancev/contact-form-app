@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('it', "Termini di Servizio", 'terms');
 const sections = [
   {
     title: "TycoonX e i presenti Termini",

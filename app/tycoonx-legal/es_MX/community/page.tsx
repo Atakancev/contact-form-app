@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('es_MX', "Normas de la Comunidad y Moderación", 'community');
 const sections = [
   {
     title: 'Dónde aplica esta Política',

@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('th', "มาตรฐานชุมชนและนโยบายการดูแล", 'community');
 const sections = [
   {
     title: "ขอบเขตของมาตรฐานชุมชนนี้",

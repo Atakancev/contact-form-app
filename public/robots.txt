@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://kurzai.com/sitemap.xml
 Sitemap: https://kurzai.com/updates/sitemap.xml

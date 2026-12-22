@@ -58,14 +58,14 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
   };
 
   return (
-    <main className="min-h-screen bg-[#0a0a0a] flex items-center justify-center p-4">
+    <div className="bg-[#0a0a0a] flex items-center justify-center p-4 pb-20">
       <div className="w-full max-w-md">
 
         {/* Step: project */}
         {step === 'project' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{isTurkish ? 'İletişime geç' : 'Get in touch'}</p>
-            <h1 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Ne hakkında iletişime geçiyorsun?' : 'What are you reaching out about?'}</h1>
+            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Ne hakkında iletişime geçiyorsun?' : 'What are you reaching out about?'}</h2>
             <div className="flex flex-col gap-3">
               {PROJECTS.map(({ label, icon }) => (
                 <button
@@ -94,7 +94,7 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'name' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h1 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Adın nedir?' : "What's your name?"}</h1>
+            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Adın nedir?' : "What's your name?"}</h2>
             <input
               autoFocus
               type="text"
@@ -121,7 +121,7 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'email' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h1 className="text-2xl font-bold text-white mb-2">{isTurkish ? `Merhaba ${name}!` : `Hi ${name}!`}</h1>
+            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? `Merhaba ${name}!` : `Hi ${name}!`}</h2>
             <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Sana geri dönüş yapabilmemiz için — sana ulaşabileceğimiz en iyi e-posta adresi nedir?' : "In case we need to contact you back — where's the best email to reach you?"}</p>
             <input
               autoFocus
@@ -149,7 +149,7 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'message' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h1 className="text-2xl font-bold text-white mb-2">{isTurkish ? 'Aklında ne var?' : "What's on your mind?"}</h1>
+            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? 'Aklında ne var?' : "What's on your mind?"}</h2>
             <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Bize her şeyi anlat — seni dinliyoruz.' : "Tell us everything — we're listening."}</p>
             <textarea
               autoFocus
@@ -186,7 +186,7 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            <h1 className="text-2xl font-bold text-white mb-3">{isTurkish ? `Mesajını aldık, ${name}!` : `We've got your message, ${name}!`}</h1>
+            <h2 className="text-2xl font-bold text-white mb-3">{isTurkish ? `Mesajını aldık, ${name}!` : `We've got your message, ${name}!`}</h2>
             <p className="text-zinc-400 text-sm leading-relaxed mb-8">
               {isTurkish ? <><span className="text-indigo-400 font-medium">{project}</span> hakkında bizimle iletişime geçtiğin için teşekkürler.<br />Ekibimiz mesajını dikkatle inceleyecek ve en kısa sürede <span className="text-white font-medium">{email}</span> adresinden sana dönüş yapacak.</> : <>Thank you for reaching out about <span className="text-indigo-400 font-medium">{project}</span>.<br />Our team will carefully review your message and get back to you at <span className="text-white font-medium">{email}</span> as soon as possible. We're excited to connect!</>}
             </p>
@@ -200,6 +200,6 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         )}
 
       </div>
-    </main>
+    </div>
   );
 }

@@ -1,3 +1,10 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Lingata Privacy Policy | CK Labs",
+  description: "How Lingata processes the text you enter for translation, what information is used, and how to contact CK Labs about privacy.",
+};
+
 const sections = [
   {
     title: 'Information You Provide',

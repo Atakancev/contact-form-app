@@ -1,3 +1,6 @@
+import { legalMetadata } from '../../legal-metadata';
+
+export const metadata = legalMetadata('uk', "Умови користування TycoonX", 'terms');
 const sections = [
   {
     title: "TycoonX як ігрова симуляція",
