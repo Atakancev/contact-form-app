@@ -18,17 +18,29 @@ export default function KesanPrivacyPolicy() {
     {
       title: "2. Hangi verileri işleriz?",
       content: (
-        <p>
-          Hesap oluştururken verdiğin görünen ad, kullanıcı adı, biyografi ve profil fotoğrafı; Sosyal Trakya&apos;da oluşturduğun paylaşım, yorum, anket, etkinlik ve işletme katkıları; oy, takip, rapor ve uygulama tercihleri işlenebilir. Uygulama izin verdiğinde konum bilgisi yalnızca sana yakın mahalle veya köy kanalını önermek için kullanılabilir; sürekli konum takibi yapmayız.
-        </p>
+        <div className="space-y-3">
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong className="text-zinc-200">Hesap ve profil:</strong> Apple veya Google ile giriş yaptığında bu hizmetlerden gelen ad ve e-posta bilgisi; görünen adın, kullanıcı adın, biyografin, profil fotoğrafın ve seçtiğin kanal.</li>
+            <li><strong className="text-zinc-200">İçerikler:</strong> Paylaşım, yorum, anket, etkinlik, fotoğraf ve işletme katkıların ile bunların düzenleme geçmişi.</li>
+            <li><strong className="text-zinc-200">Uygulama kullanımın:</strong> Oyların, takiplerin, raporların, kaydettiğin paylaşımlar, sessize aldığın kişiler, gizlediğin içerikler, etkinlik katılımların, görüntülediğin paylaşım, yorum ve haberler ile son çevrimiçi olduğun zaman.</li>
+            <li><strong className="text-zinc-200">Konum:</strong> İzin verirsen, yakınındaki mahalle veya köy kanalını önermek ve mesafe paylaşımı için kullanılır. Ayrıntılar aşağıdadır.</li>
+            <li><strong className="text-zinc-200">Bildirimler:</strong> Bildirim tercihlerin ve cihazına bildirim gönderebilmek için kullanılan bildirim anahtarı.</li>
+            <li><strong className="text-zinc-200">Güvenlik bilgileri:</strong> E-posta adresinin, varsa telefon numaranın, IP adresinin ve uygulama kurulumuna ait rastgele bir kimliğin tek yönlü şifrelenmiş (hash) hâlleri. Bunları yasaklanmış hesapların yeniden açılmasını ve kötüye kullanımı önlemek için karşılaştırırız. Eşleşme olursa hesaba erişim otomatik olarak engellenebilir.</li>
+            <li><strong className="text-zinc-200">Destek:</strong> Destek taleplerin, mesajların ve eklediğin fotoğraflar.</li>
+          </ul>
+          <p>Mesafe paylaşımı: Kayıt sırasında konumunu kullanırsan veya bu özelliği sonradan açarsan kesin konumun sunucularımızda saklanır ve mesafe paylaşımını açmış diğer kullanıcılar sana olan mesafeyi görebilir. Koordinatların uygulamada gösterilmez; ancak mesafe bilgisi bulunduğun yer hakkında fikir verebilir. Özellik açıkken ve uygulamayı kullanırken konumun yaklaşık 10 dakikada bir ve uygulamaya döndüğünde güncellenir. Son konumun, yenisiyle değiştirilene veya sen paylaşımı kapatana kadar saklanır.</p>
+          <p>Mesafe paylaşımını kapattığında kayıtlı konumun silinir. Konum izni vermek zorunda değilsin; kanalını elle seçebilirsin. Uygulama kapalıyken veya arka planda konumunu takip etmeyiz.</p>
+        </div>
       ),
     },
     {
       title: "3. Yapay zekâ destekli özellikler",
       content: (
-        <p>
-          Sosyal Trakya&apos;da yapay zekâ; paylaşım, yorum ve etkinliklerde güvenlik ve moderasyon ön kontrolü, konu etiketleri, benzer içerik veya etkinlik tespiti ve daha ilgili akış önerileri için kullanılabilir. AI çıktıları yardımcı niteliktedir; nihai moderasyon ve hizmet kararları CK-Labs&apos;ın kuralları ve insan incelemesiyle değerlendirilebilir. Yapay zekâ senin adına otomatik paylaşım yapmaz.
-        </p>
+        <div className="space-y-3">
+          <p>Yapay zekâ özellikleri için OpenAI hizmetlerini kullanırız. Paylaşım, yorum, anket ve etkinlik metinlerin, profil açıklaman ve yüklediğin fotoğraflar güvenlik ve moderasyon kontrolü için OpenAI&apos;a gönderilebilir. Metinler ayrıca konu etiketleri, benzer içerik veya etkinlik tespiti ve daha ilgili akış önerileri için işlenebilir.</p>
+          <p>Fikri, CK-Labs&apos;ın yapay zekâ ile çalışan hesabıdır. Paylaşım ve etkinlik yayınlar, kullanıcıların paylaşım ve yorumlarına yanıt verebilir veya tepki bırakabilir. Bunun için ilgili paylaşım ve yorumların metni OpenAI&apos;a gönderilir. Fikri, sohbet ettiği yorumlardan kişisel profil içermemesi amaçlanan kısa, genel notlar çıkarabilir ve bu notları en fazla 30 gün kullanır. Fikri&apos;yi sessize alırsan yorumların bu notlar için kullanılmaz.</p>
+          <p>Yapay zekâ hata yapabilir. Otomatik kontroller bir içeriğin yayınlanmasını engelleyebilir veya içeriği gizleyebilir; karara itiraz etmek için bize yazabilirsin. Yapay zekâ senin adına otomatik paylaşım yapmaz.</p>
+        </div>
       ),
     },
     {
@@ -42,25 +54,42 @@ export default function KesanPrivacyPolicy() {
     {
       title: "5. Paylaşımlar ve görünürlük",
       content: (
-        <p>
-          Sosyal Trakya&apos;da yayınladığın içerikler, seçtiğin kanal ve uygulamanın sosyal özellikleri kapsamında diğer kullanıcılar tarafından görülebilir. Anonim paylaşım seçeneği, içeriğin sahibini toplulukta gizler; CK-Labs açısından içeriğin hesabınla ilişkilendirilebilmesi mümkündür.
-        </p>
+        <div className="space-y-3">
+          <p>Yayınladığın paylaşımlar, yorumlar, anketler ve etkinlikler profil adınla birlikte diğer kullanıcılar tarafından görülebilir. Anonim paylaşım seçeneği yoktur. Son çevrimiçi olduğun zaman da diğer kullanıcılara gösterilebilir.</p>
+        </div>
       ),
     },
     {
       title: "6. Hizmet sağlayıcılar ve saklama",
       content: (
-        <p>
-          Uygulamanın çalışması için barındırma, kimlik doğrulama, dosya depolama, harita ve işletme verisi ve yapay zekâ hizmet sağlayıcılarından yararlanabiliriz. Veriler, amaç için gerekli süre boyunca veya yasal yükümlülükler devam ettiği sürece saklanır. Artık gerekli olmayan verileri siler ya da anonimleştiririz.
-        </p>
+        <div className="space-y-3">
+          <p>Uygulamayı çalıştırmak için şu hizmetlerden yararlanırız:</p>
+          <ul className="list-disc pl-5 space-y-2">
+            <li><strong className="text-zinc-200">Supabase:</strong> veritabanı, kimlik doğrulama ve sunucu işlemleri</li>
+            <li><strong className="text-zinc-200">Cloudflare:</strong> fotoğraf depolama</li>
+            <li><strong className="text-zinc-200">OpenAI:</strong> yapay zekâ özellikleri ve içerik kontrolü</li>
+            <li><strong className="text-zinc-200">Google:</strong> Google ile giriş, Firebase bildirimleri ve işletme bilgileri</li>
+            <li><strong className="text-zinc-200">Apple:</strong> Apple ile giriş ve iPhone bildirimleri</li>
+          </ul>
+          <p>Bağlantı önizlemelerindeki ve haberlerdeki görseller başka sitelerden yüklenebilir; bu durumda ilgili site IP adresini görebilir.</p>
+          <p>Veriler, amaç için gerekli süre boyunca veya yasal yükümlülükler devam ettiği sürece saklanır. Hesap silindikten sonra kalabilecek veriler 7. bölümde açıklanır.</p>
+        </div>
       ),
     },
     {
       title: "7. Hakların ve hesap silme",
       content: (
-        <p>
-          Verilerine erişme, düzeltme, silme, işlenmesine itiraz etme ve uygun durumlarda kısıtlama talep etme hakların vardır. Profil bölümündeki “Profilimi sil” seçeneğiyle hesabını ve hesabına bağlı içerikleri kalıcı olarak silebilirsin. Silme işlemi öncesinde nedenini paylaşman isteğe bağlıdır; bu cevaplar hesabın silinmesini engellemez.
-        </p>
+        <div className="space-y-3">
+          <p>Verilerine erişme, düzeltme, silme, işlenmesine itiraz etme ve uygun durumlarda kısıtlama talep etme hakların vardır. Profil bölümündeki “Profilimi sil” seçeneğiyle hesabını, profilini, paylaşımlarını, yorumlarını ve kayıtlı konumunu kalıcı olarak silebilirsin. Uygulama bu sırada bir neden seçmeni ister; hangi nedeni seçtiğin silme işlemini etkilemez.</p>
+          <p>Hesabın silindikten sonra şunlar kalabilir:</p>
+          <ul className="list-disc pl-5 space-y-2">
+            <li>Hesap bağlantısı kaldırılmış destek taleplerin ve silme nedenin.</li>
+            <li>Moderasyonun gizlediği içeriklerin inceleme kopyaları. Bu kopyalar eski kullanıcı kimlik numaranı içerebilir.</li>
+            <li>Yasaklanmış hesapların yeniden açılmasını önlemek için tutulan şifrelenmiş güvenlik bilgileri.</li>
+            <li>Yüklediğin fotoğraf dosyaları. Bunlar depolamadan otomatik olarak silinmeyebilir.</li>
+          </ul>
+          <p>Bunların da silinmesini istiyorsan veya uygulamadan hesabını silemiyorsan <a href="mailto:info@ck-labs.de" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4 transition">info@ck-labs.de</a> adresine yaz.</p>
+        </div>
       ),
     },
     {
