@@ -1,5 +1,5 @@
 // Game one-pager content. Feature text only states what the store screenshots show.
-export const MAIN_HOST = "https://atakancevik.com";
+export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx";
 
