@@ -1,5 +1,8 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import WaitlistForm from './WaitlistForm';
+import { BRANDS, BrandFonts, Headline, brandVars } from '../_gamepage/brand';
+import s from './waitlist.module.css';
 import { WAITLIST_LOCALES, WaitlistLocale } from './copy';
 import { GAMES, GameId, copyFor, gamePath } from './games';
 
@@ -32,6 +35,7 @@ export function waitlistMetadata(locale: WaitlistLocale, game: GameId = 'crownx'
 export default function WaitlistPage({ locale, game = 'crownx' }: { locale: WaitlistLocale; game?: GameId }) {
   const t = copyFor(game, locale);
   const g = GAMES[game];
+  const { logo } = BRANDS[game];
   const waitlistPath = (l: WaitlistLocale) => gamePath(game, l);
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -45,7 +49,8 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
     publisher: { '@type': 'Organization', '@id': 'https://www.ck-labs.de/#organization', name: 'CK Labs', url: 'https://www.ck-labs.de' },
   };
   return (
-    <main lang={locale} className="min-h-screen bg-[#0f0f0f] px-5 py-12 text-white">
+    <main lang={locale} data-brand={game} style={brandVars(game)} className={`${s.page} min-h-screen bg-[#0f0f0f] px-5 py-12 text-white`}>
+      <BrandFonts slug={game} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="mx-auto max-w-xl">
         <nav aria-label="Languages" className="mb-10 text-sm text-zinc-500">
@@ -62,8 +67,9 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
             </span>
           ))}
         </nav>
-        <p className="text-sm font-medium uppercase tracking-wider text-amber-400">{t.eyebrow}</p>
-        <h1 className="mt-3 text-4xl font-bold leading-tight sm:text-5xl">{t.title}</h1>
+        {logo && <Image src={`/games/${game}/logo.webp`} alt="" width={logo[0]} height={logo[1]} className={s.logo} priority />}
+        <p className={`${s.eyebrow} text-sm uppercase tracking-wider text-amber-400`}>{t.eyebrow}</p>
+        <h1 className={`${s.title} mt-3 text-4xl leading-tight sm:text-5xl`}><Headline slug={game} mark={s.hl}>{t.title}</Headline></h1>
         <p className="mt-5 text-lg text-zinc-300">{t.lead}</p>
         <ul className="mt-6 space-y-2 text-zinc-300">
           {t.points.map((p) => (

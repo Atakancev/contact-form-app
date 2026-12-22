@@ -5,7 +5,6 @@ export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "li
 
 type Cta = { label: string; href?: string; waitlist?: "en" | "de" | "tr"; primary?: boolean };
 type Theme = {
-  font: "cinzel" | "fredoka" | "playfair";
   bg: [string, string, string]; accent: string; accent2: string; title1: string; titleShadow: string;
   ink: string; muted: string; panel: string; line: string; btnInk: string; btnShadow: string;
   sec: [string, string, string]; secInk: string; bullet: string;
@@ -86,7 +85,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "How do I play CrownX now?", a: "Android players can join the closed test on Google Play. Everyone else can join the waitlist and get an email when CrownX launches." },
     ],
     os: "Android", genre: ["Strategy", "MMO", "Medieval"], playMode: "MultiPlayer", support: "https://kurzai.com/crownx-support",
-    theme: { font: "cinzel", bg: ["#3a1d12", "#170b08", "#0e0705"], accent: "#f4c75a", accent2: "#e0a02c", title1: "#fff3c4", titleShadow: "#5a2a0c", ink: "#f6ecd6", muted: "#c9b99a", panel: "rgba(36,20,14,.78)", line: "rgba(244,199,90,.28)", btnInk: "#2a1206", btnShadow: "#8a4f12", sec: ["#c8352b", "#8e1c16", "#4f0d0a"], secInk: "#f6ecd6", bullet: "♛" },
+    theme: { bg: ["#3a1d12", "#170b08", "#0e0705"], accent: "#f4c75a", accent2: "#e0a02c", title1: "#fff3c4", titleShadow: "#5a2a0c", ink: "#f6ecd6", muted: "#c9b99a", panel: "rgba(36,20,14,.78)", line: "rgba(244,199,90,.28)", btnInk: "#2a1206", btnShadow: "#8a4f12", sec: ["#c8352b", "#8e1c16", "#4f0d0a"], secInk: "#f6ecd6", bullet: "♛" },
   },
 
   tycoonx: {
@@ -138,7 +137,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Simulation", "Tycoon", "Strategy"], playMode: "MultiPlayer", downloadUrl: [TYCOONX_IOS, TYCOONX_PLAY],
     sameAs: ["https://www.instagram.com/tycoonxgame/", "https://facebook.com/tycoonxgame", "https://www.youtube.com/@tycoonxgame", "https://www.tiktok.com/@tycoonxgame", "https://www.reddit.com/r/TycoonX/"],
     support: "https://kurzai.com/tyconx-support", iosAppId: "6755660496",
-    theme: { font: "fredoka", bg: ["#1b2747", "#0c1222", "#070b16"], accent: "#7ee03a", accent2: "#3fa80c", title1: "#ffe066", titleShadow: "#1f4a05", ink: "#f2f6ff", muted: "#a9b6d3", panel: "rgba(24,34,60,.85)", line: "rgba(126,224,58,.3)", btnInk: "#0d2300", btnShadow: "#2c6e05", sec: ["#3b82f6", "#1d4ed8", "#11307f"], secInk: "#ffffff", bullet: "★" },
+    theme: { bg: ["#1b2747", "#0c1222", "#070b16"], accent: "#7ee03a", accent2: "#3fa80c", title1: "#ffe066", titleShadow: "#1f4a05", ink: "#f2f6ff", muted: "#a9b6d3", panel: "rgba(24,34,60,.85)", line: "rgba(126,224,58,.3)", btnInk: "#0d2300", btnShadow: "#2c6e05", sec: ["#3b82f6", "#1d4ed8", "#11307f"], secInk: "#ffffff", bullet: "★" },
   },
 
   mafiax: {
@@ -178,7 +177,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "Where can I download MafiaX?", a: "MafiaX is free on the App Store for iPhone and iPad." },
     ],
     os: "iOS", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS], support: "https://kurzai.com/mafiax-support", iosAppId: "6744557816",
-    theme: { font: "playfair", bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff", bullet: "♠" },
+    theme: { bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff", bullet: "♠" },
   },
 
   "countfit-online": {
@@ -217,7 +216,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I get it?", a: "Join the waitlist and we will email you when CountFit Online launches." },
     ],
     os: "iOS", genre: ["Health & Fitness"], category: "HealthApplication", support: "https://kurzai.com/countfit-support",
-    theme: { font: "fredoka", bg: ["#16322a", "#0b1512", "#060b09"], accent: "#3ee07a", accent2: "#19b357", title1: "#c6ffd9", titleShadow: "#063d1c", ink: "#f1f6f3", muted: "#a4b8ad", panel: "rgba(18,30,26,.85)", line: "rgba(62,224,122,.28)", btnInk: "#03210f", btnShadow: "#0b6b31", sec: ["#8b5cf6", "#6d28d9", "#3b1286"], secInk: "#ffffff", bullet: "✓" },
+    theme: { bg: ["#16322a", "#0b1512", "#060b09"], accent: "#3ee07a", accent2: "#19b357", title1: "#c6ffd9", titleShadow: "#063d1c", ink: "#f1f6f3", muted: "#a4b8ad", panel: "rgba(18,30,26,.85)", line: "rgba(62,224,122,.28)", btnInk: "#03210f", btnShadow: "#0b6b31", sec: ["#8b5cf6", "#6d28d9", "#3b1286"], secInk: "#ffffff", bullet: "✓" },
   },
 
   "lillys-grove": {
@@ -256,7 +255,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I play?", a: "Join the waitlist and we will email you when Lilly's Grove launches." },
     ],
     os: "iOS, Android", genre: ["Casual", "Simulation"], support: "https://kurzai.com/lillys-grove-support",
-    theme: { font: "fredoka", bg: ["#fff7d9", "#ffeac2", "#fbe0b0"], accent: "#ff8a5b", accent2: "#e8553a", title1: "#ffd166", titleShadow: "#8a4a1c", ink: "#4a3222", muted: "#7a5a43", panel: "rgba(255,255,255,.78)", line: "rgba(138,74,28,.2)", btnInk: "#4a2410", btnShadow: "#b5542a", sec: ["#7cc36b", "#4f9a3f", "#2f6a25"], secInk: "#ffffff", bullet: "✿" },
+    theme: { bg: ["#fff7d9", "#ffeac2", "#fbe0b0"], accent: "#ff8a5b", accent2: "#e8553a", title1: "#ffd166", titleShadow: "#8a4a1c", ink: "#4a3222", muted: "#7a5a43", panel: "rgba(255,255,255,.78)", line: "rgba(138,74,28,.2)", btnInk: "#4a2410", btnShadow: "#b5542a", sec: ["#7cc36b", "#4f9a3f", "#2f6a25"], secInk: "#ffffff", bullet: "✿" },
   },
 
   islandx: {
@@ -295,7 +294,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "When can I play?", a: "Join the waitlist and we will email you when IslandX launches." },
     ],
     os: "iOS, Android", genre: ["Social", "Casual"], playMode: "MultiPlayer", support: "https://kurzai.com/chatcity-support",
-    theme: { font: "fredoka", bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff", bullet: "✦" },
+    theme: { bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff", bullet: "✦" },
   },
 };
 

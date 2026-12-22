@@ -2,7 +2,7 @@
   min-height: 100vh;
   background: radial-gradient(1200px 600px at 50% -10%, var(--bg1) 0%, var(--bg2) 55%, var(--bg3) 100%);
   color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  font-family: var(--fBody); font-synthesis: none;
   overflow-x: hidden;
 }
 .page a { color: var(--link); }
@@ -164,3 +164,84 @@
 .heroShot { position: relative; z-index: 1; }
 .heroText { position: relative; z-index: 2; }
 @media (max-width: 860px) { .heroShot2 { display: none; } }
+
+/* ---- Brand fonts: each page looks like its own logo and store screenshots ---- */
+.title, .claim, .fTitle, .h2, .promise h2 { font-family: var(--fDisplay); font-weight: var(--wDisplay); text-wrap: balance; }
+.kicker, .primary, .secondary, .navCta, .badge, .qa summary, .guide span, .socials a { font-family: var(--fLabel); font-weight: var(--wLabel); }
+.fTitle, .h2 { line-height: 1.08; }
+.hl { color: var(--accent); }
+.logo { margin: 24px 0 14px; line-height: 0; }
+.logo img { width: min(100%, 500px); height: auto; filter: drop-shadow(0 12px 22px rgba(0,0,0,.4)); }
+@media (max-width: 860px) { .logo img { margin: 0 auto; width: min(86%, 440px); } }
+.page[data-brand] .claim { letter-spacing: normal; text-transform: none; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.08; margin: 10px 0 18px; }
+
+/* CrownX: gold Cinzel capitals, Lilita One labels between two lines */
+.page[data-brand="crownx"] .title { text-transform: uppercase; letter-spacing: .05em; font-size: clamp(48px, 7.4vw, 92px); }
+.page[data-brand="crownx"] :is(.fTitle, .h2) {
+  background: linear-gradient(180deg, #fff3c4, #f4c75a 50%, #d18f22); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.page[data-brand="crownx"] .claim {
+  font-family: var(--fLabel); font-weight: 400; text-transform: uppercase; letter-spacing: .1em; font-size: clamp(18px, 2vw, 24px);
+  display: flex; align-items: center; gap: 14px;
+}
+.page[data-brand="crownx"] .claim::before, .page[data-brand="crownx"] .claim::after { content: ""; width: 56px; height: 2px; background: linear-gradient(90deg, transparent, var(--accent)); }
+.page[data-brand="crownx"] .claim::after { transform: scaleX(-1); }
+.page[data-brand="crownx"] .kicker { letter-spacing: .1em; }
+
+/* TycoonX: tight, very heavy white headlines with a yellow word */
+.page[data-brand="tycoonx"] :is(.claim, .fTitle, .h2) { letter-spacing: -.035em; color: #fff; }
+.page[data-brand="tycoonx"] .hl { color: #ffc800; }
+.page[data-brand="tycoonx"] .promise h2 { letter-spacing: -.015em; }
+.page[data-brand="tycoonx"] .kicker { color: #1a1400; background: #ffc800; border-radius: 9px; padding: 5px 11px; letter-spacing: .06em; }
+
+/* MafiaX: condensed serif, silver and gold, red line, thin spaced capitals */
+.page[data-brand="mafiax"] .title { letter-spacing: -.01em; line-height: 1; font-size: clamp(72px, 11vw, 136px); background: none; }
+.page[data-brand="mafiax"] .title span { background: linear-gradient(180deg, #fff, #cfc8bd); -webkit-background-clip: text; background-clip: text; }
+.page[data-brand="mafiax"] .title .titleX, .page[data-brand="mafiax"] .hl {
+  background: linear-gradient(180deg, #ffe08a, #d99a2b 60%, #a86f16); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.page[data-brand="mafiax"] .claim {
+  font-family: var(--fBody); font-weight: 400; text-transform: uppercase; letter-spacing: .24em; font-size: clamp(14px, 1.7vw, 20px);
+  padding-top: 18px; position: relative; width: fit-content;
+}
+.page[data-brand="mafiax"] .claim::before { content: ""; position: absolute; top: 0; left: 0; right: .24em; height: 5px; background: #d3141c; clip-path: polygon(0 50%, 50% 0, 100% 50%, 50% 100%); }
+.page[data-brand="mafiax"] .claim .hl { all: unset; }
+.page[data-brand="mafiax"] :is(.fTitle, .h2) { text-transform: uppercase; color: #f6f1e8; line-height: 1; font-size: clamp(36px, 5vw, 58px); }
+.page[data-brand="mafiax"] .promise h2 { font-size: 23px; }
+.page[data-brand="mafiax"] .kicker { color: #e0343b; }
+
+/* CountFit Online: Nunito Black, white and green */
+.page[data-brand="countfit-online"] .title { background: none; color: #fff; letter-spacing: -.03em; font-size: clamp(42px, 5.4vw, 68px); filter: none; }
+.page[data-brand="countfit-online"] .titleX { color: #2ed573; }
+.page[data-brand="countfit-online"] :is(.claim, .fTitle, .h2) { color: #fff; letter-spacing: -.02em; }
+.page[data-brand="countfit-online"] .hl { color: #2ed573; }
+
+@media (min-width: 861px) { .page[data-brand="lillys-grove"] .logo img { width: 380px; } }
+/* Lilly's Grove: Lilita One, cream letters with a brown rim */
+.page[data-brand="lillys-grove"] :is(.claim, .fTitle, .h2) {
+  color: #fff8e4; -webkit-text-stroke: 7px #4f2d17; paint-order: stroke fill; letter-spacing: .015em; filter: drop-shadow(0 3px 0 #4f2d17);
+}
+.page[data-brand="lillys-grove"] .hl { color: #9bd65a; }
+.page[data-brand="lillys-grove"] .promise h2 { font-size: 21px; color: #4f2d17; }
+
+/* IslandX: Nunito Black capitals, cream to gold; claim in a cream pill */
+.page[data-brand="islandx"] :is(.fTitle, .h2) {
+  text-transform: uppercase; background: linear-gradient(180deg, #fff9ea 25%, #ffd79a); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.page[data-brand="islandx"] .claim {
+  width: fit-content; font-weight: 800; font-size: clamp(17px, 1.9vw, 23px); color: #2b1a5c; background: linear-gradient(180deg, #fff6e0, #ffe0ac); padding: 10px 22px; border-radius: 999px;
+}
+
+/* CountFit, Memori, Sosyal Trakya */
+.page[data-brand="countfit"] .title { background: none; color: #fff; letter-spacing: -.045em; filter: none; }
+.page[data-brand="countfit"] :is(.claim, .fTitle, .h2) { color: #fff; font-weight: 500; letter-spacing: -.035em; line-height: 1.15; }
+.page[data-brand="memori"] .title { background: none; color: #fff; letter-spacing: -.02em; filter: none; line-height: 1.05; }
+.page[data-brand="memori"] :is(.claim, .fTitle, .h2) { color: #fff; }
+.page[data-brand="memori"] .hl { color: #7ac70c; }
+.page[data-brand="sosyal-trakya"] .title { background: none; color: #2f1613; letter-spacing: -.035em; filter: none; font-size: clamp(46px, 6.6vw, 80px); }
+.page[data-brand="sosyal-trakya"] :is(.claim, .fTitle, .h2) { color: #2f1613; letter-spacing: -.03em; }
+.page[data-brand="sosyal-trakya"] .claim { width: fit-content; padding-bottom: 8px; border-bottom: 5px solid #ee5d5f; border-radius: 0 0 40px 6px; }
+
+@media (max-width: 860px) {
+  .page[data-brand] .claim { margin-left: auto; margin-right: auto; justify-content: center; }
+}

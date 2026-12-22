@@ -1,0 +1,9 @@
+.page { font-family: var(--fBody); font-synthesis: none; }
+.page button { font-family: var(--fLabel); font-weight: var(--wLabel); }
+.eyebrow { font-family: var(--fLabel); font-weight: var(--wLabel); }
+.title { font-family: var(--fDisplay); font-weight: var(--wDisplay); text-wrap: balance; }
+.logo { width: min(80%, 300px); height: auto; margin-bottom: 20px; }
+.page[data-brand="crownx"] .title { background: linear-gradient(180deg, #fff3c4, #f4c75a 55%, #d18f22); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.page[data-brand="countfit-online"] .hl { color: #2ed573; }
+.page[data-brand="lillys-grove"] .hl { color: #9bd65a; }
+.page[data-brand="islandx"] .title { background: linear-gradient(180deg, #fff9ea 25%, #ffd79a); -webkit-background-clip: text; background-clip: text; color: transparent; }

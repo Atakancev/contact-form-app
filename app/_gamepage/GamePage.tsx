@@ -3,14 +3,10 @@
 import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Cinzel, Fredoka, Playfair_Display } from "next/font/google";
+import { BrandFonts, BrandTitle, Headline, brandVars } from "./brand";
 import s from "./gamepage.module.css";
 import { GAMES, MAIN_HOST, type GameData, type GameSlug, type SiteId } from "./games";
 
-const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "800"], display: "swap" });
-const fredoka = Fredoka({ subsets: ["latin"], weight: ["500", "700"], display: "swap" });
-const playfair = Playfair_Display({ subsets: ["latin"], weight: ["700", "900"], display: "swap" });
-const FONTS = { cinzel, fredoka, playfair };
 
 export type Site = {
   id: SiteId;
@@ -52,9 +48,9 @@ function Cta({ c, g, site }: { c: GameData["ctas"][number]; g: GameData; site: S
 
 export default function GamePage({ slug, site }: { slug: GameSlug; site: Site }) {
   const g = GAMES[slug];
-  const font = FONTS[g.theme.font].className;
   const t = g.theme;
   const vars = {
+    ...brandVars(g.slug),
     "--bg1": t.bg[0], "--bg2": t.bg[1], "--bg3": t.bg[2], "--accent": t.accent, "--accent2": t.accent2,
     "--title1": t.title1, "--titleShadow": t.titleShadow, "--ink": t.ink, "--muted": t.muted, "--panel": t.panel,
     "--line": t.line, "--btnInk": t.btnInk, "--btnShadow": t.btnShadow, "--sec1": t.sec[0], "--sec2": t.sec[1],
@@ -93,7 +89,8 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   ];
 
   return (
-    <Root lang="en" className={s.page} style={vars}>
+    <Root lang="en" className={s.page} data-brand={g.slug} style={vars}>
+      <BrandFonts slug={g.slug} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className={s.nav}>
@@ -109,8 +106,8 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
               <Image src={asset(g, "icon.jpg")} alt={`${g.name} app icon`} width={72} height={72} className={s.icon} priority />
               <span className={s.badge}>{g.badge}</span>
             </div>
-            <h1 className={`${font} ${s.title}`}>{g.name}</h1>
-            <p className={`${font} ${s.claim}`}>{g.claim}</p>
+            <BrandTitle slug={g.slug} name={g.name} />
+            <p className={s.claim}><Headline slug={g.slug}>{g.claim}</Headline></p>
             <p className={s.lead}>{g.lead}</p>
             <div className={s.ctas}>{g.ctas.map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}</div>
             {soon && (
@@ -135,7 +132,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
         {g.promises.map((p) => (
           <div key={p.title} className={s.promise}>
             <span className={s.pIcon} aria-hidden>{p.icon}</span>
-            <h2 className={font}>{p.title}</h2>
+            <h2>{p.title}</h2>
             <p>{p.text}</p>
           </div>
         ))}
@@ -148,7 +145,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
           </div>
           <div className={s.fText}>
             <span className={s.kicker}>{f.kicker}</span>
-            <h2 className={`${font} ${s.fTitle}`}>{f.title}</h2>
+            <h2 className={s.fTitle}><Headline slug={g.slug}>{f.title}</Headline></h2>
             <p>{f.text}</p>
             <ul>{f.points.map((p) => <li key={p}>{p}</li>)}</ul>
           </div>
@@ -156,7 +153,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       ))}
 
       <section className={s.gallerySec}>
-        <h2 className={`${font} ${s.h2}`}>All screenshots</h2>
+        <h2 className={s.h2}><Headline slug={g.slug}>All screenshots</Headline></h2>
         <div className={s.gallery}>
           {g.shotAlt.map((alt, i) => (
             <a key={i} href={shot(i + 1)} className={s.gItem} target="_blank" rel="noopener">
@@ -168,7 +165,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
 
       <section className={s.final}>
         {g.chars && <Image src={asset(g, "char-final.webp")} alt="" width={220} height={238} className={s.finalArt} aria-hidden />}
-        <h2 className={`${font} ${s.h2}`}>{g.finalTitle}</h2>
+        <h2 className={s.h2}><Headline slug={g.slug}>{g.finalTitle}</Headline></h2>
         <p>{g.finalText}</p>
         <div className={s.ctas} style={{ justifyContent: "center" }}>
           {(g.finalCtas ?? g.ctas).map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}
@@ -181,7 +178,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
 
       {g.guides && (
         <section className={s.guides}>
-          <h2 className={`${font} ${s.h2}`}>{g.name} guides</h2>
+          <h2 className={s.h2}><Headline slug={g.slug}>{`${g.name} guides`}</Headline></h2>
           <div className={s.guideGrid}>
             {g.guides.items.map((x) => (
               <a key={x.href} href={x.href} className={s.guide}>
@@ -195,7 +192,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       )}
 
       <section className={s.faq}>
-        <h2 className={`${font} ${s.h2}`}>FAQ</h2>
+        <h2 className={s.h2}>FAQ</h2>
         {g.faq.map((f) => (
           <details key={f.q} className={s.qa}>
             <summary>{f.q}</summary>
