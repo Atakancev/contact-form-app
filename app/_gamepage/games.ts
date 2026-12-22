@@ -74,8 +74,8 @@ export const GAMES: Record<GameSlug, GameData> = {
     guides: { hub: "https://www.ck-labs.de/updates/", items: [
       { title: "Guild guide: Guild Help, weekly chests, tech and relics", href: "https://www.ck-labs.de/updates/en/crownx-83.html", cover: "/updates/assets/cover-crownx-83.jpg" },
       { title: "Raids: build a shortlist worth coming back to", href: "https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html", cover: "/updates/assets/cover-crownx-save-a-raid-target.jpg" },
-      { title: "Defense and war: how war works in CrownX", href: "https://www.ck-labs.de/updates/en/crownx-85.html", cover: "/updates/assets/crownx-cover.jpg" },
-      { title: "Guild levels, parishes and Rest", href: "https://www.ck-labs.de/updates/en/crownx-118.html", cover: "/updates/assets/crownx-cover.jpg" },
+      { title: "How to defend your castle and provinces", href: "https://www.ck-labs.de/updates/en/crownx-85.html", cover: "/updates/assets/cover-crownx-85.jpg" },
+      { title: "Guild levels, parishes and elections", href: "https://www.ck-labs.de/updates/en/crownx-118.html", cover: "/updates/assets/cover-crownx-118.jpg" },
     ] },
     faq: [
       { q: "What is CrownX?", a: "CrownX is a free medieval strategy game for mobile. You build a kingdom, raise an army, join a guild and fight real players for your nation on one shared world map." },
