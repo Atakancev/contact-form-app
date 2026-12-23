@@ -88,6 +88,9 @@ export default function Datenschutz() {
             (Double-Opt-in). Erst wenn Sie diesen Link anklicken, nehmen wir Sie in die Warteliste
             auf. Nicht bestätigte Eintragungen löschen wir nach 30 Tagen. Die E-Mails werden über
             Plunk bzw. Resend (Plus Five Five, Inc., USA) versendet; Plunk nutzt dafür Amazon SES in der EU. Jede E-Mail enthält einen Abmeldelink.
+            Nach Ihrer Bestätigung erhalten wir auf demselben Weg eine interne Benachrichtigung mit Ihrer
+            E-Mail-Adresse, dem Spiel, der Sprache und ggf. der Herkunftsseite in unserem Postfach bei
+            Google (Gmail).
           </p>
           <p>
             Die Daten werden in einer Datenbank bei Supabase, Inc. (USA) mit Serverstandort
@@ -97,7 +100,7 @@ export default function Datenschutz() {
           <p>
             <em>English:</em> We run separate waitlists for CrownX, CountFit Online, Lilly&apos;s Grove, Lilly&apos;s Restaurant, Dönerci Ata and IslandX. If you join one, we store your email address, the game, your language,
             the page you came from (if any), the consent wording and the time of signup, and use them
-            only to tell you about that game&apos;s launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Data is
+            only to tell you about that game&apos;s launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Once you confirm, we receive an internal notification with these details in our Google (Gmail) mailbox. Data is
             stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing
             info@ck-labs.de or using the unsubscribe link in our emails.
           </p>

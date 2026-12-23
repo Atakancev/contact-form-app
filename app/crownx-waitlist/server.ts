@@ -65,9 +65,41 @@ export async function sendConfirmationEmail(email: string, locale: WaitlistLocal
     'List-Unsubscribe': `<${SITE_URL}/api/crownx-waitlist/unsubscribe?t=${token}&l=${locale}${gq}>`,
     'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
   };
-  const mail = { to: email, from, subject: m.subject, html, text, headers: unsubHeaders, token };
+  return deliver({ to: email, from, subject: m.subject, html, text, headers: unsubHeaders, idempotencyKey: `crownx-confirm-${token}-${Math.floor(Date.now() / 600000)}` });
+}
 
-  // Plunk first when its key is configured, Resend as fallback (or the other way round).
+export type Confirmed = { status: string; first?: boolean; email?: string; game?: string; locale?: string; source?: string | null; total?: number };
+
+/** Tells the site owner about a newly confirmed signup. The address lives in WAITLIST_NOTIFY_EMAIL, not in this public repo. */
+export async function notifyOwner(c: Confirmed, token: string): Promise<void> {
+  const to = process.env.WAITLIST_NOTIFY_EMAIL;
+  if (!to || !c.first || !c.email) return;
+  const name = GAMES[c.game as GameId]?.name ?? c.game ?? 'Unknown';
+  const rows: [string, string][] = [
+    ['Game', name],
+    ['Email', c.email],
+    ['Language', (c.locale ?? '').toUpperCase()],
+    ['Came from', c.source || 'direct'],
+    [`Total on the ${name} waitlist`, String(c.total ?? '?')],
+  ];
+  const html = `<!doctype html><html lang="en"><body style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1a1d24">
+<h1 style="font-size:20px">New ${e(name)} waitlist signup</h1>
+<table cellpadding="0" cellspacing="0">${rows.map(([k, v]) => `<tr><td style="padding:4px 16px 4px 0;color:#6b7386">${e(k)}</td><td style="padding:4px 0"><strong>${e(v)}</strong></td></tr>`).join('')}</table>
+<p style="font-size:13px;color:#6b7386">They clicked the confirmation link, so the address is confirmed.</p></body></html>`;
+  const ok = await deliver({
+    to,
+    from: `Waitlist <${FROM_EMAIL}>`,
+    subject: `New ${name} waitlist signup (${c.total ?? '?'} total)`,
+    html,
+    text: rows.map(([k, v]) => `${k}: ${v}`).join('\n'),
+    headers: {},
+    idempotencyKey: `waitlist-notify-${token}-${Math.floor(Date.now() / 600000)}`,
+  });
+  if (!ok) console.error('crownx-waitlist: owner notification failed');
+}
+
+/** Plunk first when its key is configured, Resend as fallback (or the other way round). */
+async function deliver(mail: Mail): Promise<boolean> {
   const providers = process.env.PLUNK_SECRET_KEY ? [sendWithPlunk, sendWithResend] : [sendWithResend, sendWithPlunk];
   for (const send of providers) {
     if (await send(mail)) return true;
@@ -75,7 +107,7 @@ export async function sendConfirmationEmail(email: string, locale: WaitlistLocal
   return false;
 }
 
-type Mail = { to: string; from: string; subject: string; html: string; text: string; headers: Record<string, string>; token: string };
+type Mail = { to: string; from: string; subject: string; html: string; text: string; headers: Record<string, string>; idempotencyKey: string };
 
 function parseFrom(from: string) {
   const m = from.match(/^\s*(.*?)\s*<([^>]+)>\s*$/);
@@ -103,7 +135,7 @@ async function sendWithPlunk(mail: Mail): Promise<boolean> {
     headers: {
       Authorization: `Bearer ${key}`,
       'Content-Type': 'application/json',
-      'Idempotency-Key': `crownx-confirm-${mail.token}-${Math.floor(Date.now() / 600000)}`,
+      'Idempotency-Key': mail.idempotencyKey,
     },
     body: JSON.stringify({
       to: mail.to, from: parseFrom(mail.from), reply: REPLY_TO, subject: mail.subject, body: mail.html,
