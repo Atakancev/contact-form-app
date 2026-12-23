@@ -1,4 +1,9 @@
 (() => {
+  const counter = document.createElement('script');
+  counter.src = '/visits.js';
+  document.head.append(counter);
+})();
+(() => {
   const key = 'updates-analytics-consent';
   const id = 'G-J65W5YD24W';
   function start() {

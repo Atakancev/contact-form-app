@@ -61,6 +61,7 @@ export default function RootLayout({
         <ControllerIdentityPrivacyNotice />
         <PersonalDataBreachPrivacyNotice />
         <SiteFooter />
+        <script src="/visits.js" defer />
       </body>
     </html>
   );

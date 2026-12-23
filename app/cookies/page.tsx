@@ -12,7 +12,7 @@ export default function Cookies() {
       badge="CK Labs"
       title="Cookies & Endgerätezugriffe"
       intro="Informationen nach § 25 TDDDG und Art. 13 DSGVO darüber, welche Informationen diese Website auf Ihrem Endgerät speichert oder ausliest."
-      updated="22. Dezember 2026"
+      updated="23. Dezember 2026"
     >
       <Section title="Kurzfassung / Summary">
         <p>
@@ -28,6 +28,12 @@ export default function Cookies() {
           pages (Google Analytics 4, opt-in button at the bottom of the page). No advertising or
           marketing cookies are used. Everything else is strictly necessary or explicitly requested
           by you.
+        </p>
+        <p>
+          Zusätzlich zählen wir Seitenaufrufe anonym und ohne Cookies oder Browser-Speicher
+          (Vercel Web Analytics). Einzelheiten und Widerspruch:{' '}
+          <A href="/datenschutz#visits">Datenschutzerklärung, Abschnitt 6a</A>. / We also count page
+          views anonymously, without cookies or browser storage (Vercel Web Analytics).
         </p>
       </Section>
 

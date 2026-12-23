@@ -19,7 +19,7 @@ export default function Datenschutz() {
           <A href="/tyconx-privacy-policy">TycoonX Privacy Policy</A>.
         </>
       }
-      updated="22. Dezember 2026"
+      updated="23. Dezember 2026"
     >
       <Section title="1. Verantwortlicher">
         <p>
@@ -133,8 +133,8 @@ export default function Datenschutz() {
             atakancevik.com und ck-labs.de) können Sie über die Schaltfläche „Besucherstatistik
             erlauben“ am Seitenende freiwillig in eine Webanalyse mit Google Analytics 4 einwilligen.
             Ohne Ihre Einwilligung wird Google Analytics nicht geladen und es werden keine
-            Analyse-Cookies gesetzt. Auf allen übrigen Seiten dieser Website findet keine Webanalyse
-            statt.
+            Analyse-Cookies gesetzt. Auf allen übrigen Seiten dieser Website wird Google Analytics nicht
+            eingesetzt.
           </p>
           <p>
             Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Nach
@@ -166,7 +166,37 @@ export default function Datenschutz() {
             opt in. Google signals and ad personalisation are off, data is kept for at most 14 months,
             and transfers to Google LLC (USA) rely on the EU-U.S. Data Privacy Framework. Legal basis
             is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG); you can withdraw it at any time with
-            the same button, which deletes the cookies. No other page of this website uses analytics.
+            the same button, which deletes the cookies. No other page of this website uses Google Analytics.
+          </p>
+        </Section>
+      </div>
+
+      <div id="visits" className="scroll-mt-6">
+        <Section title="6a. Anonyme Besucherzählung ohne Cookies (Vercel Web Analytics)">
+          <p>
+            Auf den öffentlichen Seiten von kurzai.com, atakancevik.com und ck-labs.de zählen wir
+            Seitenaufrufe mit Vercel Web Analytics (Vercel Inc., USA). Beim Aufruf werden die Adresse
+            der Seite ohne Parameter und die Website, von der Sie kamen, übermittelt. Vercel leitet aus
+            der Anfrage außerdem ungefähren Standort, Gerätetyp, Betriebssystem und Browser ab und bildet
+            einen Hashwert, um Besuche eines Tages nicht doppelt zu zählen. Dieser wird nach 24 Stunden
+            verworfen. Wir sehen nur zusammengefasste Zahlen und können Sie nicht identifizieren.
+          </p>
+          <p>
+            Es werden keine Cookies gesetzt und keine Daten im Speicher Ihres Browsers abgelegt oder
+            daraus ausgelesen. Rechtliche Seiten, Support- und Formularseiten sowie Bestätigungslinks
+            werden nicht gezählt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes
+            Interesse daran, zu verstehen, welche Inhalte gelesen werden). Sie können der Zählung
+            widersprechen, indem Sie in Ihrem Browser „Do Not Track“ oder „Global Privacy Control“
+            einschalten; dann wird nichts übermittelt.
+          </p>
+          <p>
+            <em>English:</em> We count page views on the public pages of kurzai.com, atakancevik.com
+            and ck-labs.de with Vercel Web Analytics. The page address without parameters and the
+            website you came from are sent; Vercel derives approximate location, device type, operating
+            system and browser from the request and uses a hash that is discarded after 24 hours. No
+            cookies are set and browser storage is not used. Legal, support and form pages and
+            confirmation links are not counted. Legal basis: Art. 6(1)(f) GDPR. To object, turn on
+            “Do Not Track” or “Global Privacy Control” in your browser; nothing is sent then.
           </p>
         </Section>
       </div>
