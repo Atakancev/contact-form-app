@@ -58,6 +58,24 @@ CountFit Online is the fitness app that feels like a game. A coach counts every 
 
 - Where to play: not released yet, join the waitlist: https://kurzai.com/waitlist/countfit-online
 
+## Memori – Daily selfie journal
+
+Memori is a daily selfie journal for iPhone. Take one photo a day, sort them into albums and turn weeks of small changes into a time-lapse video. Your photos stay on your phone.
+
+- App Store: https://apps.apple.com/app/id6741082012
+
+## CountFit – Sets and reps tracker
+
+CountFit is a sets and reps tracker for iPhone. Log weight, reps and rest without slowing your workout down, let a voice guide you through every phase and see your progress in charts.
+
+- App Store: https://apps.apple.com/app/id6740293815
+
+## Sosyal Trakya – Local social network in Turkish
+
+Sosyal Trakya is a local social network for Edirne, Kırklareli and Tekirdağ in Turkey. Neighbors ask questions, share news and find events in the channel of their own neighborhood or village. The app is in Turkish.
+
+- App Store: https://apps.apple.com/tr/app/id6793273571, Google Play: https://play.google.com/store/apps/details?id=com.kesanapp.kesan_app
+
 ## All games and apps
 
 - [TycoonX](https://www.atakancevik.com/tycoonx): free multiplayer tycoon game for iPhone and Android
