@@ -147,7 +147,7 @@ export const GAMES: Record<GameId, Game> = {
         title: 'The car drives. You breathe.',
         lead: 'CALMPUNK is a calm road trip through the year 2100 that never ends. The car drives itself, and you take over whenever you like. Leave your email and we will tell you when it launches.',
         points: [
-          'Drive from Normandy to Kyoto, and on to the first road on Mars.',
+          'Endless roads through forests, deserts, snow and quiet cities.',
           'Let the car drive, share the wheel or do it all yourself.',
           'No race and no game over. Just light, weather and music.',
         ],
@@ -158,7 +158,7 @@ export const GAMES: Record<GameId, Game> = {
         title: 'Das Auto fährt. Du atmest durch.',
         lead: 'CALMPUNK ist eine ruhige Fahrt durch das Jahr 2100, die nie endet. Das Auto fährt von selbst, und du übernimmst, wann du willst. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.',
         points: [
-          'Fahr von der Normandie nach Kyoto und weiter auf die erste Straße auf dem Mars.',
+          'Endlose Straßen durch Wälder, Wüsten, Schnee und stille Städte.',
           'Lass das Auto fahren, lenkt zusammen oder fahr ganz allein.',
           'Kein Rennen, kein Game over. Nur Licht, Wetter und Musik.',
         ],
@@ -169,7 +169,7 @@ export const GAMES: Record<GameId, Game> = {
         title: 'Araba kendi gider. Sen nefes al.',
         lead: 'CALMPUNK, 2100 yılında geçen ve hiç bitmeyen sakin bir yolculuk. Araba kendi kendine gider, sen istediğin zaman direksiyona geçersin. E-posta adresini bırak, çıktığında sana haber verelim.',
         points: [
-          'Normandiya’dan Kyoto’ya, oradan Mars’taki ilk yola uzan.',
+          'Ormanlardan, çöllerden, karlı dağlardan ve sessiz şehirlerden geçen sonsuz yollar.',
           'İster araba kendi gitsin, ister birlikte sürün, ister tamamen sen sür.',
           'Yarış yok, kaybetmek yok. Sadece ışık, hava ve müzik.',
         ],
