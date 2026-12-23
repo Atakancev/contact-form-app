@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import CalmpunkHero from './CalmpunkHero';
 import WaitlistForm from './WaitlistForm';
 import { BRANDS, BrandFonts, Headline, brandVars } from '../_gamepage/brand';
 import s from './waitlist.module.css';
@@ -34,14 +35,15 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
     url: `${SITE}${gamePath(game)}`,
     inLanguage: locale,
     primaryImageOfPage: `${SITE}/games/${game}/og.jpg`,
-    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, url: `https://www.atakancevik.com/${game}` },
+    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, url: game === 'calmpunk' ? `${SITE}${gamePath(game)}` : `https://www.atakancevik.com/${game}` },
     publisher: { '@type': 'Organization', '@id': 'https://www.ck-labs.de/#organization', name: 'CK Labs', url: 'https://www.ck-labs.de' },
   };
   return (
     <main lang={locale} data-brand={game} style={brandVars(game)} className={`${s.page} min-h-screen bg-[#0f0f0f] px-5 py-12 text-white`}>
       <BrandFonts slug={game} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="mx-auto max-w-xl">
+      <div className={`${s.inner} mx-auto max-w-xl`}>
+        {game === 'calmpunk' && <CalmpunkHero />}
         {logo && <Image src={`/games/${game}/logo.webp`} alt="" width={logo[0]} height={logo[1]} className={s.logo} priority />}
         <p className={`${s.eyebrow} text-sm uppercase tracking-wider text-amber-400`}>{t.eyebrow}</p>
         <h1 className={`${s.title} mt-3 text-4xl leading-tight sm:text-5xl`}><Headline slug={game} mark={s.hl}>{t.title}</Headline></h1>
@@ -54,7 +56,7 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
             </li>
           ))}
         </ul>
-        <div className="mt-10 rounded-2xl border border-white/10 bg-[#151515] p-6">
+        <div className={`${s.panel} mt-10 rounded-2xl border border-white/10 bg-[#151515] p-6`}>
           <WaitlistForm locale={locale} game={game} />
         </div>
         {g.androidUrl && (

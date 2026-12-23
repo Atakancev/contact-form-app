@@ -72,7 +72,7 @@ export default function Datenschutz() {
             Wir führen Wartelisten für Spiele und Apps, die noch nicht erschienen sind:{' '}
             <A href="/crownx-waitlist">CrownX</A>, <A href="/waitlist/countfit-online">CountFit Online</A>,{' '}
             <A href="/waitlist/lillys-grove">Lilly&apos;s Grove</A>,{' '}
-            <A href="/waitlist/lillys-restaurant">Lilly&apos;s Restaurant</A>, <A href="/waitlist/donerci-ata">Dönerci Ata</A> und <A href="/waitlist/islandx">IslandX</A>.
+            <A href="/waitlist/lillys-restaurant">Lilly&apos;s Restaurant</A>, <A href="/waitlist/donerci-ata">Dönerci Ata</A>, <A href="/waitlist/islandx">IslandX</A> und <A href="/waitlist/calmpunk">CALMPUNK</A>.
             Wenn Sie sich auf einer dieser Wartelisten eintragen, speichern wir Ihre E-Mail-Adresse,
             das gewählte Spiel, die gewählte Sprache, ggf. die Herkunftsseite
             (z. B. ein Artikel), den Wortlaut Ihrer Einwilligung und den Zeitpunkt der Eintragung.
@@ -98,7 +98,7 @@ export default function Datenschutz() {
             die jeweilige Warteliste nach dem Start des Spiels nicht mehr benötigt wird.
           </p>
           <p>
-            <em>English:</em> We run separate waitlists for CrownX, CountFit Online, Lilly&apos;s Grove, Lilly&apos;s Restaurant, Dönerci Ata and IslandX. If you join one, we store your email address, the game, your language,
+            <em>English:</em> We run separate waitlists for CrownX, CountFit Online, Lilly&apos;s Grove, Lilly&apos;s Restaurant, Dönerci Ata, IslandX and CALMPUNK. If you join one, we store your email address, the game, your language,
             the page you came from (if any), the consent wording and the time of signup, and use them
             only to tell you about that game&apos;s launch and test access (Art. 6(1)(a) GDPR). We first send a confirmation email via Plunk or Resend (double opt-in); you are only added once you click its link, and unconfirmed signups are deleted after 30 days. Once you confirm, we receive an internal notification with these details in our Google (Gmail) mailbox. Data is
             stored with Supabase in Frankfurt (EU). You can withdraw at any time by emailing

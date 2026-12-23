@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -137,6 +137,45 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  calmpunk: {
+    name: 'CALMPUNK',
+    icon: '/waitlist-icons/calmpunk.png',
+    text: {
+      en: {
+        metaTitle: 'CALMPUNK waitlist – calm self-driving game in 2100',
+        metaDescription: 'CALMPUNK is a calm, endless drive through the year 2100. The car drives itself, and you take over whenever you like. Join the waitlist for launch news.',
+        title: 'The car drives. You breathe.',
+        lead: 'CALMPUNK is a calm road trip through the year 2100 that never ends. The car drives itself, and you take over whenever you like. Leave your email and we will tell you when it launches.',
+        points: [
+          'Drive from Normandy to Kyoto, and on to the first road on Mars.',
+          'Let the car drive, share the wheel or do it all yourself.',
+          'No race and no game over. Just light, weather and music.',
+        ],
+      },
+      de: {
+        metaTitle: 'CALMPUNK-Warteliste – ruhiges Fahrspiel im Jahr 2100',
+        metaDescription: 'CALMPUNK ist eine ruhige, endlose Fahrt durch das Jahr 2100. Das Auto fährt von selbst, und du übernimmst, wann du willst. Trag dich in die Warteliste ein.',
+        title: 'Das Auto fährt. Du atmest durch.',
+        lead: 'CALMPUNK ist eine ruhige Fahrt durch das Jahr 2100, die nie endet. Das Auto fährt von selbst, und du übernimmst, wann du willst. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.',
+        points: [
+          'Fahr von der Normandie nach Kyoto und weiter auf die erste Straße auf dem Mars.',
+          'Lass das Auto fahren, lenkt zusammen oder fahr ganz allein.',
+          'Kein Rennen, kein Game over. Nur Licht, Wetter und Musik.',
+        ],
+      },
+      tr: {
+        metaTitle: 'CALMPUNK bekleme listesi – 2100’de sakin sürüş oyunu',
+        metaDescription: 'CALMPUNK, 2100 yılında geçen sakin ve sonsuz bir yolculuk. Araba kendi kendine gider, sen istediğin zaman direksiyona geçersin. Bekleme listesine katıl.',
+        title: 'Araba kendi gider. Sen nefes al.',
+        lead: 'CALMPUNK, 2100 yılında geçen ve hiç bitmeyen sakin bir yolculuk. Araba kendi kendine gider, sen istediğin zaman direksiyona geçersin. E-posta adresini bırak, çıktığında sana haber verelim.',
+        points: [
+          'Normandiya’dan Kyoto’ya, oradan Mars’taki ilk yola uzan.',
+          'İster araba kendi gitsin, ister birlikte sürün, ister tamamen sen sür.',
+          'Yarış yok, kaybetmek yok. Sadece ışık, hava ve müzik.',
+        ],
+      },
+    },
+  },
   'donerci-ata': {
     name: "Dönerci Ata",
     icon: '/waitlist-icons/donerci-ata.png',
@@ -225,7 +264,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın' };
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın' };
 
 function swap<T extends Record<string, unknown>>(obj: T, name: string): T {
   const out: Record<string, unknown> = {};

@@ -10,3 +10,34 @@
 .page[data-brand="donerci-ata"] .title { color: #ffdf9e; }
 .page[data-brand="donerci-ata"] .logo { width: 180px; }
 .page[data-brand="islandx"] .title { background: linear-gradient(180deg, #fff9ea 25%, #ffd79a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* CALMPUNK: laid out like the game's title screen */
+.page[data-brand="calmpunk"] { position: relative; overflow: hidden; background: #0a0f3a; }
+.page[data-brand="calmpunk"] .inner { position: relative; }
+.page[data-brand="calmpunk"] :is(p, li) { color: #dfe4fb; }
+.page[data-brand="calmpunk"] .eyebrow { color: #7fe9f5; text-transform: none; letter-spacing: 0; }
+.page[data-brand="calmpunk"] .title { letter-spacing: -.02em; }
+.page[data-brand="calmpunk"] a { color: #7fe9f5; }
+.page[data-brand="calmpunk"] .panel { background: rgba(9, 13, 46, .82); }
+.page[data-brand="calmpunk"] input[type="email"] { background: #070a26; border-color: rgba(200, 215, 255, .28); --tw-ring-color: #7fe9f5; }
+.page[data-brand="calmpunk"] input[type="email"]::placeholder { color: #98a2d0; }
+.page[data-brand="calmpunk"] input[type="checkbox"] { accent-color: #7fe9f5; }
+.page[data-brand="calmpunk"] :is(label span, label) { color: #dfe4fb; }
+.page[data-brand="calmpunk"] button[type="submit"] { background: linear-gradient(90deg, #7fe9f5, #ff9ec4); color: #0a0f2e; }
+.page[data-brand="calmpunk"] button[type="submit"]:hover { filter: brightness(1.07); }
+.page[data-brand="calmpunk"] button[type="submit"]:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.page[data-brand="calmpunk"] [role="status"] { background: rgba(127, 233, 245, .1); border-color: rgba(127, 233, 245, .35); }
+.page[data-brand="calmpunk"] [role="status"] h2 { color: #7fe9f5; }
+.calmArt { position: absolute; z-index: -1; top: -48px; left: 50%; width: min(100vw, 620px); transform: translateX(-50%); pointer-events: none; }
+.calmArt img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+.page[data-brand="calmpunk"] .inner { z-index: 0; }
+.calmMark { display: block; width: min(38vw, 220px); height: auto; margin: 0 auto min(62vw, 385px); color: #fff; filter: drop-shadow(0 1px 12px rgba(4, 14, 20, .35)); }
+@media (min-width: 900px) {
+  .page[data-brand="calmpunk"] { padding: 56px 64px; }
+  .page[data-brand="calmpunk"] .inner { position: static; max-width: 480px; margin: 0 0 0 max(0px, calc(50vw - 624px)); }
+  .calmArt { z-index: 0; inset: 0; width: auto; transform: none; }
+  .calmArt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 12, 48, .94) 30%, rgba(8, 12, 48, .7) 44%, transparent 62%); }
+  .calmArt img { height: 100%; object-fit: cover; object-position: 78% 50%; -webkit-mask-image: none; mask-image: none; }
+  .page[data-brand="calmpunk"] .inner > :not(.calmArt) { position: relative; z-index: 1; }
+  .calmMark { width: 210px; margin: 0 0 36px; }
+}
