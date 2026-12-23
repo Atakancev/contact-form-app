@@ -4,7 +4,7 @@ const support: Support = {
   title: "CK Labs Support: TycoonX, MafiaX, CrownX & more",
   description: "Contact CK Labs about TycoonX, MafiaX, CrownX, CountFit, Memori and our other games and apps. Find support, waitlists and legal documents in one place.",
   heading: "CK Labs support and contact",
-  intro: "CK Labs makes TycoonX, MafiaX, CrownX, CountFit, Lilly's Grove, IslandX, Memori and Sosyal Trakya. Choose what you need help with below and send us a message.",
+  intro: "CK Labs makes TycoonX, MafiaX, CrownX, CountFit, Lilly's Grove, Lilly's Restaurant, Dönerci Ata, IslandX, Memori and Sosyal Trakya. Choose what you need help with below and send us a message.",
   help: [
     "Tell us which device you use and which version of the app is installed.",
     "Describe what you did and what happened. The exact error text helps.",

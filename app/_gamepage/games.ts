@@ -1,7 +1,8 @@
 // Game one-pager content. Feature text only states what the store screenshots show.
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
-export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx";
+export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
+  | "lillys-restaurant" | "donerci-ata";
 
 type Cta = { label: string; href?: string; waitlist?: "en" | "de" | "tr"; primary?: boolean };
 type Theme = {
@@ -10,7 +11,7 @@ type Theme = {
   sec: [string, string, string]; secInk: string;
 };
 export type GameData = {
-  slug: GameSlug; name: string; route: string; status: "live" | "soon";
+  slug: GameSlug; name: string; route: string; status: "live" | "soon"; lang?: "tr"; // page language, English if left out
   metaTitle: string; description: string; keywords: string[]; ogTitle: string; ogDescription: string;
   badge: string; claim: string; lead: string; ctas: Cta[];
   promises: { icon: string; title: string; text: string }[];
@@ -296,6 +297,93 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Social", "Casual"], playMode: "MultiPlayer", support: "https://kurzai.com/chatcity-support",
     theme: { bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff" },
   },
+
+  "lillys-restaurant": {
+    slug: "lillys-restaurant", name: "Lilly's Restaurant", route: "/lillys-restaurant", status: "soon",
+    metaTitle: "Lilly's Restaurant: Cozy Cooking & Restaurant Game",
+    description: "Lilly's Restaurant is a cozy restaurant game. Learn 40+ dishes, serve guests, decorate your room and cuddle four pets. Join the waitlist.",
+    keywords: ["Lilly's Restaurant", "cozy restaurant game", "cooking game", "restaurant management game", "cozy cooking game", "restaurant decorating game", "cute restaurant game", "relaxing cooking game no stress"],
+    ogTitle: "Lilly's Restaurant: Everyone's welcome. Even the cow.",
+    ogDescription: "Cook, serve, decorate and cuddle the cat in your cozy little restaurant. You can't lose a day. Join the waitlist.",
+    badge: "Coming soon · Join the waitlist", claim: "Everyone’s welcome. Even the cow.",
+    lead: "Your cozy little restaurant in the town of Mossberry. Take orders, let Bruno cook, carry the plates and cuddle the cat in between. Nobody gets angry and you can't lose a day.",
+    ctas: waitlistCtas(),
+    promises: [
+      { icon: "cook", title: "40+ dishes", text: "From tomato soup to ramen, paella and a macaron tower." },
+      { icon: "paint", title: "Your own style", text: "Paint it, move it, love it: tables, walls, floors, the whole house." },
+      { icon: "stories", title: "50+ little stories", text: "Funny scenes with a cast you will not forget." },
+      { icon: "pets", title: "Four pets", text: "A cat, a puppy, a bunny and a hedgehog. Zero help." },
+    ],
+    features: [
+      { shot: 2, kicker: "40+ dishes to learn", title: "Cook. Serve. Cuddle the cat.", text: "Guests walk in, you take the order, Bruno cooks and you carry the tray. Tap at the golden moment and the dish turns out perfect.", points: ["Stove, stone oven, grill and drinks bar", "Tips, hearts and reviews from your guests"] },
+      { shot: 3, kicker: "50+ funny little stories", title: "Meet Herbert. He is dough.", text: "Herbert is a sourdough, and he keeps rising. Little stories like his turn up between the working days, and you choose what Lilly says.", points: ["Stories with answers to pick", "New ones as your restaurant grows"] },
+      { shot: 4, kicker: "Paint it, move it, love it", title: "One room. Any mood.", text: "Drag tables and plants wherever you like, change the wallpaper and floor and paint things in your colours. You can try before you buy.", points: ["Move, turn, resize and paint", "Garden, candy or royal: your call"] },
+      { shot: 5, kicker: "The whole town texts you", title: "Oma Else found CAPS LOCK.", text: "Your phone fills up with messages from the people of Mossberry. Answer them, make friends and read on in their stories.", points: ["Messages with funny answers", "Friendships that bring presents"] },
+      { shot: 6, kicker: "18 views for your restaurant", title: "Paris? Kyoto? Pick a window.", text: "Choose the city your guests see through the windows and the kind of house you cook in, then put your own name over the door.", points: ["Paris, Kyoto, Istanbul, Cologne and more", "Your name on the sign"] },
+      { shot: 7, kicker: "Now the house wears it", title: "Oma Else knitted a bit too much.", text: "On cold days the house wears a scarf. Mossberry changes with its people, its weather and its seasons.", points: ["Rain, snow and seasons", "A town with its own humour"] },
+      { shot: 8, kicker: "You can't lose a day", title: "Nobody gets angry. Except the parrot.", text: "Guests who wait too long get sleepy, never angry. The clock stops while you decorate or read a menu, so you can take your time.", points: ["No game over", "Time stands still in menus"] },
+      { shot: 9, kicker: "Cuddles make guests happy", title: "Four pets. Zero help.", text: "Biscuit the cat, Waffle the puppy, Mochi the bunny and Truffle the hedgehog live in your restaurant. They do nothing useful, and everybody loves them.", points: ["Four pets to bring home", "Cuddles lift the mood"] },
+    ],
+    shotAlt: ["Lilly's Restaurant: Everyone's welcome. Even the cow. Your cozy little restaurant", "Cook. Serve. Cuddle the cat: 40+ dishes to learn", "Meet Herbert. He is dough: 50+ funny little stories", "One room. Any mood: paint it, move it, love it", "Oma Else found CAPS LOCK: the whole town texts you", "Paris? Kyoto? Pick a window: 18 views for your restaurant", "Oma Else knitted a bit too much: now the house wears it", "Nobody gets angry. Except the parrot: you can't lose a day", "Four pets. Zero help: cuddles make guests happy", "One plate left. It's yours: come in, sit down"],
+    heroBack: 10, chars: true,
+    finalTitle: "One plate left. It’s yours.", finalText: "Get one email when Lilly's Restaurant opens. No spam, unsubscribe any time.", finalCtas: finalWaitlist,
+    finalNote: { text: "Love gardens too?", link: "Meet Lilly in Lilly's Grove.", href: `${MAIN_HOST}/lillys-grove` },
+    faq: [
+      { q: "What is Lilly's Restaurant?", a: "Lilly's Restaurant is a cozy restaurant game for phones. You take orders, serve guests, learn 40+ dishes, decorate your room and house and get to know the people of Mossberry." },
+      { q: "Is it stressful?", a: "No. Guests get sleepy, never angry, the clock stops while you are in a menu or decorating, and you can't lose a day." },
+      { q: "Can I decorate the restaurant?", a: "Yes. You can move, turn, resize and paint furniture, change wallpaper and floors, pick one of 18 views for the windows and name your restaurant." },
+      { q: "Does it belong to Lilly's Grove?", a: "It is the sister game. Lilly's Grove is about her garden, Lilly's Restaurant about her restaurant." },
+      { q: "When can I play?", a: "Join the waitlist and we will email you when Lilly's Restaurant launches." },
+    ],
+    os: "iOS, Android", genre: ["Casual", "Simulation", "Cooking"], playMode: "SinglePlayer", support: "https://kurzai.com",
+    theme: { bg: ["#fff4e4", "#ffe6d3", "#fbd9c4"], accent: "#c93a2c", accent2: "#b9341f", title1: "#ea5f48", titleShadow: "#a32a1d", ink: "#5a3418", muted: "#6b452d", panel: "rgba(255,253,246,.86)", line: "rgba(201,58,44,.24)", btnInk: "#fffaf0", btnShadow: "#8a2215", sec: ["#6b8f47", "#55763a", "#38511f"], secInk: "#ffffff" },
+  },
+
+  "donerci-ata": {
+    slug: "donerci-ata", name: "Dönerci Ata", route: "/donerci-ata", status: "soon", lang: "tr",
+    metaTitle: "Dönerci Ata: Zorla Reklamsız, İnternetsiz Döner Oyunu",
+    description: "Dönerci Ata, döneri senin kestiğin komik bir dönerci oyunu. Zorla reklam yok, internetsiz oynanır. 32 çeşit, 6 dükkân, 10 şehir. Listeye katıl.",
+    keywords: ["Dönerci Ata", "döner oyunu", "dönerci oyunu", "internetsiz oyun", "zorla reklam olmayan oyun", "restoran oyunu", "yemek yapma oyunu", "Türk yemekleri oyunu", "doner game", "doner restaurant game"],
+    ogTitle: "Dönerci Ata: Dükkân küçük, bıyık büyük.",
+    ogDescription: "Döneri sen kes, dürümü sen sar, eti kediden koru. Zorla reklam yok, internetsiz oynanır. Bekleme listesine katıl.",
+    badge: "Çok yakında · Listeye katıl", claim: "Dükkân küçük, bıyık büyük.",
+    lead: "Ata'nın hayali bir dönerci dükkânıydı. Kimse inanmadı. Şimdi dolap kadar bir büfesi, 60.000₺ borcu ve et karşılığı çalışan bir kedisi var. Gerisi sende.",
+    ctas: [{ label: "Bekleme listesine katıl", waitlist: "tr", primary: true }],
+    promises: [
+      { icon: "noads", title: "Zorla reklam yok", text: "Bonus videosu sadece sen istersen açılır." },
+      { icon: "offline", title: "İnternetsiz oynanır", text: "Metroda, köyde, uçakta. İnternet çekmese de döner döner." },
+      { icon: "calm", title: "Batsan da bitmez", text: "Oyun hiç bitmez. En kötü anneni ararsın." },
+      { icon: "city", title: "10 şehir", text: "İstanbul'dan Adana'ya, Bursa'dan Kapadokya'ya." },
+    ],
+    features: [
+      { shot: 3, kicker: "Bıçağın adı Hayriye", title: "Döner döner, sen kesersin.", text: "Döneri kendi elinle kes, dürümü doldur, sar, paketle. Çok hızlı kesersen altı çiğ kalır, Ata da hemen uyarır.", points: ["Ateşi sen ayarla, eti sen kızart", "Malzemeyi ve sosu istediğin kadar koy"] },
+      { shot: 4, kicker: "Denize sıfır dükkân", title: "Ayranı biraz fazla kaçırdık.", text: "Ayranı köpürte köpürte doldur. Fazla kaçırırsan dükkânı ayran basar, bizden söylemesi.", points: ["Ayran elle doldurulur", "Tam 32 çeşit: Adana, İskender, künefe, şalgam"] },
+      { shot: 8, kicker: "(Ne eti?)", title: "Eti yine kedi çaldı.", text: "Tombik dükkânın kedisi. Et karşılığı çalışır, eti çalar, sonra \"Ne eti?\" diye bakar. Gözün üstünde olsun.", points: ["Tombik'i sev, eti koru", "Hırsız Tahsin de kasanın peşinde"] },
+      { shot: 6, kicker: "Atletini giy!", title: "Annen soruyor: Hayriye kim?", text: "Annen en olmadık anda mesaj atar. Metin Enişte yeni iş fikriyle gelir, rakip Ferit karşıdan içeride güneş gözlüğüyle bakar.", points: ["Dükkânın yaklaşık 165 gününe yayılan hikâye", "Telefonda komik mesajlar"] },
+      { shot: 7, kicker: "Herkesin bir derdi var", title: "Uzaylı da aç, sultan da.", text: "Nermin Teyze'den Sultan 2. Recai'ye, kaçan gelinden uzaylı Zxqr Amca'ya kadar herkesin bir derdi, bir de siparişi var.", points: ["32 farklı müşteri", "Her birinin kendi huyu ve hikâyesi"] },
+      { shot: 9, kicker: "Diyet pazartesi", title: "Adana’da şalgam, Bursa’da İskender.", text: "Dükkânı başka şehre taşı. Her şehir başka bir şey ister: Adana şalgam, Bursa İskender.", points: ["İstanbul, Ankara, Adana, Bursa, Kapadokya ve dahası", "Her şehrin kendi manzarası"] },
+      { shot: 5, kicker: "Burada da çekmiyor", title: "İnternet çekmese de döner döner.", text: "Dükkân internetsiz de açık. Sadece satın alımlar, bonus videoları ve Esnaf Odası internet ister.", points: ["Yolda, köyde, uçakta oyna", "Sabahları süre yok, çayını iç"] },
+      { shot: 10, kicker: "6 dükkân · 10 şehir · 50 seviye", title: "Bugün dolap, yarın saray.", text: "Kutu büfeden Döner Sarayı'na altı dükkân. Personel al, salonu döşe, borcu kapat ve dükkânını adım adım büyüt.", points: ["Dekor, personel ve albüm", "Büfeden saraya 6 dükkân"] },
+    ],
+    shotAlt: ["Dönerci Ata: Dükkân küçük, bıyık büyük. Zorla reklam yok, internetsiz oynanır", "Zorla reklam yok: televizyon sen istersen açılır", "Döner döner, sen kesersin", "Ayranı biraz fazla kaçırdık", "İnternet çekmese de döner döner", "Annen soruyor: Hayriye kim?", "Uzaylı da aç, sultan da", "Eti yine kedi çaldı", "Adana'da şalgam, Bursa'da İskender", "Bugün dolap, yarın saray: 6 dükkân, 10 şehir, 50 seviye"],
+    heroBack: 10, chars: true,
+    finalTitle: "Gel, çay koyduk.", finalText: "Dönerci Ata çıktığında tek bir e-posta atarız. Spam yok, istediğin an listeden çıkarsın.",
+    finalCtas: [
+      { label: "Bekleme listesi (TR)", waitlist: "tr", primary: true },
+      { label: "Warteliste (DE)", waitlist: "de" },
+      { label: "Waitlist (EN)", waitlist: "en" },
+    ],
+    faq: [
+      { q: "Dönerci Ata nedir?", a: "Dönerci Ata, telefonda oynanan komik bir dönerci oyunu. Döneri kendin kesersin, dürümü sararsın, müşterilere bakarsın ve dolap kadar büfeyi Döner Sarayı'na kadar büyütürsün." },
+      { q: "Oyunda zorla reklam var mı?", a: "Hayır. Bonus videosu sadece sen istersen açılır." },
+      { q: "İnternetsiz oynanır mı?", a: "Evet. Sadece satın alımlar, bonus videoları ve Esnaf Odası internet ister." },
+      { q: "Para harcamadan ilerleyebilir miyim?", a: "Evet. İsteğe bağlı satın alımlar var, ama bütün yemeklere, dükkânlara ve şehirlere para harcamadan ulaşabilirsin." },
+      { q: "Oyun hangi dilde?", a: "Dönerci Ata Türkçe bir oyun." },
+      { q: "Ne zaman oynayabilirim?", a: "Bekleme listesine katıl, oyun çıktığında sana e-posta atalım." },
+    ],
+    os: "iOS, Android", genre: ["Casual", "Simulation", "Comedy"], playMode: "SinglePlayer", support: "https://kurzai.com/donerci-ata-support",
+    theme: { bg: ["#ffe2a0", "#fbcf78", "#f4bd5c"], accent: "#b3200f", accent2: "#a61c0e", title1: "#dd3a26", titleShadow: "#4a2314", ink: "#4a2314", muted: "#54321f", panel: "rgba(255,248,234,.9)", line: "rgba(74,35,20,.32)", btnInk: "#fff8ea", btnShadow: "#4a2314", sec: ["#1f8f8b", "#157270", "#0b4a49"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "islandx"];
+export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "islandx"];

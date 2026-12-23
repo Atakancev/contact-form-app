@@ -10,6 +10,8 @@ const support: Support = {
     "Cevabın gelmesini istediğin e-posta adresini kullan.",
   ],
   links: [
+    { label: "Dönerci Ata hakkında", href: "https://www.atakancevik.com/donerci-ata" },
+    { label: "Bekleme listesi", href: "/waitlist/donerci-ata/tr" },
     { label: "Gizlilik", href: "/donerci-ata-privacy-policy" },
   ],
   helpTitle: "Yazmadan önce",

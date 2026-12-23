@@ -5,7 +5,7 @@ import "./fonts.css";
 import s from "./gamepage.module.css";
 
 export type BrandSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "countfit" | "memori" | "sosyal-trakya";
+  | "lillys-restaurant" | "donerci-ata" | "countfit" | "memori" | "sosyal-trakya";
 type Brand = {
   display: string; dw: number; label: string; lw: number; body: string;
   preload: string[]; // files in /public/fonts
@@ -19,12 +19,16 @@ export const BRANDS: Record<BrandSlug, Brand> = {
   "countfit-online": { display: "Nunito", dw: 900, label: "Nunito", lw: 900, body: "Nunito", preload: ["nunito-latin"], accentWord: true },
   "lillys-grove": { display: "Lilita One", dw: 400, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [976, 656], accentWord: true },
   islandx: { display: "Nunito", dw: 900, label: "Nunito", lw: 800, body: "Nunito", preload: ["nunito-latin"], logo: [1000, 371] },
+  "lillys-restaurant": { display: "Lilita One", dw: 400, label: "Lilita One", lw: 400, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [760, 357] },
+  "donerci-ata": { display: "Fredoka", dw: 700, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["fredoka-latin", "fredoka-latin-ext"], logo: [827, 900] },
   countfit: { display: "Manrope", dw: 600, label: "Manrope", lw: 700, body: "Manrope", preload: ["manrope-latin"] },
   memori: { display: "Baloo 2", dw: 800, label: "Baloo 2", lw: 700, body: "Nunito", preload: ["baloo-2-latin"], accentWord: true },
   "sosyal-trakya": { display: "Nunito Sans", dw: 900, label: "Nunito Sans", lw: 800, body: "Nunito Sans", preload: ["nunito-sans-latin", "nunito-sans-latin-ext"] },
 };
 
-const stack = (f: string) => `"${f}", ui-rounded, -apple-system, "Segoe UI", sans-serif`;
+// These two lack some Turkish letters; the "TR" files from the games add them.
+const TR_EXTRA = ["Fredoka", "Lilita One"];
+const stack = (f: string) => `"${f}"${TR_EXTRA.includes(f) ? `, "${f} TR"` : ""}, ui-rounded, -apple-system, "Segoe UI", sans-serif`;
 export function brandVars(slug: BrandSlug) {
   const b = BRANDS[slug];
   return { "--fDisplay": stack(b.display), "--wDisplay": b.dw, "--fLabel": stack(b.label), "--wLabel": b.lw, "--fBody": stack(b.body) } as CSSProperties;

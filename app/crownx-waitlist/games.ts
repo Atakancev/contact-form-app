@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -98,6 +98,84 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  'lillys-restaurant': {
+    name: "Lilly's Restaurant",
+    icon: '/waitlist-icons/lillys-restaurant.png',
+    text: {
+      en: {
+        metaTitle: "Lilly's Restaurant waitlist – cozy cooking game",
+        metaDescription: "Lilly's Restaurant is a cozy restaurant game: learn 40+ dishes, serve guests, decorate your room and cuddle four pets. Join the waitlist to hear when it launches.",
+        title: "Everyone's welcome. Even the cow.",
+        lead: "Lilly's Restaurant is a cozy restaurant game. Take orders, let Bruno cook, carry the plates and cuddle the cat in between. Nobody gets angry and you can't lose a day. Leave your email and we will tell you when it launches.",
+        points: [
+          "Learn 40+ dishes and serve them to your guests.",
+          "Paint, move and decorate your restaurant your way.",
+          "50+ funny little stories and four pets to cuddle.",
+        ],
+      },
+      de: {
+        metaTitle: "Lilly's Restaurant-Warteliste – gemütliches Kochspiel",
+        metaDescription: "Lilly's Restaurant ist ein gemütliches Restaurantspiel: über 40 Gerichte lernen, Gäste bedienen, einrichten und vier Haustiere knuddeln. Trag dich ein.",
+        title: "Alle sind willkommen. Sogar die Kuh.",
+        lead: "Lilly's Restaurant ist ein gemütliches Restaurantspiel. Nimm Bestellungen auf, lass Bruno kochen, trag die Teller und knuddel zwischendurch die Katze. Niemand wird wütend, und du kannst keinen Tag verlieren. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
+        points: [
+          "Über 40 Gerichte lernen und servieren.",
+          "Dein Restaurant streichen, umstellen und einrichten, wie du willst.",
+          "Über 50 lustige kleine Geschichten und vier Haustiere zum Knuddeln.",
+        ],
+      },
+      tr: {
+        metaTitle: "Lilly's Restaurant bekleme listesi – sıcacık restoran oyunu",
+        metaDescription: "Lilly's Restaurant sıcacık bir restoran oyunu: 40'tan fazla yemek öğren, misafir ağırla, mekânını süsle, dört evcil hayvanı sev. Bekleme listesine katıl.",
+        title: "Herkes davetli. İnek bile.",
+        lead: "Lilly's Restaurant sıcacık bir restoran oyunu. Siparişleri al, yemeği Bruno pişirsin, tabakları taşı, arada kediyi sev. Kimse kızmaz, günü kaybetmek yok. E-posta adresini bırak, çıktığında sana haber verelim.",
+        points: [
+          "40'tan fazla yemek öğren ve misafirlerine sun.",
+          "Restoranını istediğin gibi boya, yerleştir ve süsle.",
+          "50'den fazla komik küçük hikâye ve sevilecek dört evcil hayvan.",
+        ],
+      },
+    },
+  },
+  'donerci-ata': {
+    name: "Dönerci Ata",
+    icon: '/waitlist-icons/donerci-ata.png',
+    text: {
+      en: {
+        metaTitle: "Dönerci Ata waitlist – funny döner shop game",
+        metaDescription: "Dönerci Ata is a funny döner restaurant game in Turkish. Cut the döner yourself, plays offline, no forced ads. Join the waitlist to hear when it launches.",
+        title: "Tiny shop, huge moustache.",
+        lead: "Dönerci Ata is a funny döner restaurant game in Turkish. Ata has a kiosk the size of a cupboard, a 60,000₺ loan and a cat who works for meat. Cut the döner, roll the dürüm and grow the kiosk into a palace. Leave your email and we will tell you when it launches.",
+        points: [
+          "Cut the döner, fill the bread and pour the ayran by hand.",
+          "No forced ads, and it plays without internet.",
+          "6 shops, 10 cities and 32 dishes. The game is in Turkish.",
+        ],
+      },
+      de: {
+        metaTitle: "Dönerci Ata-Warteliste – lustiges Dönerspiel",
+        metaDescription: "Dönerci Ata ist ein lustiges Dönerladen-Spiel auf Türkisch. Döner selbst schneiden, offline spielen, keine Zwangswerbung. Trag dich in die Warteliste ein.",
+        title: "Kleiner Laden, großer Schnurrbart.",
+        lead: "Dönerci Ata ist ein lustiges Dönerladen-Spiel auf Türkisch. Ata hat eine Bude so groß wie ein Schrank, 60.000₺ Schulden und eine Katze, die für Fleisch arbeitet. Schneide den Döner, roll den Dürüm und mach aus der Bude einen Palast. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
+        points: [
+          "Döner schneiden, Brot füllen und Ayran von Hand einschenken.",
+          "Keine Zwangswerbung, und es läuft ohne Internet.",
+          "6 Läden, 10 Städte und 32 Gerichte. Das Spiel ist auf Türkisch.",
+        ],
+      },
+      tr: {
+        metaTitle: "Dönerci Ata bekleme listesi – döner oyunu",
+        metaDescription: "Dönerci Ata, döneri senin kestiğin komik bir dönerci oyunu. Zorla reklam yok, internetsiz oynanır. Bekleme listesine katıl, çıktığında haber verelim.",
+        title: "Dükkân küçük, bıyık büyük.",
+        lead: "Ata'nın dolap kadar bir büfesi, 60.000₺ borcu ve et karşılığı çalışan bir kedisi var. Döneri sen kes, dürümü sen sar, büfeyi saraya çevir. E-posta adresini bırak, çıktığında sana haber verelim.",
+        points: [
+          "Döneri kendi elinle kes, dürümü sar, ayranı köpürt.",
+          "Zorla reklam yok, internetsiz oynanır.",
+          "6 dükkân, 10 şehir, 32 çeşit.",
+        ],
+      },
+    },
+  },
   islandx: {
     name: 'IslandX',
     icon: '/waitlist-icons/islandx.png',
@@ -148,10 +226,13 @@ export function gamePath(game: GameId, locale: WaitlistLocale) {
 }
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
+// Turkish genitive endings follow the last vowel of the name.
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın' };
+
 function swap<T extends Record<string, unknown>>(obj: T, name: string): T {
   const out: Record<string, unknown> = {};
   for (const [k, v] of Object.entries(obj)) {
-    out[k] = typeof v === 'string' ? v.split('CrownX').join(name) : Array.isArray(v) ? v.map((x) => (typeof x === 'string' ? x.split('CrownX').join(name) : x)) : v;
+    out[k] = typeof v === 'string' ? v.split('CrownX’in').join(name + (GENITIVE[name] ?? '’in')).split('CrownX').join(name) : Array.isArray(v) ? v.map((x) => (typeof x === 'string' ? x.split('CrownX').join(name) : x)) : v;
   }
   return out as T;
 }

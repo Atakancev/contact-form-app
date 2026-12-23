@@ -15,6 +15,12 @@ export type Site = {
   legal: { label: string; href: string }[];
 };
 
+const UI = {
+  en: { join: "Join the waitlist", also: "Waitlist also in", why: "Why", shots: "All screenshots", by: "by", made: "made by", support: "Support", faq: "FAQ" },
+  tr: { join: "Listeye katıl", also: "Bekleme listesi:", why: "Neden", shots: "Bütün ekran görüntüleri", by: "·", made: "yapan:", support: "Destek", faq: "Sık sorulanlar" },
+};
+const LANG_NAME = { en: "English", de: "Deutsch", tr: "Türkçe" };
+
 const WAITLIST = "https://kurzai.com/waitlist";
 function waitlist(g: GameData, site: SiteId, lang: "en" | "de" | "tr" = "en") {
   const base = g.slug === "crownx" ? "https://kurzai.com/crownx-waitlist" : `${WAITLIST}/${g.slug}`;
@@ -33,7 +39,7 @@ export function gameMetadata(slug: GameSlug): Metadata {
     keywords: g.keywords,
     authors: [{ name: "Atakan Cevik", url: MAIN_HOST }],
     alternates: { canonical: url },
-    openGraph: { title: g.ogTitle, description: g.ogDescription, url, siteName: g.name, type: "website",
+    openGraph: { title: g.ogTitle, description: g.ogDescription, url, siteName: g.name, type: "website", locale: g.lang === "tr" ? "tr_TR" : "en_US",
       images: [{ url: og, width: 1200, height: 630, alt: g.name }] },
     twitter: { card: "summary_large_image", title: g.ogTitle, description: g.ogDescription, images: [og] },
     robots: { index: true, follow: true },
@@ -67,7 +73,9 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   // ck-labs.de already wraps every page in <main>.
   const Root = site.id === "cklabs" ? "div" : "main";
   const soon = g.status === "soon";
-  const mainCta = soon ? waitlist(g, site.id) : g.ctas[0].href!;
+  const lang = g.lang ?? "en";
+  const ui = UI[lang];
+  const mainCta = soon ? waitlist(g, site.id, lang) : g.ctas[0].href!;
   const barLinks: StoreLink[] = [
     ...(soon ? [{ kind: "waitlist" as const, href: mainCta }] : []),
     ...g.ctas.flatMap((c) => {
@@ -88,7 +96,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       ...(g.downloadUrl ? { downloadUrl: g.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
       ...(g.sameAs ? { sameAs: g.sameAs } : {}),
       author: { "@type": "Person", name: "Atakan Cevik", url: MAIN_HOST },
-      inLanguage: "en", "@id": ld("game"),
+      inLanguage: lang, "@id": ld("game"),
       publisher: { "@type": "Organization", "@id": "https://www.ck-labs.de/#organization", name: "CK Labs", url: "https://www.ck-labs.de" },
       screenshot: g.shotAlt.map((_, i) => `${MAIN_HOST}${shot(i + 1)}`),
     },
@@ -102,13 +110,13 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   ];
 
   return (
-    <Root lang="en" className={s.page} data-brand={g.slug} style={vars}>
+    <Root lang={lang} className={s.page} data-brand={g.slug} style={vars}>
       <BrandFonts slug={g.slug} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <nav className={s.nav}>
         <a href={site.home.href} className={s.back}><Arrow dir="left" /> {site.home.label}</a>
-        <a href={mainCta} className={s.navCta}>{soon ? "Join the waitlist" : g.ctas[0].label}</a>
+        <a href={mainCta} className={s.navCta}>{soon ? ui.join : g.ctas[0].label}</a>
       </nav>
 
       <header className={s.hero}>
@@ -125,7 +133,10 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
             <div className={s.ctas}>{g.ctas.map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}</div>
             {soon && (
               <p className={s.langs}>
-                Waitlist also in <a href={waitlist(g, site.id, "de")}>Deutsch</a> · <a href={waitlist(g, site.id, "tr")}>Türkçe</a>
+                {ui.also}{" "}
+                {(["en", "de", "tr"] as const).filter((l) => l !== lang).map((l, i) => (
+                  <span key={l}>{i > 0 && " · "}<a href={waitlist(g, site.id, l)}>{LANG_NAME[l]}</a></span>
+                ))}
               </p>
             )}
           </div>
@@ -141,7 +152,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
         </div>
       </header>
 
-      <section className={s.promises} aria-label={`Why ${g.name}`}>
+      <section className={s.promises} aria-label={`${ui.why} ${g.name}`}>
         {g.promises.map((p) => (
           <div key={p.title} className={s.promise}>
             <Image src={asset(g, `icons/${p.icon}.webp`)} alt="" width={64} height={64} className={s.pIcon} />
@@ -166,7 +177,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       ))}
 
       <section className={s.gallerySec}>
-        <h2 className={s.h2}><Headline slug={g.slug}>All screenshots</Headline></h2>
+        <h2 className={s.h2}><Headline slug={g.slug}>{ui.shots}</Headline></h2>
         <div className={s.gallery}>
           {g.shotAlt.map((alt, i) => (
             <a key={i} href={shot(i + 1)} className={s.gItem} target="_blank" rel="noopener">
@@ -205,7 +216,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       )}
 
       <section className={s.faq}>
-        <h2 className={s.h2}>FAQ</h2>
+        <h2 className={s.h2}>{ui.faq}</h2>
         {g.faq.map((f) => (
           <details key={f.q} className={s.qa}>
             <summary>{f.q}</summary>
@@ -215,14 +226,14 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       </section>
 
       <footer className={s.footer}>
-        <span>{g.name} by <a href="https://www.ck-labs.de">CK Labs</a> · made by <a href={MAIN_HOST}>Atakan Cevik</a></span>
+        <span>{g.name} {ui.by} <a href="https://www.ck-labs.de">CK Labs</a> · {ui.made} <a href={MAIN_HOST}>Atakan Cevik</a></span>
         <span>
-          {[...(g.support ? [{ label: "Support", href: g.support }] : []), ...site.legal].map((l, i) => (
+          {[...(g.support ? [{ label: ui.support, href: g.support }] : []), ...site.legal].map((l, i) => (
             <span key={l.href}>{i > 0 && " · "}<a href={l.href}>{l.label}</a></span>
           ))}
         </span>
       </footer>
-      <StoreBar icon={asset(g, "icon.jpg")} name={g.name} note={g.claim} links={barLinks} />
+      <StoreBar icon={asset(g, "icon.jpg")} name={g.name} note={g.claim} links={barLinks} lang={lang} />
     </Root>
   );
 }

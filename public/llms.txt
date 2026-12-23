@@ -33,6 +33,8 @@ Start on the street, take on jobs, join a Family, fly between 9 countries to tra
 - [CrownX](https://www.atakancevik.com/crownx): medieval kingdom strategy game, waitlist open
 - [CountFit Online](https://www.atakancevik.com/countfit-online): fitness app that feels like a game, waitlist open
 - [Lilly's Grove](https://www.atakancevik.com/lillys-grove): cozy garden game, waitlist open
+- [Lilly's Restaurant](https://www.atakancevik.com/lillys-restaurant): cozy restaurant and cooking game, waitlist open
+- [Dönerci Ata](https://www.atakancevik.com/donerci-ata): funny döner restaurant game in Turkish, plays offline, no forced ads, waitlist open
 - [IslandX](https://www.atakancevik.com/islandx): chat and dance island, waitlist open
 - [CountFit](https://www.atakancevik.com/countfit): sets and reps tracker for iPhone
 - [Memori](https://www.atakancevik.com/memori): offline daily selfie journal for iPhone
