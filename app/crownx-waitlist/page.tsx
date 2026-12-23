@@ -1,7 +1,8 @@
 import WaitlistPage, { waitlistMetadata } from './WaitlistPage';
+import { visitorLocale } from './locale';
 
-export const metadata = waitlistMetadata('en');
+export const generateMetadata = async () => waitlistMetadata(await visitorLocale('crownx'));
 
-export default function CrownXWaitlist() {
-  return <WaitlistPage locale="en" />;
+export default async function CrownXWaitlist() {
+  return <WaitlistPage locale={await visitorLocale('crownx')} />;
 }

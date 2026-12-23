@@ -220,10 +220,8 @@ export const GAMES: Record<GameId, Game> = {
 export const isGame = (v: unknown): v is GameId => typeof v === 'string' && v in GAMES;
 export const toGame = (v: unknown): GameId => (isGame(v) ? v : 'crownx');
 
-export function gamePath(game: GameId, locale: WaitlistLocale) {
-  const base = game === 'crownx' ? '/crownx-waitlist' : `/waitlist/${game}`;
-  return locale === 'en' ? base : `${base}/${locale}`;
-}
+// One address per game; the page shows in the visitor's language (see locale.ts).
+export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist' : `/waitlist/${game}`);
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.

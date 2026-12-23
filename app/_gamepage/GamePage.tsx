@@ -16,15 +16,15 @@ export type Site = {
 };
 
 const UI = {
-  en: { join: "Join the waitlist", also: "Waitlist also in", why: "Why", shots: "All screenshots", by: "by", made: "made by", support: "Support", faq: "FAQ" },
-  tr: { join: "Listeye katıl", also: "Bekleme listesi:", why: "Neden", shots: "Bütün ekran görüntüleri", by: "·", made: "yapan:", support: "Destek", faq: "Sık sorulanlar" },
+  en: { join: "Join the waitlist", why: "Why", shots: "All screenshots", by: "by", made: "made by", support: "Support", faq: "FAQ" },
+  tr: { join: "Listeye katıl", why: "Neden", shots: "Bütün ekran görüntüleri", by: "·", made: "yapan:", support: "Destek", faq: "Sık sorulanlar" },
 };
-const LANG_NAME = { en: "English", de: "Deutsch", tr: "Türkçe" };
 
+// One waitlist address per game. The page itself picks the visitor's language.
 const WAITLIST = "https://kurzai.com/waitlist";
-function waitlist(g: GameData, site: SiteId, lang: "en" | "de" | "tr" = "en") {
+function waitlist(g: GameData, site: SiteId) {
   const base = g.slug === "crownx" ? "https://kurzai.com/crownx-waitlist" : `${WAITLIST}/${g.slug}`;
-  return `${base}${lang === "en" ? "" : `/${lang}`}?src=${site}-${g.slug}`;
+  return `${base}?src=${site}-${g.slug}`;
 }
 export const canonicalUrl = (g: GameData) => `${MAIN_HOST}${g.route}`;
 const asset = (g: GameData, f: string) => `/games/${g.slug}/${f}`;
@@ -49,7 +49,7 @@ export function gameMetadata(slug: GameSlug): Metadata {
 }
 
 function Cta({ c, g, site }: { c: GameData["ctas"][number]; g: GameData; site: SiteId }) {
-  const href = c.waitlist ? waitlist(g, site, c.waitlist) : c.href!;
+  const href = c.waitlist ? waitlist(g, site) : c.href!;
   const store = storeKind(c.href);
   return (
     <a href={href} className={c.primary ? s.primary : s.secondary} rel={c.waitlist ? undefined : "noopener"}>
@@ -75,7 +75,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   const soon = g.status === "soon";
   const lang = g.lang ?? "en";
   const ui = UI[lang];
-  const mainCta = soon ? waitlist(g, site.id, lang) : g.ctas[0].href!;
+  const mainCta = soon ? waitlist(g, site.id) : g.ctas[0].href!;
   const barLinks: StoreLink[] = [
     ...(soon ? [{ kind: "waitlist" as const, href: mainCta }] : []),
     ...g.ctas.flatMap((c) => {
@@ -131,14 +131,6 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
             <p className={s.claim}><Headline slug={g.slug}>{g.claim}</Headline></p>
             <p className={s.lead}>{g.lead}</p>
             <div className={s.ctas}>{g.ctas.map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}</div>
-            {soon && (
-              <p className={s.langs}>
-                {ui.also}{" "}
-                {(["en", "de", "tr"] as const).filter((l) => l !== lang).map((l, i) => (
-                  <span key={l}>{i > 0 && " · "}<a href={waitlist(g, site.id, l)}>{LANG_NAME[l]}</a></span>
-                ))}
-              </p>
-            )}
           </div>
           <div className={s.heroArt}>
             {g.chars ? (

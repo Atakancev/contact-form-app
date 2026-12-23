@@ -1,19 +1,22 @@
 import { notFound } from 'next/navigation';
 import WaitlistPage, { waitlistMetadata } from '../../crownx-waitlist/WaitlistPage';
 import { OTHER_GAMES, GameId } from '../../crownx-waitlist/games';
-
-export const dynamicParams = false;
-export const generateStaticParams = () => OTHER_GAMES.map((game) => ({ game }));
+import { visitorLocale } from '../../crownx-waitlist/locale';
 
 type Props = { params: Promise<{ game: string }> };
 
-export async function generateMetadata({ params }: Props) {
-  const { game } = await params;
-  return waitlistMetadata('en', game as GameId);
-}
-
-export default async function GameWaitlist({ params }: Props) {
+async function gameFrom({ params }: Props): Promise<GameId> {
   const { game } = await params;
   if (!(OTHER_GAMES as readonly string[]).includes(game)) notFound();
-  return <WaitlistPage locale="en" game={game as GameId} />;
+  return game as GameId;
+}
+
+export async function generateMetadata(props: Props) {
+  const game = await gameFrom(props);
+  return waitlistMetadata(await visitorLocale(game), game);
+}
+
+export default async function GameWaitlist(props: Props) {
+  const game = await gameFrom(props);
+  return <WaitlistPage locale={await visitorLocale(game)} game={game} />;
 }

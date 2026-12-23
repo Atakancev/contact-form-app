@@ -59,7 +59,6 @@
   box-shadow: 0 5px 0 var(--secShadow);
 }
 .primary:hover, .secondary:hover { transform: translateY(-2px); }
-.langs { margin-top: 16px; font-size: 14px; color: var(--muted); }
 
 .heroArt { position: relative; display: flex; justify-content: center; }
 .heroShot {

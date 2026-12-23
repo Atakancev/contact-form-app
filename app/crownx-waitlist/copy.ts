@@ -4,10 +4,6 @@ export const WAITLIST_LOCALES: WaitlistLocale[] = ['en', 'de', 'tr'];
 
 export const PLAY_CLOSED_TEST_URL = 'https://play.google.com/apps/testing/com.cklabs.crownx';
 
-export function waitlistPath(locale: WaitlistLocale) {
-  return locale === 'en' ? '/crownx-waitlist' : `/crownx-waitlist/${locale}`;
-}
-
 type Copy = {
   metaTitle: string;
   metaDescription: string;

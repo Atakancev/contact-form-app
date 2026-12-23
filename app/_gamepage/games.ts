@@ -4,7 +4,7 @@ export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
   | "lillys-restaurant" | "donerci-ata";
 
-type Cta = { label: string; href?: string; waitlist?: "en" | "de" | "tr"; primary?: boolean };
+type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
   bg: [string, string, string]; accent: string; accent2: string; title1: string; titleShadow: string;
   ink: string; muted: string; panel: string; line: string; btnInk: string; btnShadow: string;
@@ -26,14 +26,10 @@ export type GameData = {
 };
 
 const waitlistCtas = (playTest?: string): Cta[] => [
-  { label: "Join the waitlist", waitlist: "en", primary: true },
+  { label: "Join the waitlist", waitlist: true, primary: true },
   ...(playTest ? [{ label: "Android closed test", href: playTest }] : []),
 ];
-const finalWaitlist: Cta[] = [
-  { label: "Join the waitlist (EN)", waitlist: "en", primary: true },
-  { label: "Warteliste (DE)", waitlist: "de" },
-  { label: "Bekleme listesi (TR)", waitlist: "tr" },
-];
+const finalWaitlist: Cta[] = [{ label: "Join the waitlist", waitlist: true, primary: true }];
 
 const TYCOONX_IOS = "https://apps.apple.com/app/id6755660496";
 const TYCOONX_PLAY = "https://play.google.com/store/apps/details?id=com.tyconx.app";
@@ -348,7 +344,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     ogDescription: "Döneri sen kes, dürümü sen sar, eti kediden koru. Zorla reklam yok, internetsiz oynanır. Bekleme listesine katıl.",
     badge: "Çok yakında · Listeye katıl", claim: "Dükkân küçük, bıyık büyük.",
     lead: "Ata'nın hayali bir dönerci dükkânıydı. Kimse inanmadı. Şimdi dolap kadar bir büfesi, 60.000₺ borcu ve et karşılığı çalışan bir kedisi var. Gerisi sende.",
-    ctas: [{ label: "Bekleme listesine katıl", waitlist: "tr", primary: true }],
+    ctas: [{ label: "Bekleme listesine katıl", waitlist: true, primary: true }],
     promises: [
       { icon: "noads", title: "Zorla reklam yok", text: "Bonus videosu sadece sen istersen açılır." },
       { icon: "offline", title: "İnternetsiz oynanır", text: "Metroda, köyde, uçakta. İnternet çekmese de döner döner." },
@@ -368,11 +364,7 @@ export const GAMES: Record<GameSlug, GameData> = {
     shotAlt: ["Dönerci Ata: Dükkân küçük, bıyık büyük. Zorla reklam yok, internetsiz oynanır", "Zorla reklam yok: televizyon sen istersen açılır", "Döner döner, sen kesersin", "Ayranı biraz fazla kaçırdık", "İnternet çekmese de döner döner", "Annen soruyor: Hayriye kim?", "Uzaylı da aç, sultan da", "Eti yine kedi çaldı", "Adana'da şalgam, Bursa'da İskender", "Bugün dolap, yarın saray: 6 dükkân, 10 şehir, 50 seviye"],
     heroBack: 10, chars: true,
     finalTitle: "Gel, çay koyduk.", finalText: "Dönerci Ata çıktığında tek bir e-posta atarız. Spam yok, istediğin an listeden çıkarsın.",
-    finalCtas: [
-      { label: "Bekleme listesi (TR)", waitlist: "tr", primary: true },
-      { label: "Warteliste (DE)", waitlist: "de" },
-      { label: "Waitlist (EN)", waitlist: "en" },
-    ],
+    finalCtas: [{ label: "Bekleme listesine katıl", waitlist: true, primary: true }],
     faq: [
       { q: "Dönerci Ata nedir?", a: "Dönerci Ata, telefonda oynanan komik bir dönerci oyunu. Döneri kendin kesersin, dürümü sararsın, müşterilere bakarsın ve dolap kadar büfeyi Döner Sarayı'na kadar büyütürsün." },
       { q: "Oyunda zorla reklam var mı?", a: "Hayır. Bonus videosu sadece sen istersen açılır." },

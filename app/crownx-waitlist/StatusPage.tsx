@@ -16,7 +16,7 @@ export default function StatusPage({ locale, game = 'crownx', title, body, back,
         <p className="mt-4 text-lg text-zinc-300">{body}</p>
         {children}
         <p className="mt-10 text-sm">
-          <a className="text-amber-300 underline" href={gamePath(game, locale)}>{back}</a>
+          <a className="text-amber-300 underline" href={gamePath(game)}>{back}</a>
         </p>
       </div>
     </main>

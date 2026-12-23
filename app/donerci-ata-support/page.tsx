@@ -11,7 +11,7 @@ const support: Support = {
   ],
   links: [
     { label: "Dönerci Ata hakkında", href: "https://www.atakancevik.com/donerci-ata" },
-    { label: "Bekleme listesi", href: "/waitlist/donerci-ata/tr" },
+    { label: "Bekleme listesi", href: "/waitlist/donerci-ata" },
     { label: "Gizlilik", href: "/donerci-ata-privacy-policy" },
   ],
   helpTitle: "Yazmadan önce",
