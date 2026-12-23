@@ -24,12 +24,12 @@ Start from zero, build supply chains with 400+ products, run a company with real
 
 Start on the street, take on jobs, join a Family, fly between 9 countries to trade and fight your way up the leaderboard against other players.
 
-- Where to play: App Store: https://apps.apple.com/app/id6744557816
+- Where to play: App Store: https://apps.apple.com/app/id6744557816, Google Play: https://play.google.com/store/apps/details?id=com.ata.mafiax
 
 ## All games and apps
 
 - [TycoonX](https://www.atakancevik.com/tycoonx): free multiplayer tycoon game for iPhone and Android
-- [MafiaX](https://www.atakancevik.com/mafia-x): free online mafia RPG for iPhone, 18+
+- [MafiaX](https://www.atakancevik.com/mafia-x): free online mafia RPG for iPhone and Android, 18+
 - [CrownX](https://www.atakancevik.com/crownx): medieval kingdom strategy game, waitlist open
 - [CountFit Online](https://www.atakancevik.com/countfit-online): fitness app that feels like a game, waitlist open
 - [Lilly's Grove](https://www.atakancevik.com/lillys-grove): cozy garden game, waitlist open

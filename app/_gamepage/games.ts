@@ -34,6 +34,7 @@ const finalWaitlist: Cta[] = [{ label: "Join the waitlist", waitlist: true, prim
 const TYCOONX_IOS = "https://apps.apple.com/app/id6755660496";
 const TYCOONX_PLAY = "https://play.google.com/store/apps/details?id=com.tyconx.app";
 const MAFIAX_IOS = "https://apps.apple.com/us/app/mafia-x-crime-empire-rpg/id6744557816";
+const MAFIAX_PLAY = "https://play.google.com/store/apps/details?id=com.ata.mafiax";
 const CROWNX_TEST = "https://play.google.com/apps/testing/com.cklabs.crownx";
 
 export const GAMES: Record<GameSlug, GameData> = {
@@ -140,13 +141,13 @@ export const GAMES: Record<GameSlug, GameData> = {
   mafiax: {
     slug: "mafiax", name: "MafiaX", route: "/mafia-x", status: "live",
     metaTitle: "MafiaX: Crime Empire RPG, Build Your Mafia Empire",
-    description: "MafiaX is a free online mafia RPG for iPhone. Buy property, gear up, train, pull off art heists and fight family wars against real players.",
-    keywords: ["MafiaX", "Mafia X", "mafia game iOS", "crime RPG iPhone", "online mafia strategy", "gang game", "crime empire RPG", "family wars"],
+    description: "MafiaX is a free online mafia RPG for iPhone and Android. Buy property, gear up, train, pull off art heists and fight family wars against real players.",
+    keywords: ["MafiaX", "Mafia X", "mafia game iOS", "mafia game Android", "crime RPG iPhone", "online mafia strategy", "gang game", "crime empire RPG", "family wars"],
     ogTitle: "MafiaX: Build your empire",
-    ogDescription: "Property, family, power. Gear up, fight family wars and rule the city. Free on iPhone.",
-    badge: "Free on iPhone", claim: "Property · Family · Power",
+    ogDescription: "Property, family, power. Gear up, fight family wars and rule the city. Free on iPhone and Android.",
+    badge: "Free on iPhone and Android", claim: "Property · Family · Power",
     lead: "An online mafia strategy RPG. Gear up, own the city one property at a time, train your inner circle and fight rival families for casino dominance. Every move, every opportunity.",
-    ctas: [{ label: "App Store", href: MAFIAX_IOS, primary: true }],
+    ctas: [{ label: "App Store", href: MAFIAX_IOS, primary: true }, { label: "Google Play", href: MAFIAX_PLAY }],
     promises: [
       { icon: "players", title: "Real players", text: "Every rival and every ally is a real person." },
       { icon: "diamond", title: "Free to play", text: "Download free. VIP and Diamonds are optional." },
@@ -165,15 +166,15 @@ export const GAMES: Record<GameSlug, GameData> = {
     ],
     shotAlt: ["MafiaX: Build your empire. Property, family, power", "Gear up, take control: your empire, your rules", "Build your empire: own the city, one property at a time", "Build your empire: property, income, power", "Train your inner circle: strength, skill, respect", "Claim the masterpiece: every second counts", "Family wars: rival families, casino dominance", "Track every turn: live prices, real-time momentum", "Own the open road: take your empire further", "Rule your empire: every move, every opportunity"],
     heroBack: 7,
-    finalTitle: "Rule your empire", finalText: "Free to download on iPhone and iPad.",
+    finalTitle: "Rule your empire", finalText: "Free to download on iPhone, iPad and Android.",
     faq: [
-      { q: "What is MafiaX?", a: "MafiaX is a free online mafia strategy RPG for iPhone. You buy property, gear up, train, pull off heists, trade crypto and fight in family wars against real players." },
+      { q: "What is MafiaX?", a: "MafiaX is a free online mafia strategy RPG for iPhone and Android. You buy property, gear up, train, pull off heists, trade crypto and fight in family wars against real players." },
       { q: "Is MafiaX free?", a: "Yes, MafiaX is free to download and play. Optional purchases are a VIP subscription with time-saving perks and Diamonds, which work as shortcuts: leave prison early, skip a task cooldown, refill health and energy or land a flight early. Optional rewarded ads give free health or energy." },
       { q: "Who can play MafiaX?", a: "MafiaX is for players aged 18 and over." },
       { q: "Do I play against real people?", a: "Yes. Rivals, families and allies are real players." },
-      { q: "Where can I download MafiaX?", a: "MafiaX is free on the App Store for iPhone and iPad." },
+      { q: "Where can I download MafiaX?", a: "MafiaX is free on the App Store for iPhone and iPad, and on Google Play for Android." },
     ],
-    os: "iOS", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS], support: "https://kurzai.com/mafiax-support", iosAppId: "6744557816",
+    os: "iOS, Android", genre: ["Strategy", "RPG"], playMode: "MultiPlayer", downloadUrl: [MAFIAX_IOS, MAFIAX_PLAY], support: "https://kurzai.com/mafiax-support", iosAppId: "6744557816",
     theme: { bg: ["#2a0a0a", "#0d0606", "#050303"], accent: "#e3b04b", accent2: "#b8862b", title1: "#fff1c9", titleShadow: "#3d0000", ink: "#f3ece0", muted: "#b9ad99", panel: "rgba(30,14,12,.82)", line: "rgba(227,176,75,.25)", btnInk: "#1a0e00", btnShadow: "#6b4a10", sec: ["#b3261e", "#7a110c", "#3a0503"], secInk: "#ffffff" },
   },
 
