@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import ContactForm from './ContactForm';
 
 type Link = { label: string; href: string };
@@ -16,7 +17,7 @@ export type Support = {
 
 export const supportMetadata = (s: Support): Metadata => ({ title: s.title, description: s.description });
 
-export default function SupportPage({ support: s }: { support: Support }) {
+export default function SupportPage({ support: s, children }: { support: Support; children?: ReactNode }) {
   return (
     <main lang={s.language ?? 'en'} className="flex-1 bg-[#0a0a0a] text-white">
       <div className="mx-auto max-w-lg px-4 pt-16 pb-10">
@@ -31,6 +32,7 @@ export default function SupportPage({ support: s }: { support: Support }) {
           {s.links.map((l) => <a key={l.href} href={l.href} className="text-indigo-400 transition hover:text-indigo-300">{l.label}</a>)}
         </nav>
       </div>
+      {children}
       <ContactForm initialProject={s.project} language={s.language} />
     </main>
   );

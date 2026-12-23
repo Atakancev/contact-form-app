@@ -1,3 +1,4 @@
+import GameList from './GameList';
 import SupportPage, { supportMetadata, type Support } from './SupportPage';
 
 const support: Support = {
@@ -34,7 +35,7 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <SupportPage support={support} />
+      <SupportPage support={support}><GameList /></SupportPage>
     </>
   );
 }
