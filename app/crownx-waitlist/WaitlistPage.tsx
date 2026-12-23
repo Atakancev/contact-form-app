@@ -74,7 +74,7 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
         <ul className="mt-6 space-y-2 text-zinc-300">
           {t.points.map((p) => (
             <li key={p} className="flex gap-3">
-              <Image src={`/games/${game}/icons/bullet.webp`} alt="" width={22} height={22} className="mt-0.5 h-[22px] w-[22px] shrink-0" />
+              <Image src={`/games/${game}/icons/bullet.webp`} alt="" width={22} height={22} loading="eager" className="mt-0.5 h-[22px] w-[22px] shrink-0" />
               <span>{p}</span>
             </li>
           ))}

@@ -39,7 +39,7 @@ export default function StoreBar({ icon, name, note, links, lang = "en" }: {
   return (
     <aside data-storebar className={s.bar} aria-label={`${t.bar} ${name}`}>
       <div className={s.inner}>
-        <Image src={icon} alt="" width={46} height={46} className={s.icon} />
+        <Image src={icon} alt="" width={46} height={46} loading="eager" className={s.icon} />
         <div className={s.text}><strong>{name}</strong><span>{note}</span></div>
         <div className={s.links}>
           {links.map((l) => (
