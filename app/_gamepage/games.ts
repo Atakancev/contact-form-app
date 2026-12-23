@@ -122,8 +122,8 @@ export const GAMES: Record<GameSlug, GameData> = {
       { label: "Reddit", href: "https://www.reddit.com/r/TycoonX/" }, { label: "Discord", href: "https://discord.gg/9hyZXmAW7" },
     ],
     guides: { hub: "https://www.ck-labs.de/updates/index.html", items: [
-      { title: "What is the best multiplayer tycoon game?", href: "https://www.atakancevik.com/updates/en/best-multiplayer-tycoon-game.html", cover: "/updates/assets/cover-best-multiplayer-tycoon-game.jpg" },
-      { title: "TycoonX: run a real multiplayer company", href: "https://www.atakancevik.com/updates/en/tycoonx-multiplayer-company-game.html", cover: "/updates/assets/cover-tycoonx-multiplayer-company-game.jpg" },
+      { title: "What is the best multiplayer tycoon game?", href: "https://www.atakancevik.com/updates/en/best-multiplayer-tycoon-game.html", cover: "/updates/assets/cover-tycoonx-pool-1.jpg" },
+      { title: "TycoonX: run a real multiplayer company", href: "https://www.atakancevik.com/updates/en/tycoonx-multiplayer-company-game.html", cover: "/updates/assets/cover-tycoonx-pool-2.jpg" },
     ] },
     faq: [
       { q: "What is TycoonX?", a: "TycoonX is a free multiplayer tycoon game. You grow crops, make products and sell them to real players, run a company with real employees, and also paint, write, make music, fish and play mini games." },
