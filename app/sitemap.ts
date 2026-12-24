@@ -1,5 +1,4 @@
 import type { MetadataRoute } from 'next';
-import { localeOrder } from './tycoonx-legal/legal-locales';
 import { legalAlternates, type LegalDoc } from './tycoonx-legal/legal-metadata';
 
 const SITE = 'https://kurzai.com';
@@ -17,10 +16,8 @@ const PAGES = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // No lastModified: Google only trusts it when it is accurate, and priority/changefreq are ignored.
-  const legal = [undefined, ...DOCS].flatMap((doc) => {
-    const languages = legalAlternates(doc);
-    return [languages.en, ...localeOrder.map((l) => `${SITE}/tycoonx-legal/${l}${doc ? `/${doc}` : ''}`)]
-      .map((url) => ({ url, alternates: { languages } }));
-  });
+  // English legal pages only: the translations stay online and are linked by hreflang in the pages,
+  // but 121 of them hid the game pages from Google.
+  const legal = [undefined, ...DOCS].map((doc) => ({ url: legalAlternates(doc).en }));
   return [...PAGES.map((p) => ({ url: `${SITE}${p}` })), ...legal];
 }
