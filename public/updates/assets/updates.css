@@ -150,12 +150,13 @@ footer a{color:var(--muted)}
 .g-lillys-grove{--accent:#a5dc7a;--accent-ink:#16300a;--fd:"Lilita One","Lilita One TR",sans-serif;--wd:400;--fl:"Fredoka","Fredoka TR",sans-serif;--wl:600;--ls:0}
 .g-lillys-restaurant{--accent:#ff9483;--accent-ink:#3a0a04;--fd:"Lilita One","Lilita One TR",sans-serif;--wd:400;--fl:"Lilita One","Lilita One TR",sans-serif;--wl:400;--ls:0}
 .g-donerci-ata{--accent:#ff9f52;--accent-ink:#3a1400;--fd:"Fredoka","Fredoka TR",sans-serif;--wd:700;--fl:"Fredoka","Fredoka TR",sans-serif;--wl:700;--ls:0}
+.g-calmpunk{--accent:#7fe9f5;--accent-ink:#06122a;--fd:"Manrope",sans-serif;--wd:500;--fl:"Manrope",sans-serif;--wl:700;--ls:0}
 .g-islandx{--accent:#ff86c6;--accent-ink:#3a0524;--fd:"Nunito",sans-serif;--wd:900;--fl:"Nunito",sans-serif;--wl:800;--ls:0}
 .g-countfit-online{--accent:#3ee07a;--accent-ink:#03210f;--fd:"Nunito",sans-serif;--wd:900;--fl:"Nunito",sans-serif;--wl:900;--ls:0}
 .g-memori{--accent:#a3e635;--accent-ink:#102400;--fd:"Baloo 2",sans-serif;--wd:800;--fl:"Baloo 2",sans-serif;--wl:700;--ls:0}
 .g-countfit{--accent:#6ea0ff;--accent-ink:#04102e;--fd:"Manrope",sans-serif;--wd:700;--fl:"Manrope",sans-serif;--wl:700;--ls:0}
 .g-sosyal-trakya{--accent:#ff8f94;--accent-ink:#3b0a0e;--fd:"Nunito Sans",sans-serif;--wd:900;--fl:"Nunito Sans",sans-serif;--wl:800;--ls:0}
-:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya){font-synthesis:none}
-:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya) :is(h1,h2,h3,.name){font-family:var(--fd);font-weight:var(--wd);letter-spacing:var(--ls)}
-:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya) :is(.btn,.chip,.genre,summary){font-family:var(--fl);font-weight:var(--wl)}
+:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-calmpunk,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya){font-synthesis:none}
+:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-calmpunk,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya) :is(h1,h2,h3,.name){font-family:var(--fd);font-weight:var(--wd);letter-spacing:var(--ls)}
+:is(.g-lillys-grove,.g-lillys-restaurant,.g-donerci-ata,.g-calmpunk,.g-islandx,.g-countfit-online,.g-memori,.g-countfit,.g-sosyal-trakya) :is(.btn,.chip,.genre,summary){font-family:var(--fl);font-weight:var(--wl)}
 /* end waitlist games */
