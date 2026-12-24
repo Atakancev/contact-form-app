@@ -143,34 +143,34 @@ export const GAMES: Record<GameId, Game> = {
     text: {
       en: {
         metaTitle: 'CALMPUNK waitlist – relaxing driving game in 2100',
-        metaDescription: 'CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself, and you take over whenever you like. Join the waitlist for launch news.',
+        metaDescription: 'CALMPUNK is a relaxing driving game set in the year 2100. Let the car drive, or work as the last human taxi driver. Join the waitlist for launch news.',
         title: 'The car drives. You breathe.',
         lead: 'CALMPUNK is a calm night drive through the year 2100. The car drives itself, and you take over whenever you like. Leave your email and we will tell you when it launches.',
         points: [
           'One road across Europe, from neon cities to northern lights.',
-          'Let the car drive, share the wheel or do it all yourself.',
+          'New: work as the last human taxi driver. No ride comes twice.',
           'Pick people up and hear their story, or just drive. No game over.',
         ],
       },
       de: {
         metaTitle: 'CALMPUNK-Warteliste – ruhiges Fahrspiel im Jahr 2100',
-        metaDescription: 'CALMPUNK ist ein ruhiges Fahrspiel im Jahr 2100. Das Auto fährt von selbst, und du übernimmst, wann du willst. Trag dich in die Warteliste ein.',
+        metaDescription: 'CALMPUNK ist ein ruhiges Fahrspiel im Jahr 2100. Lass das Auto fahren oder arbeite als letzter Mensch am Taxisteuer. Trag dich in die Warteliste ein.',
         title: 'Das Auto fährt. Du atmest durch.',
         lead: 'CALMPUNK ist eine ruhige Nachtfahrt durch das Jahr 2100. Das Auto fährt von selbst, und du übernimmst, wann du willst. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.',
         points: [
           'Eine Straße quer durch Europa, von Neonstädten bis zu Nordlichtern.',
-          'Lass das Auto fahren, lenkt zusammen oder fahr ganz allein.',
+          'Neu: Fahr Taxi als letzter Mensch am Steuer. Keine Fahrt kommt zweimal.',
           'Nimm Leute mit und hör ihre Geschichte, oder fahr einfach. Kein Game over.',
         ],
       },
       tr: {
         metaTitle: 'CALMPUNK bekleme listesi – 2100’de sakin sürüş oyunu',
-        metaDescription: 'CALMPUNK, 2100 yılında geçen sakin bir sürüş oyunu. Araba kendi kendine gider, sen istediğin zaman direksiyona geçersin. Bekleme listesine katıl.',
+        metaDescription: 'CALMPUNK, 2100 yılında geçen sakin bir sürüş oyunu. Araba kendi gitsin ya da son insan taksi şoförü sen ol. Bekleme listesine katıl.',
         title: 'Araba kendi gider. Sen nefes al.',
         lead: 'CALMPUNK, 2100 yılında geçen sakin bir gece yolculuğu. Araba kendi kendine gider, sen istediğin zaman direksiyona geçersin. E-posta adresini bırak, çıktığında sana haber verelim.',
         points: [
           'Neon ışıklı şehirlerden kuzey ışıklarına, Avrupa’yı aşan tek bir yol.',
-          'İster araba kendi gitsin, ister birlikte sürün, ister tamamen sen sür.',
+          'Yeni: Son insan taksi şoförü sen ol. Hiçbir yolculuk iki kez gelmez.',
           'Yoldakileri al ve hikâyelerini dinle ya da sadece sür. Kaybetmek yok.',
         ],
       },

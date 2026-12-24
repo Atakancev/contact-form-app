@@ -69,7 +69,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
     "--secShadow": t.sec[2], "--secInk": t.secInk, "--bullet": `url(${asset(g, "icons/bullet.webp")})`,
     "--heroBg": `url(${asset(g, "bg.webp")})`,
   } as CSSProperties;
-  const shot = (n: number) => asset(g, `shot-${n}.webp`);
+  const shot = (n: number) => asset(g, `${g.shotName ?? "shot"}-${n}.webp`);
   // ck-labs.de already wraps every page in <main>.
   const Root = site.id === "cklabs" ? "div" : "main";
   const soon = g.status === "soon";

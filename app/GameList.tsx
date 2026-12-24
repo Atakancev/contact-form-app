@@ -13,7 +13,7 @@ const TEXT: Record<string, string> = {
   'lillys-restaurant': 'Cozy restaurant game',
   'donerci-ata': 'Funny döner shop game, in Turkish',
   islandx: 'Chat and dance island',
-  calmpunk: 'Relaxing drive in the year 2100',
+  calmpunk: 'Relaxing drive and taxi in the year 2100',
 };
 
 const games: Item[] = GAME_ORDER.map((slug) => ({

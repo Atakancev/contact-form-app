@@ -17,6 +17,8 @@ export type GameData = {
   promises: { icon: string; title: string; text: string }[];
   features: { shot: number; kicker: string; title: string; text: string; points: string[] }[];
   shotAlt: string[]; heroBack: number; chars?: boolean;
+  /** File name before the number (default "shot"). Change it when pictures are replaced, or caches keep the old ones. */
+  shotName?: string;
   finalTitle: string; finalText: string; finalCtas?: Cta[]; finalNote?: { text: string; link: string; href: string };
   socials?: { label: string; href: string }[];
   guides?: { hub: string; items: { title: string; href: string; cover: string }[] };
@@ -258,13 +260,13 @@ export const GAMES: Record<GameSlug, GameData> = {
 
   calmpunk: {
     slug: "calmpunk", name: "CALMPUNK", route: "/calmpunk", status: "soon",
-    metaTitle: "CALMPUNK: Relaxing Driving Game in the Year 2100",
-    description: "CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself across Europe, and you join in whenever you like. Join the waitlist.",
-    keywords: ["CALMPUNK", "relaxing driving game", "calm driving game", "self-driving car game", "night drive game", "endless driving game", "chill game", "cozy driving game", "story driving game", "CK Labs"],
+    metaTitle: "CALMPUNK: Relaxing Driving and Taxi Game in 2100",
+    description: "CALMPUNK is a relaxing driving game set in the year 2100. Let the car drive, work as the last human taxi driver or follow a story. Join the waitlist.",
+    keywords: ["CALMPUNK", "relaxing driving game", "taxi driver game", "futuristic taxi game", "calm driving game", "self-driving car game", "night drive game", "endless driving game", "cozy driving game", "story driving game", "CK Labs"],
     ogTitle: "CALMPUNK: The car drives. You breathe.",
-    ogDescription: "A calm night drive through the year 2100. Let the car drive, pick up people with a story, or take the wheel. Join the waitlist.",
+    ogDescription: "It is 2100 and you are the last human taxi driver. Pick up a vampire from accounting, follow a story or just drive. Join the waitlist.",
     badge: "Coming soon · Join the waitlist", claim: "The car drives. You breathe.",
-    lead: "A relaxing drive through the year 2100. Neon streets, quiet mountain roads and northern lights go by while the car does the driving. Take the wheel whenever you like.",
+    lead: "A relaxing drive through the year 2100. Let the car do the work, pick up people with a story, or start a shift as the last human taxi driver on the road.",
     ctas: waitlistCtas(),
     promises: [
       { icon: "wheel", title: "It drives itself", text: "Lean back and look out of the window. Touch to join in." },
@@ -273,20 +275,25 @@ export const GAMES: Record<GameSlug, GameData> = {
       { icon: "star", title: "Free to start", text: "One purchase opens everything. No subscription, no ads." },
     ],
     features: [
-      { shot: 5, kicker: "Touch to join in", title: "Let go. It drives.", text: "The car knows the way. Watch the evening light, or steer and speed up yourself. You choose who drives: the car, both of you or only you.", points: ["Let the car drive, share the wheel or drive alone", "One ring for speed, two sides to steer"] },
-      { shot: 3, kicker: "Story", title: "Somebody is waiting", text: "People stand by the road with a light in their hand. Stop, let them in and listen. Ride by ride they tell you about the Long Night, when all the lights went out.", points: ["Eight people with a story to tell", "Or choose Just drive and keep the road to yourself"] },
-      { shot: 4, kicker: "14 places in the year 2100", title: "One road across Europe", text: "Old cities with flying traffic, white villages by the sea and forests under the mountains. One road joins them all.", points: ["Big cities, coasts and mountains", "Famous sights as they look in 2100"] },
-      { shot: 2, kicker: "The city at night", title: "Neon and old stones", text: "Drive between glowing signs and glass towers towards a cathedral that is finished at last. Almost. The car has a dry joke for every place.", points: ["Cities full of lights and signs", "A car that talks to itself now and then"] },
-      { shot: 7, kicker: "Light and weather", title: "Pick a mood", text: "Blue hour, neon rain, deep night or white silence. Set light and weather in one tap, or let them drift by themselves.", points: ["Nine moods", "Sun, storm, fog and snow by hand"] },
+      { shot: 6, kicker: "Touch to join in", title: "Let go. It drives.", text: "The car knows the way. Watch the evening light, or steer and speed up yourself. You choose who drives: the car, both of you or only you.", points: ["Let the car drive, share the wheel or drive alone", "One ring for speed, two sides to steer"] },
+      { shot: 11, kicker: "Story · Taxi · Just drive", title: "Three ways to spend the night", text: "Pick up people and hear what happened to them. Drive a taxi and earn your tips. Or keep the road to yourself.", points: ["Choose on the first screen", "Change your mind whenever you like"] },
+      { shot: 3, kicker: "New: Taxi", title: "The last human taxi driver", text: "It is 2100, every car drives itself, and people pay extra for you. Two of them call, you take one. Maybe a vampire from accounting who has to see the dentist.", points: ["Compare the fare, the distance and the hurry", "Nobody you like? Ask for other calls"] },
+      { shot: 12, kicker: "No ride comes twice", title: "They talk. You answer.", text: "Your passengers tell you odd things, ask what you think and want small favours: honk, lights off, other music, no jolts. Drive the way they like and the tip grows.", points: ["New people, new reasons and new talk on every ride", "Stars show how they feel about your driving"] },
+      { shot: 13, kicker: "Your taxi", title: "Better seats, better tips", text: "A shift lasts as long as your battery. Spend what you earn on a longer shift, softer seats, a faster meter or a coffee machine.", points: ["Four upgrades with three steps each", "It is game money, never real money"] },
+      { shot: 4, kicker: "Story", title: "Somebody is waiting", text: "People stand by the road with a light in their hand. Stop, let them in and listen. Ride by ride they tell you about the Long Night, when all the lights went out.", points: ["Eight people and 25 rides", "Whoever you pass will wait for you again"] },
+      { shot: 5, kicker: "14 places in the year 2100", title: "One road across Europe", text: "Old cities with flying traffic, white villages by the sea and forests under the mountains. One road joins them all, and the car has a dry joke for every place.", points: ["Big cities, coasts and mountains", "Famous sights as they look in 2100"] },
+      { shot: 14, kicker: "Light and weather", title: "Pick a mood", text: "Blue hour, neon rain, deep night or white silence. Set light and weather in one tap, or let them drift by themselves.", points: ["Nine moods", "Sun, storm, fog and snow by hand"] },
       { shot: 8, kicker: "Far up north", title: "Stay up for the northern lights", text: "Some nights are worth staying awake for. Drive through the snow while the sky turns green above you.", points: ["Real day and night", "Snow, clouds and northern lights"] },
-      { shot: 9, kicker: "The car takes them for you", title: "Bring postcards", text: "When you pass a famous sight, the car takes a picture. Your album fills up while you drive.", points: ["41 sights to find", "The people you met are in the album too"] },
+      { shot: 9, kicker: "The car takes them for you", title: "Bring postcards", text: "When you pass a famous sight, the car takes a picture. Your album fills up while you drive, with the people you met and the passengers you drove.", points: ["41 sights to find", "An optional board for taxi money and kilometres"] },
     ],
-    shotAlt: ["CALMPUNK: The car drives. You breathe.", "The cathedral is finished. Almost: a night drive through the city in 2100", "Somebody is waiting: stop, and hear their story", "One road across Europe: 14 places in the year 2100", "Let go. It drives. Touch to join in", "Even the airport is open: a neon city gate at night", "Pick a mood: blue hour, neon rain, or let it drift", "Stay up for the northern lights", "Bring postcards: the car takes them for you", "CALMPUNK: no game over, a radio of its own, free to start"],
-    heroBack: 8,
+    shotName: "taxi-shot",
+    shotAlt: ["CALMPUNK: The car drives. You breathe.", "The cathedral is finished. Almost: a night drive through the city in 2100", "The last human taxi driver: choose between a vampire in accounting and the last wedding DJ", "Somebody is waiting: stop, and hear their story", "One road across Europe: 14 places in the year 2100", "Let go. It drives. Touch to join in", "Even the airport is open: a neon city gate at night", "Stay up for the northern lights", "Bring postcards: the car takes them for you", "CALMPUNK: no game over, a radio of its own, free to start", "Start screen with three ways to play: Story, Taxi and Just drive", "A vampire in the taxi asks: Am I a difficult passenger? You choose the answer", "Taxi upgrades: bigger battery, softer seats, faster meter, coffee machine", "Pick a mood: blue hour, neon rain, or let it drift"],
+    heroBack: 3,
     finalTitle: "Ready when you are", finalText: "Get one email when CALMPUNK launches. No spam, unsubscribe any time.", finalCtas: finalWaitlist,
     faq: [
       { q: "What is CALMPUNK?", a: "CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself along one road across Europe, and you can take the wheel whenever you like." },
       { q: "Do I have to drive?", a: "No. The car drives by default. You can touch to join in, share the wheel with the car or drive completely on your own." },
+      { q: "How does the taxi mode work?", a: "Two people call and you choose one. You pick them up, talk, do small favours and get paid at the end, with a bigger tip if they liked the ride. A shift lasts as long as your battery, about 13 minutes at the start." },
       { q: "Is there a story?", a: "Yes, if you want one. In Story mode people wait by the road, get in and tell you about the Long Night. In Just drive the road is all yours." },
       { q: "Is CALMPUNK free?", a: "It is free to start. One single purchase opens everything. There is no subscription and there are no ads." },
       { q: "When can I play?", a: "CALMPUNK is not out yet. It is planned for iPhone, iPad and Android. Join the waitlist and we will email you when it launches." },

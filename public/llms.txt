@@ -50,7 +50,7 @@ Dönerci Ata is a funny döner restaurant game in Turkish. Ata has a kiosk the s
 
 ## CALMPUNK – Relaxing driving game
 
-CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself along one road across Europe, and you take the wheel whenever you like. People by the road get in and tell their story, or you just drive. No game over. Free to start, one purchase opens everything, no subscription and no ads.
+CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself along one road across Europe, and you take the wheel whenever you like. Three ways to play: Story (people by the road get in and tell what happened), Taxi (you are the last human taxi driver, and no ride comes twice) and Just drive. No game over. Free to start, one purchase opens everything, no subscription and no ads.
 
 - Where to play: not released yet, join the waitlist: https://kurzai.com/waitlist/calmpunk
 
@@ -94,7 +94,7 @@ Sosyal Trakya is a local social network for Edirne, Kırklareli and Tekirdağ in
 - [Lilly's Restaurant](https://www.atakancevik.com/lillys-restaurant): cozy restaurant and cooking game, waitlist open
 - [Dönerci Ata](https://www.atakancevik.com/donerci-ata): funny döner restaurant game in Turkish, plays offline, no forced ads, waitlist open
 - [IslandX](https://www.atakancevik.com/islandx): chat and dance island, waitlist open
-- [CALMPUNK](https://www.atakancevik.com/calmpunk): relaxing self-driving game set in the year 2100, waitlist open
+- [CALMPUNK](https://www.atakancevik.com/calmpunk): relaxing driving game set in the year 2100, with a story and a taxi mode, waitlist open
 - [CountFit](https://www.atakancevik.com/countfit): sets and reps tracker for iPhone
 - [Memori](https://www.atakancevik.com/memori): offline daily selfie journal for iPhone
 - [Sosyal Trakya](https://www.atakancevik.com/sosyal-trakya): local social network for Edirne, Kırklareli and Tekirdağ in Thrace, Turkey, on iPhone and Android (formerly Sosyal Keşan)
