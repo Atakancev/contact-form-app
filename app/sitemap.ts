@@ -17,7 +17,7 @@ const PAGES = [
 export default function sitemap(): MetadataRoute.Sitemap {
   // No lastModified: Google only trusts it when it is accurate, and priority/changefreq are ignored.
   // English legal pages only: the translations stay online and are linked by hreflang in the pages,
-  // but 121 of them hid the game pages from Google.
+  // but 125 of them crowded out the other pages here.
   const legal = [undefined, ...DOCS].map((doc) => ({ url: legalAlternates(doc).en }));
   return [...PAGES.map((p) => ({ url: `${SITE}${p}` })), ...legal];
 }
