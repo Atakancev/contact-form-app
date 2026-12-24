@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -256,6 +256,44 @@ export const GAMES: Record<GameSlug, GameData> = {
     theme: { bg: ["#fff7d9", "#ffeac2", "#fbe0b0"], accent: "#ff8a5b", accent2: "#e8553a", title1: "#ffd166", titleShadow: "#8a4a1c", ink: "#4a3222", muted: "#7a5a43", panel: "rgba(255,255,255,.78)", line: "rgba(138,74,28,.2)", btnInk: "#4a2410", btnShadow: "#b5542a", sec: ["#7cc36b", "#4f9a3f", "#2f6a25"], secInk: "#ffffff" },
   },
 
+  calmpunk: {
+    slug: "calmpunk", name: "CALMPUNK", route: "/calmpunk", status: "soon",
+    metaTitle: "CALMPUNK: Relaxing Driving Game in the Year 2100",
+    description: "CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself across Europe, and you join in whenever you like. Join the waitlist.",
+    keywords: ["CALMPUNK", "relaxing driving game", "calm driving game", "self-driving car game", "night drive game", "endless driving game", "chill game", "cozy driving game", "story driving game", "CK Labs"],
+    ogTitle: "CALMPUNK: The car drives. You breathe.",
+    ogDescription: "A calm night drive through the year 2100. Let the car drive, pick up people with a story, or take the wheel. Join the waitlist.",
+    badge: "Coming soon · Join the waitlist", claim: "The car drives. You breathe.",
+    lead: "A relaxing drive through the year 2100. Neon streets, quiet mountain roads and northern lights go by while the car does the driving. Take the wheel whenever you like.",
+    ctas: waitlistCtas(),
+    promises: [
+      { icon: "wheel", title: "It drives itself", text: "Lean back and look out of the window. Touch to join in." },
+      { icon: "reset", title: "No game over", text: "Stuck? One tap puts you back on the road." },
+      { icon: "music", title: "A radio of its own", text: "Original music on every station." },
+      { icon: "star", title: "Free to start", text: "One purchase opens everything. No subscription, no ads." },
+    ],
+    features: [
+      { shot: 5, kicker: "Touch to join in", title: "Let go. It drives.", text: "The car knows the way. Watch the evening light, or steer and speed up yourself. You choose who drives: the car, both of you or only you.", points: ["Let the car drive, share the wheel or drive alone", "One ring for speed, two sides to steer"] },
+      { shot: 3, kicker: "Story", title: "Somebody is waiting", text: "People stand by the road with a light in their hand. Stop, let them in and listen. Ride by ride they tell you about the Long Night, when all the lights went out.", points: ["Eight people with a story to tell", "Or choose Just drive and keep the road to yourself"] },
+      { shot: 4, kicker: "14 places in the year 2100", title: "One road across Europe", text: "Old cities with flying traffic, white villages by the sea and forests under the mountains. One road joins them all.", points: ["Big cities, coasts and mountains", "Famous sights as they look in 2100"] },
+      { shot: 2, kicker: "The city at night", title: "Neon and old stones", text: "Drive between glowing signs and glass towers towards a cathedral that is finished at last. Almost. The car has a dry joke for every place.", points: ["Cities full of lights and signs", "A car that talks to itself now and then"] },
+      { shot: 7, kicker: "Light and weather", title: "Pick a mood", text: "Blue hour, neon rain, deep night or white silence. Set light and weather in one tap, or let them drift by themselves.", points: ["Nine moods", "Sun, storm, fog and snow by hand"] },
+      { shot: 8, kicker: "Far up north", title: "Stay up for the northern lights", text: "Some nights are worth staying awake for. Drive through the snow while the sky turns green above you.", points: ["Real day and night", "Snow, clouds and northern lights"] },
+      { shot: 9, kicker: "The car takes them for you", title: "Bring postcards", text: "When you pass a famous sight, the car takes a picture. Your album fills up while you drive.", points: ["41 sights to find", "The people you met are in the album too"] },
+    ],
+    shotAlt: ["CALMPUNK: The car drives. You breathe.", "The cathedral is finished. Almost: a night drive through the city in 2100", "Somebody is waiting: stop, and hear their story", "One road across Europe: 14 places in the year 2100", "Let go. It drives. Touch to join in", "Even the airport is open: a neon city gate at night", "Pick a mood: blue hour, neon rain, or let it drift", "Stay up for the northern lights", "Bring postcards: the car takes them for you", "CALMPUNK: no game over, a radio of its own, free to start"],
+    heroBack: 8,
+    finalTitle: "Ready when you are", finalText: "Get one email when CALMPUNK launches. No spam, unsubscribe any time.", finalCtas: finalWaitlist,
+    faq: [
+      { q: "What is CALMPUNK?", a: "CALMPUNK is a relaxing driving game set in the year 2100. The car drives itself along one road across Europe, and you can take the wheel whenever you like." },
+      { q: "Do I have to drive?", a: "No. The car drives by default. You can touch to join in, share the wheel with the car or drive completely on your own." },
+      { q: "Is there a story?", a: "Yes, if you want one. In Story mode people wait by the road, get in and tell you about the Long Night. In Just drive the road is all yours." },
+      { q: "Is CALMPUNK free?", a: "It is free to start. One single purchase opens everything. There is no subscription and there are no ads." },
+      { q: "When can I play?", a: "CALMPUNK is not out yet. It is planned for iPhone, iPad and Android. Join the waitlist and we will email you when it launches." },
+    ],
+    os: "iOS, Android", genre: ["Driving", "Casual", "Simulation"], playMode: "SinglePlayer", support: "https://kurzai.com",
+    theme: { bg: ["#141a52", "#0a0f36", "#060922"], accent: "#7fe9f5", accent2: "#ff9ec4", title1: "#7fe9f5", titleShadow: "#060922", ink: "#f3f5ff", muted: "#bcc4ec", panel: "rgba(24,31,86,.55)", line: "rgba(150,170,255,.24)", btnInk: "#0a0f2e", btnShadow: "transparent", sec: ["#232c74", "#1a215c", "transparent"], secInk: "#ffffff" },
+  },
   islandx: {
     slug: "islandx", name: "IslandX", route: "/islandx", status: "soon",
     metaTitle: "IslandX: Chat & Dance Island, Make Friends From Every Country",
@@ -379,4 +417,4 @@ export const GAMES: Record<GameSlug, GameData> = {
   },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "islandx"];
+export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "islandx", "calmpunk"];

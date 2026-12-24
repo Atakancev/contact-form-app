@@ -35,7 +35,7 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
     url: `${SITE}${gamePath(game)}`,
     inLanguage: locale,
     primaryImageOfPage: `${SITE}/games/${game}/og.jpg`,
-    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, url: game === 'calmpunk' ? `${SITE}${gamePath(game)}` : `https://www.atakancevik.com/${game}` },
+    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, url: `https://www.atakancevik.com/${game}` },
     publisher: { '@type': 'Organization', '@id': 'https://www.ck-labs.de/#organization', name: 'CK Labs', url: 'https://www.ck-labs.de' },
   };
   return (
@@ -44,7 +44,7 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className={`${s.inner} mx-auto max-w-xl`}>
         {game === 'calmpunk' && <CalmpunkHero />}
-        {logo && <Image src={`/games/${game}/logo.webp`} alt="" width={logo[0]} height={logo[1]} className={s.logo} priority />}
+        {logo && game !== 'calmpunk' && <Image src={`/games/${game}/logo.webp`} alt="" width={logo[0]} height={logo[1]} className={s.logo} priority />}
         <p className={`${s.eyebrow} text-sm uppercase tracking-wider text-amber-400`}>{t.eyebrow}</p>
         <h1 className={`${s.title} mt-3 text-4xl leading-tight sm:text-5xl`}><Headline slug={game} mark={s.hl}>{t.title}</Headline></h1>
         <p className="mt-5 text-lg text-zinc-300">{t.lead}</p>

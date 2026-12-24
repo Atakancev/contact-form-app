@@ -107,7 +107,7 @@
 .gallerySec { padding: 56px 0 24px; }
 .gallery {
   display: flex; gap: 16px; overflow-x: auto; padding: 8px clamp(16px, 4vw, 48px) 24px;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--accent) 45%, transparent) transparent;
 }
 .gItem { flex: 0 0 auto; width: 200px; scroll-snap-align: start; }
 .gItem img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,.5); }
@@ -283,3 +283,18 @@
 .page:is([data-brand="lillys-restaurant"], [data-brand="donerci-ata"]) :is(.knight, .queen, .finalArt) { filter: drop-shadow(0 8px 12px var(--charShadow)); }
 .page:is([data-brand="lillys-restaurant"], [data-brand="donerci-ata"]) .promise { box-shadow: 0 5px 0 rgba(90,45,20,.22); }
 .page:is([data-brand="lillys-restaurant"], [data-brand="donerci-ata"]) .finalArt { width: 230px; }
+
+/* CALMPUNK: thin Manrope, night blue, the two lights of the road as the only ornament */
+.page[data-brand="calmpunk"] :is(.claim, .fTitle, .h2) { color: #fff; letter-spacing: -.025em; line-height: 1.12; }
+.page[data-brand="calmpunk"] :is(.fTitle, .h2)::after { content: ""; display: block; width: 96px; height: 3px; margin: 18px 0 0; border-radius: 2px; background: linear-gradient(90deg, #7fe9f5 46%, transparent 46%, transparent 54%, #ff9ec4 54%); }
+.page[data-brand="calmpunk"] .h2::after { margin: 16px auto 0; }
+.page[data-brand="calmpunk"] .logo { margin: 34px 0 26px; }
+.page[data-brand="calmpunk"] .logo img { width: min(100%, 460px); }
+.page[data-brand="calmpunk"] .kicker { letter-spacing: 0; text-transform: none; font-size: 15px; }
+.page[data-brand="calmpunk"] .promise { box-shadow: none; }
+.page[data-brand="calmpunk"] .pIcon { width: 48px; height: 48px; }
+.page[data-brand="calmpunk"] .promise h2 { color: #fff; font-weight: 600; font-size: 19px; }
+.page[data-brand="calmpunk"] :is(.primary, .navCta) { background: linear-gradient(90deg, #7fe9f5, #ff9ec4); }
+.page[data-brand="calmpunk"] .primary { box-shadow: 0 10px 30px rgba(127, 233, 245, .18); }
+.page[data-brand="calmpunk"] .fText li { font-weight: 500; }
+@media (max-width: 860px) { .page[data-brand="calmpunk"] .fTitle::after { margin-inline: auto; } }
