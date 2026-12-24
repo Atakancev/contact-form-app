@@ -6,11 +6,11 @@ const DOCS: LegalDoc[] = ['terms', 'purchases', 'privacy', 'community'];
 // Waitlists are in /updates/sitemap.xml. /games/* is left out: its canonical is on atakancevik.com.
 const PAGES = [
   '', '/tyconx-support', '/mafiax-support', '/crownx-support', '/countfit-support', '/memori-support',
-  '/lillys-grove-support', '/donerci-ata-support', '/isas-restaurant-support', '/chatcity-support', '/kesan-support', '/lingata-support', '/kesan-safety-standards',
+  '/lillys-grove-support', '/donerci-ata-support', '/isas-restaurant-support', '/chatcity-support', '/kesan-support', '/warx-support', '/lingata-support', '/kesan-safety-standards',
   '/tycoonx-delete-account', '/tycoonx-security', '/tycoonx-eula', '/tycoonx-impressum',
   '/mafiax-privacy-policy', '/crownx-privacy-policy', '/crownx-terms-of-use',
   '/countfit-privacy-policy', '/countfit-terms-of-use', '/memori-privacy-policy', '/lillys-grove-privacy-policy',
-  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/isas-restaurant-privacy-policy', '/chatcity-privacy-policy', '/kesan-privacy-policy', '/lingata-privacy-policy',
+  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/isas-restaurant-privacy-policy', '/chatcity-privacy-policy', '/kesan-privacy-policy', '/lingata-privacy-policy', '/warx-privacy-policy',
   '/impressum', '/datenschutz', '/cookies',
 ];
 
