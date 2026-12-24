@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "IslandX Privacy Policy | CK Labs",
-  description: "How IslandX (formerly ChatCity) uses and protects your data: account, profile, chat, AI features, fair play checks, retention and deletion.",
+  description: "How IslandX (formerly ChatCity) uses and protects your data: account, profile, chat, AI features, fair play checks, purchases, retention and deletion.",
 };
 
 // The same text as the English privacy policy in the app: change both together.
@@ -21,6 +21,7 @@ const sections = [
       "Technical information such as IP addresses, request times and service logs may be processed by the hosting services for delivery, security and troubleshooting. Virtual city position is game activity, not your device’s GPS location.",
       "Support tickets, feature requests and bug reports also include the topic you choose, the type of device you play on, your app language and any screenshots you attach.",
       "When you play an expedition, we turn a random ID that the app creates on your device, and your network address, into scrambled codes (hashes). We use these codes only to recognise when one person plays with several accounts, so that rewards and levels stay fair. We do not store the ID or the network address itself for this, and we delete the codes after 30 days.",
+      "When you buy diamonds, Apple or Google processes the payment. We never receive your card details. The app gives the store your account’s random ID so that the diamonds reach the right account. We receive and store the product, transaction number, time and refund status, linked to your account.",
     ],
   },
   {
@@ -51,6 +52,7 @@ const sections = [
     paragraphs: [
       "Account-linked data is kept while needed to operate your account and the features you use. Delete account in your profile permanently removes the account, associated messages, uploaded photos, owned game data, requests and votes from the app’s active systems.",
       "Backups, delivery caches and service logs may persist according to the hosting providers’ retention settings and are not a way to restore your deleted account. Records that must be retained under applicable law may be retained for that purpose. Copies that others independently saved cannot be removed from their devices by account deletion.",
+      "If you delete your account, we remove the link between your account and your diamond purchases but keep the purchase record, so that a purchase cannot be used twice.",
     ],
   },
   {
@@ -83,7 +85,7 @@ export default function ChatCityPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">IslandX</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 24, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
         </div>
       </div>
 
@@ -116,7 +118,8 @@ export default function ChatCityPrivacyPolicy() {
           </a>
         </div>
 
-        <div className="flex gap-4 px-6 pt-8 text-sm">
+        <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
+          <a href="/chatcity-terms-of-use" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Terms of Use</a>
           <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
         </div>

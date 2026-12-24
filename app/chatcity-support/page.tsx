@@ -12,6 +12,7 @@ const support: Support = {
   ],
   links: [
     { label: "ChatCity privacy policy", href: "/chatcity-privacy-policy" },
+    { label: "ChatCity terms of use", href: "/chatcity-terms-of-use" },
   ],
   project: "ChatCity",
 };
