@@ -4,6 +4,8 @@
 
 ## CrownX – Medieval kingdom strategy
 
+- [CrownX Gem Mines: when to hold a mine or defend a village](https://www.ck-labs.de/updates/en/crownx-134.html): Find out when CrownX Gem Mines open, how many gems they yield and when to defend a village. Compare map choices and small trades before you move.
+
 - [CrownX beginner guide: how to start in a medieval kingdom strategy game](https://www.ck-labs.de/updates/en/crownx-beginner-guide.html): New to CrownX? Build a town, raid map targets, use guild help on upgrades and protect your kingdom with free Rest in this medieval strategy game.
 
 Build your town, plan raids on the world map and grow with a guild that shortens timers, fills weekly chests and hunts relics together.
