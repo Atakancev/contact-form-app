@@ -16,7 +16,7 @@ const en: [string, string][] = [
   ],
   [
     "Who is responsible",
-    "<p><strong>Atakan Cevik, trading as CK-Labs</strong><br>Germany<br><a href=\"mailto:info@ck-labs.de\">info@ck-labs.de</a></p>"
+    "<p><strong>Atakan Cevik, trading as CK-Labs</strong><br>Prämonstratenserstr. 80<br>51069 Köln<br>Germany<br><a href=\"mailto:info@ck-labs.de\">info@ck-labs.de</a></p>"
   ],
   [
     "What data we process",
@@ -55,7 +55,7 @@ const de: [string, string][] = [
   ],
   [
     "Wer verantwortlich ist",
-    "<p><strong>Atakan Cevik, trading as CK-Labs</strong><br>Deutschland<br><a href=\"mailto:info@ck-labs.de\">info@ck-labs.de</a></p>"
+    "<p><strong>Atakan Cevik, trading as CK-Labs</strong><br>Prämonstratenserstr. 80<br>51069 Köln<br>Deutschland<br><a href=\"mailto:info@ck-labs.de\">info@ck-labs.de</a></p>"
   ],
   [
     "Welche Daten wir verarbeiten",
