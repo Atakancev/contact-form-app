@@ -26,33 +26,33 @@ export const GAMES: Record<GameId, Game> = {
     text: {
       en: {
         metaTitle: 'CountFit Online waitlist – fitness that feels like a game',
-        metaDescription: 'CountFit Online turns workouts into a game: a voice coach that counts every rep, daily chests, leagues and challenges with friends worldwide. Join the waitlist.',
+        metaDescription: 'CountFit Online turns workouts into a game: a voice coach for your sets and rests, daily chests, leagues and challenges with friends worldwide. Join the waitlist.',
         title: 'Get strong. Have fun.',
-        lead: 'CountFit Online is the fitness app that feels like a game. A coach counts every rep with you, your total weight turns into animals, and you climb leagues with friends from all over the world. Leave your email and we will tell you when it launches.',
+        lead: 'CountFit Online is the fitness app that feels like a game. A voice coach leads you through every set and rest, your total weight turns into animals, and you climb leagues with friends from all over the world. Leave your email and we will tell you when it launches.',
         points: [
-          'Voice coach with timer that counts every rep and set.',
+          'Voice coach with a timer for every set and rest.',
           'Open a chest every day for XP and streak freezes.',
           'Leagues, team challenges and chat with friends worldwide.',
         ],
       },
       de: {
         metaTitle: 'CountFit Online-Warteliste – Fitness wie ein Spiel',
-        metaDescription: 'CountFit Online macht Training zum Spiel: ein Sprach-Coach zählt jede Wiederholung, tägliche Truhen, Ligen und Challenges mit Freunden weltweit. Trag dich ein.',
+        metaDescription: 'CountFit Online macht Training zum Spiel: ein Sprach-Coach für Sätze und Pausen, tägliche Truhen, Ligen und Challenges mit Freunden weltweit. Trag dich ein.',
         title: 'Werde stark. Hab Spaß.',
-        lead: 'CountFit Online ist die Fitness-App, die sich wie ein Spiel anfühlt. Ein Coach zählt jede Wiederholung mit, dein Gesamtgewicht wird zu Tieren, und du steigst mit Freunden aus aller Welt in Ligen auf. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald die App startet.',
+        lead: 'CountFit Online ist die Fitness-App, die sich wie ein Spiel anfühlt. Ein Sprach-Coach führt dich durch jeden Satz und jede Pause, dein Gesamtgewicht wird zu Tieren, und du steigst mit Freunden aus aller Welt in Ligen auf. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald die App startet.',
         points: [
-          'Sprach-Coach mit Timer, der jede Wiederholung und jeden Satz zählt.',
+          'Sprach-Coach mit Timer für jeden Satz und jede Pause.',
           'Jeden Tag eine Truhe mit XP und Streak-Freezes öffnen.',
           'Ligen, Team-Challenges und Chat mit Freunden weltweit.',
         ],
       },
       tr: {
         metaTitle: 'CountFit Online bekleme listesi – oyun gibi fitness',
-        metaDescription: 'CountFit Online antrenmanı oyuna çeviriyor: her tekrarı sayan sesli koç, günlük sandıklar, ligler ve dünyanın her yerinden arkadaşlarla görevler. Bekleme listesine katıl.',
+        metaDescription: 'CountFit Online antrenmanı oyuna çeviriyor: set ve dinlenmelerde yanında olan sesli koç, günlük sandıklar, ligler ve dünyanın her yerinden arkadaşlarla görevler. Bekleme listesine katıl.',
         title: 'Güçlen. Eğlen.',
-        lead: 'CountFit Online oyun gibi hissettiren bir fitness uygulaması. Koç her tekrarı seninle sayar, kaldırdığın toplam ağırlık hayvanlara dönüşür ve dünyanın her yerinden arkadaşlarınla liglerde yükselirsin. E-posta adresini bırak, çıktığında sana haber verelim.',
+        lead: 'CountFit Online oyun gibi hissettiren bir fitness uygulaması. Sesli koç her sette ve molada seni yönlendirir, kaldırdığın toplam ağırlık hayvanlara dönüşür ve dünyanın her yerinden arkadaşlarınla liglerde yükselirsin. E-posta adresini bırak, çıktığında sana haber verelim.',
         points: [
-          'Her tekrarı ve seti sayan zamanlayıcılı sesli koç.',
+          'Her set ve mola için zamanlayıcılı sesli koç.',
           'Her gün XP ve seri dondurma veren bir sandık aç.',
           'Ligler, takım görevleri ve dünyanın her yerinden arkadaşlarla sohbet.',
         ],
@@ -67,7 +67,7 @@ export const GAMES: Record<GameId, Game> = {
         metaTitle: "Join the Lilly's Grove waitlist – cozy garden game",
         metaDescription: "Lilly's Grove is a cozy garden game: harvest crops, cuddle pets, cook treats, sell at your own shop, sail and fish. Join the waitlist to hear when it launches.",
         title: 'Grow your dream garden.',
-        lead: "Lilly's Grove is a cozy garden game. Tap to harvest, cuddle a kitty, puppy and bunny, cook pies and jam, and sell them at your own shop. Then set sail, catch a monster fish and explore the magic woods. Leave your email and we will tell you when it launches.",
+        lead: "Lilly's Grove is a cozy garden game. Tap to harvest, cuddle four pets, cook pies and jam, and sell them at your own shop. Then set sail, catch a monster fish and explore the magic woods. Leave your email and we will tell you when it launches.",
         points: [
           'Harvest crops and sell them at your own shop.',
           'Cook pies, jam and cake in the garden kitchen.',
@@ -182,24 +182,24 @@ export const GAMES: Record<GameId, Game> = {
     text: {
       en: {
         metaTitle: "Dönerci Ata waitlist – funny döner shop game",
-        metaDescription: "Dönerci Ata is a funny döner restaurant game in Turkish. Cut the döner yourself, plays offline, no forced ads. Join the waitlist to hear when it launches.",
+        metaDescription: "Dönerci Ata is a funny döner restaurant game. Cut the döner yourself, plays offline, no forced ads. Join the waitlist to hear when it launches.",
         title: "Tiny shop, huge moustache.",
-        lead: "Dönerci Ata is a funny döner restaurant game in Turkish. Ata has a kiosk the size of a cupboard, a 60,000₺ loan and a cat who works for meat. Cut the döner, roll the dürüm and grow the kiosk into a palace. Leave your email and we will tell you when it launches.",
+        lead: "Dönerci Ata is a funny döner restaurant game. Ata has a kiosk the size of a cupboard, a 60,000₺ loan and a cat who works for meat. Cut the döner, roll the dürüm and grow the kiosk into a palace. Leave your email and we will tell you when it launches.",
         points: [
           "Cut the döner, fill the bread and pour the ayran by hand.",
           "No forced ads, and it plays without internet.",
-          "6 shops, 10 cities and 32 dishes. The game is in Turkish.",
+          "6 shops, 10 cities and 32 dishes.",
         ],
       },
       de: {
         metaTitle: "Dönerci Ata-Warteliste – lustiges Dönerspiel",
-        metaDescription: "Dönerci Ata ist ein lustiges Dönerladen-Spiel auf Türkisch. Döner selbst schneiden, offline spielen, keine Zwangswerbung. Trag dich in die Warteliste ein.",
+        metaDescription: "Dönerci Ata ist ein lustiges Dönerladen-Spiel. Döner selbst schneiden, offline spielen, keine Zwangswerbung. Trag dich in die Warteliste ein.",
         title: "Kleiner Laden, großer Schnurrbart.",
-        lead: "Dönerci Ata ist ein lustiges Dönerladen-Spiel auf Türkisch. Ata hat eine Bude so groß wie ein Schrank, 60.000₺ Schulden und eine Katze, die für Fleisch arbeitet. Schneide den Döner, roll den Dürüm und mach aus der Bude einen Palast. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
+        lead: "Dönerci Ata ist ein lustiges Dönerladen-Spiel. Ata hat eine Bude so groß wie ein Schrank, 60.000₺ Schulden und eine Katze, die für Fleisch arbeitet. Schneide den Döner, roll den Dürüm und mach aus der Bude einen Palast. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
         points: [
           "Döner schneiden, Brot füllen und Ayran von Hand einschenken.",
           "Keine Zwangswerbung, und es läuft ohne Internet.",
-          "6 Läden, 10 Städte und 32 Gerichte. Das Spiel ist auf Türkisch.",
+          "6 Läden, 10 Städte und 32 Gerichte.",
         ],
       },
       tr: {

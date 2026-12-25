@@ -128,7 +128,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
               <Image src={asset(g, "icon.jpg")} alt={`${g.name} app icon`} width={72} height={72} className={s.icon} priority />
               <span className={s.badge}>{g.badge}</span>
             </div>
-            <BrandTitle slug={g.slug} name={g.name} />
+            <BrandTitle slug={g.slug} name={g.name} what={g.what} />
             <p className={s.claim}><Headline slug={g.slug}>{g.claim}</Headline></p>
             <p className={s.lead}>{g.lead}</p>
             <div className={s.ctas}>{g.ctas.map((c) => <Cta key={c.label} c={c} g={g} site={site.id} />)}</div>

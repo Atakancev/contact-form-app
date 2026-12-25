@@ -42,13 +42,14 @@ export function BrandFonts({ slug }: { slug: BrandSlug }) {
 }
 
 /** The page title: the real logo where the game has one, else the name set in the logo font. */
-export function BrandTitle({ slug, name }: { slug: BrandSlug; name: string }) {
+export function BrandTitle({ slug, name, what }: { slug: BrandSlug; name: string; what?: string }) {
+  const sub = what && <span className={s.what}>{what}</span>;
   const { logo } = BRANDS[slug];
   if (logo) return (
-    <h1 className={s.logo}><Image src={`/games/${slug}/logo.webp`} alt={name} width={logo[0]} height={logo[1]} priority /></h1>
+    <h1 className={s.logo}><Image src={`/games/${slug}/logo.webp`} alt={name} width={logo[0]} height={logo[1]} priority />{sub}</h1>
   );
   const [a, b] = slug === "mafiax" ? ["Mafia", "X"] : slug === "countfit-online" ? ["CountFit ", "Online"] : [name, ""];
-  return <h1 className={s.title}><span>{a}</span>{b && <span className={s.titleX}>{b}</span>}</h1>;
+  return <h1 className={s.title}><span>{a}</span>{b && <span className={s.titleX}>{b}</span>}{sub}</h1>;
 }
 
 export function Headline({ slug, children, mark = s.hl }: { slug: BrandSlug; children: string; mark?: string }) {

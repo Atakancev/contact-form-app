@@ -11,7 +11,7 @@ const TEXT: Record<string, string> = {
   'countfit-online': 'Fitness that feels like a game',
   'lillys-grove': 'Cozy garden game',
   'lillys-restaurant': 'Cozy restaurant game',
-  'donerci-ata': 'Funny döner shop game, in Turkish',
+  'donerci-ata': 'Funny döner shop game',
   islandx: 'Chat and dance island',
   calmpunk: 'Relaxing drive and taxi in the year 2100',
 };

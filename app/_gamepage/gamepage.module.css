@@ -172,6 +172,7 @@
 .logo { margin: 24px 0 14px; line-height: 0; }
 .logo img { width: min(100%, 500px); height: auto; filter: drop-shadow(0 12px 22px rgba(0,0,0,.4)); }
 @media (max-width: 860px) { .logo img { margin: 0 auto; width: min(86%, 440px); } }
+.what { display: block; margin-top: 14px; font: 600 clamp(15px, 1.5vw, 18px)/1.35 var(--fLabel, system-ui), system-ui, sans-serif; letter-spacing: .01em; text-transform: none; color: var(--muted); -webkit-text-fill-color: currentColor; text-shadow: none; }
 .page[data-brand] .claim { letter-spacing: normal; text-transform: none; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.08; margin: 10px 0 18px; }
 
 /* CrownX: gold Cinzel capitals, Lilita One labels between two lines */
