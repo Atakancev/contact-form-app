@@ -14,7 +14,7 @@ const PROJECTS = [
   { label: "Lilly's Grove", icon: null },
   { label: 'Memori', icon: 'https://www.atakancevik.com/_next/image?url=%2Fmemori.jpg&w=128&q=75' },
   { label: 'Sosyal Trakya', icon: null },
-  { label: 'ChatCity', icon: null },
+  { label: 'IslandX', icon: null },
 ];
 
 const inputClass =
@@ -165,6 +165,10 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
               onSuccess={setTurnstileToken}
               className="mt-4"
             />
+            <p className="mt-3 text-xs leading-relaxed text-zinc-500">
+              {isTurkish ? 'Bilgilerini yalnızca talebini yanıtlamak için kullanırız. ' : 'We use your details only to answer your request. '}
+              <a href="/datenschutz" className="text-indigo-400 underline underline-offset-4">{isTurkish ? 'Gizlilik' : 'Privacy'}</a>
+            </p>
             <div className="flex justify-between items-center mt-4">
               <button onClick={() => setStep('email')} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : '← Back'}</button>
               <button

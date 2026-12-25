@@ -12,7 +12,7 @@ const support: Support = {
     'Use the email address you want the answer sent to, so we can reply.',
   ],
   links: [
-    { label: 'Privacy policy', href: '/warx-privacy-policy' },
+    { label: 'Privacy policy', href: '/warx-privacy-policy' }, { label: 'Terms of Use', href: '/warx-terms-of-use' },
     { label: 'Delete your account', href: '/warx-privacy-policy#delete' },
   ],
   project: 'WarX',

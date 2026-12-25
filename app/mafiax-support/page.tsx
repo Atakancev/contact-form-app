@@ -13,7 +13,7 @@ const support: Support = {
   ],
   links: [
     { label: "About MafiaX", href: "https://www.atakancevik.com/mafia-x" },
-    { label: "MafiaX privacy policy", href: "/mafiax-privacy-policy" },
+    { label: "MafiaX privacy policy", href: "/mafiax-privacy-policy" }, { label: 'Terms of Use', href: '/mafiax-terms-of-use' },
     { label: "App Store", href: "https://apps.apple.com/app/id6744557816" },
     { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.ata.mafiax" },
   ],

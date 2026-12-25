@@ -13,7 +13,7 @@ const support: Support = {
   ],
   links: [
     { label: "Sosyal Trakya hakkında", href: "https://www.atakancevik.com/sosyal-trakya" },
-    { label: "Gizlilik politikası", href: "/kesan-privacy-policy" },
+    { label: "Gizlilik politikası", href: "/kesan-privacy-policy" }, { label: 'Kullanım koşulları', href: '/kesan-terms-of-use' },
     { label: "Güvenlik standartları", href: "/kesan-safety-standards" },
   ],
   project: "Sosyal Trakya",

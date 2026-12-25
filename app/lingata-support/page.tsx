@@ -10,7 +10,7 @@ const support: Support = {
     'Tell us your device and the app version.',
     'Use the email address you want the answer sent to, so we can reply.',
   ],
-  links: [{ label: 'Lingata privacy policy', href: '/lingata-privacy-policy' }],
+  links: [{ label: 'Lingata privacy policy', href: '/lingata-privacy-policy' }, { label: 'Terms of Use', href: '/lingata-terms-of-use' }],
   project: 'Lingata',
 };
 

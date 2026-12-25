@@ -1,3 +1,4 @@
+import { PrivacyCore } from '../legal-core';
 import { profileVisibilitySections } from "../tycoonx-legal/profile-visibility-privacy";
 
 const sections = [
@@ -159,7 +160,7 @@ export default function TycoonXPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 2, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             This Privacy Policy explains how Atakan Cevik, trading as CK-Labs and operating TycoonX, processes personal data when you use the TycoonX mobile or web applications, websites, support services, community features, and related online services.
           </p>
@@ -180,6 +181,8 @@ export default function TycoonXPrivacyPolicy() {
             </div>
           </section>
         ))}
+
+        <PrivacyCore lang="en" automated="Automated rules can restrict or ban an account, as described above. You can contact us, explain your side, contest the decision and have a person review it (Art. 22 GDPR)." />
 
         <section className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
           <h2 className="text-white font-semibold mb-3">Controller & contact</h2>

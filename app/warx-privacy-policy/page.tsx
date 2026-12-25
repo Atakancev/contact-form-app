@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
@@ -60,7 +61,7 @@ export default function WarXPrivacyPolicy() {
         <div className="mx-auto max-w-2xl">
           <p className="mb-3 text-xs uppercase tracking-widest text-zinc-500">WarX</p>
           <h1 className="mb-3 text-4xl font-bold tracking-tight">Privacy Policy</h1>
-          <p className="text-sm text-zinc-500">Last updated December 24, 2026</p>
+          <p className="text-sm text-zinc-500">Last updated December 25, 2026</p>
         </div>
       </header>
       <div className="mx-auto max-w-2xl space-y-1 px-4 py-12">
@@ -75,6 +76,8 @@ export default function WarXPrivacyPolicy() {
             </div>
           </section>
         ))}
+        <PrivacyCore lang="en" />
+        <p className="px-6 pt-6 text-sm text-zinc-500">See also the <a href="/warx-terms-of-use" className={link}>Terms of Use</a>.</p>
       </div>
     </main>
   );

@@ -1,6 +1,8 @@
 import { Resend } from 'resend';
 import { NextResponse } from 'next/server';
 
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
 const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function POST(request: Request) {
@@ -8,6 +10,10 @@ export async function POST(request: Request) {
 
   if (!name || !email || !message) {
     return NextResponse.json({ error: 'All fields are required.' }, { status: 400 });
+  }
+
+  if ([name, email, message].some((v) => typeof v !== 'string') || name.length > 200 || email.length > 254 || message.length > 10000) {
+    return NextResponse.json({ error: 'Your message is too long. Please shorten it.' }, { status: 400 });
   }
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -32,13 +38,13 @@ export async function POST(request: Request) {
   const { error } = await resend.emails.send({
     from: 'Contact Form <onboarding@resend.dev>',
     to: 'cevikdev@gmail.com',
-    subject: `New message from ${name}`,
+    subject: `New message from ${name.replace(/[\r\n]+/g, ' ')}`,
     html: `
       <h2>New Contact Form Submission</h2>
-      <p><strong>Name:</strong> ${name}</p>
-      <p><strong>Email:</strong> ${email}</p>
+      <p><strong>Name:</strong> ${esc(name)}</p>
+      <p><strong>Email:</strong> ${esc(email)}</p>
       <p><strong>Message:</strong></p>
-      <p>${message.replace(/\n/g, '<br>')}</p>
+      <p>${esc(message).replace(/\n/g, '<br>')}</p>
     `,
   });
 

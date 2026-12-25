@@ -14,6 +14,7 @@ export default function SiteFooter() {
           <a href="/impressum" className="hover:text-zinc-300 transition">Impressum</a>
           <a href="/datenschutz" className="hover:text-zinc-300 transition">Datenschutz</a>
           <a href="/cookies" className="hover:text-zinc-300 transition">Cookies</a>
+          <a href="/widerruf" className="text-zinc-300 underline underline-offset-4 hover:text-white transition">Vertrag widerrufen</a>
         </nav>
       </div>
     </footer>

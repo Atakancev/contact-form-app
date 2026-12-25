@@ -12,7 +12,7 @@ const support: Support = {
   links: [
     { label: "Dönerci Ata hakkında", href: "https://www.atakancevik.com/donerci-ata" },
     { label: "Bekleme listesi", href: "/waitlist/donerci-ata" },
-    { label: "Gizlilik", href: "/donerci-ata-privacy-policy" },
+    { label: "Gizlilik", href: "/donerci-ata-privacy-policy" }, { label: 'Terms of Use', href: '/donerci-ata-terms-of-use' },
   ],
   helpTitle: "Yazmadan önce",
   project: "Dönerci Ata",

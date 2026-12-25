@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "Sosyal Trakya Gizlilik Politikası | CK Labs",
@@ -86,7 +87,7 @@ export default function KesanPrivacyPolicy() {
             <li>Hesap bağlantısı kaldırılmış destek taleplerin ve silme nedenin.</li>
             <li>Moderasyonun gizlediği içeriklerin inceleme kopyaları. Bu kopyalar eski kullanıcı kimlik numaranı içerebilir.</li>
             <li>Yasaklanmış hesapların yeniden açılmasını önlemek için tutulan şifrelenmiş güvenlik bilgileri.</li>
-            <li>Yüklediğin fotoğraf dosyaları. Bunlar depolamadan otomatik olarak silinmeyebilir.</li>
+            <li>Yüklediğin fotoğraf dosyaları. Bunlar depolamadan otomatik olarak silinmeyebilir; bize yazarsan en geç bir ay içinde sileriz.</li>
           </ul>
           <p>Bunların da silinmesini istiyorsan veya uygulamadan hesabını silemiyorsan <a href="mailto:info@ck-labs.de" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4 transition">info@ck-labs.de</a> adresine yaz.</p>
         </div>
@@ -111,7 +112,7 @@ export default function KesanPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">CK-Labs · Sosyal Trakya</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Gizlilik sözleşmesi</h1>
-          <p className="text-zinc-500 text-sm">Son güncelleme: 22 Aralık 2026</p>
+          <p className="text-zinc-500 text-sm">Son güncelleme: 25 Aralık 2026</p>
         </div>
       </div>
 
@@ -131,6 +132,18 @@ export default function KesanPrivacyPolicy() {
             </div>
           </div>
         ))}
+
+        <PrivacyCore
+          lang="tr"
+          bases={[
+            'Hesap, profil, paylaşımlar, oylar, etkinlikler, bildirimler ve destek: istediğin hizmeti sunmak (GDPR m. 6/1-b).',
+            'Konum ve mesafe paylaşımı, bildirim izni, kamera ve fotoğraflar: iznin (GDPR m. 6/1-a). İzni uygulamadan veya cihaz ayarlarından geri alabilirsin.',
+            'Güvenlik, içerik kontrolü, akış önerileri, yasaklı hesapların tanınması ve hukuki talepler: güvenli ve faydalı bir topluluktaki meşru menfaatimiz (GDPR m. 6/1-f).',
+            'Yetkili makamların talepleri ve saklama yükümlülükleri: yasal yükümlülük (GDPR m. 6/1-c).',
+          ]}
+          automated="Otomatik kontroller bir içeriği veya yasaklı bir hesapla eşleşen bir hesabı engelleyebilir. Karara info@ck-labs.de adresinden itiraz edebilir, görüşünü bildirebilir ve kararı bir insanın incelemesini isteyebilirsin (GDPR m. 22)."
+        />
+        <p className="px-6 pt-6 text-sm text-zinc-500">Ayrıca bak: <a href="/kesan-terms-of-use" className="text-indigo-400 underline underline-offset-4">Kullanım Koşulları</a>.</p>
 
         <div className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
           <h2 className="text-white font-semibold mb-3">İletişim</h2>

@@ -12,7 +12,7 @@ const support: Support = {
     "Use the email address you want the answer sent to, so we can reply.",
   ],
   links: [
-    { label: "Privacy policy", href: "/isas-restaurant-privacy-policy" },
+    { label: "Privacy policy", href: "/isas-restaurant-privacy-policy" }, { label: 'Terms of Use', href: '/isas-restaurant-terms-of-use' },
     { label: "Terms of use", href: "https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/terms" },
     { label: "Delete your data", href: "https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/delete" },
   ],

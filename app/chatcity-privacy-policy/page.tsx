@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "IslandX Privacy Policy | CK Labs",
@@ -116,6 +117,11 @@ export default function ChatCityPrivacyPolicy() {
             </div>
           </div>
         ))}
+
+        <PrivacyCore
+          lang="en"
+          automated="Automatic checks can hide or remove content and pause your chat, as described above. You can contact us, explain your side, contest the decision and have a person review it."
+        />
 
         <div className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
           <h2 className="text-white font-semibold mb-3">Contact</h2>

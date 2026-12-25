@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
@@ -52,6 +53,7 @@ function Policy({ lang, title, date, sections }: { lang: string; title: string; 
           </div>
         </div>
       ))}
+      <PrivacyCore lang={lang === 'tr' ? 'tr' : 'en'} />
     </section>
   );
 }
@@ -63,12 +65,12 @@ export default function DonerciAtaPrivacyPolicy() {
         <div className="mx-auto max-w-2xl">
           <p className="mb-3 text-sm font-medium text-amber-400">Dönerci Ata</p>
           <h1 className="mb-3 text-4xl font-bold tracking-tight">Gizlilik Politikası / Privacy Policy</h1>
-          <p className="text-sm"><a href="#tr" className={link}>Türkçe</a> · <a href="#en" className={link}>English</a></p>
+          <p className="text-sm"><a href="#tr" className={link}>Türkçe</a> · <a href="#en" className={link}>English</a> · <a href="/donerci-ata-terms-of-use" className={link}>Kullanım Koşulları / Terms of Use</a></p>
         </div>
       </header>
       <div className="mx-auto max-w-2xl divide-y divide-white/10 px-4 py-4">
-        <Policy lang="tr" title="Gizlilik Politikası" date="Son güncelleme: 24 Aralık 2026" sections={tr} />
-        <Policy lang="en" title="Privacy Policy" date="Last updated December 24, 2026" sections={en} />
+        <Policy lang="tr" title="Gizlilik Politikası" date="Son güncelleme: 25 Aralık 2026" sections={tr} />
+        <Policy lang="en" title="Privacy Policy" date="Last updated December 25, 2026" sections={en} />
         <p className="px-6 py-8 text-sm text-zinc-400">CK-Labs: <a href="mailto:info@ck-labs.de" className={link}>info@ck-labs.de</a></p>
       </div>
     </main>

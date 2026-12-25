@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "Memori Privacy Policy | CK Labs",
@@ -171,7 +172,7 @@ export default function MemoriPrivacyPolicy() {
     },
     {
       title: "Changes to This Policy",
-      content: <p>We may update this Privacy Policy from time to time. Continued use of the app after an update means the new version will apply going forward.</p>,
+      content: <p>We update this page when the app changes how it handles data. The date at the top shows the current version. Where a change needs your consent, we ask for it; continuing to use the app is not treated as consent.</p>,
     },
   ];
 
@@ -184,7 +185,7 @@ export default function MemoriPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">Memori</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated July 5, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
         </div>
       </div>
 
@@ -200,6 +201,17 @@ export default function MemoriPrivacyPolicy() {
             </div>
           </div>
         ))}
+
+        <PrivacyCore
+          lang="en"
+          bases={[
+            'Photos, albums, videos and settings stay on your device; storing them there is strictly necessary for the app (§ 25(2) no. 2 TDDDG).',
+            'Purchases and support requests: to provide what you asked for (Art. 6(1)(b) GDPR).',
+            'Reward videos: your consent, where the law requires it (Art. 6(1)(a) GDPR, § 25(1) TDDDG).',
+            'Notifications, camera and photo access: your permission, which you can withdraw in the iOS settings.',
+          ]}
+        />
+        <p className="px-6 pt-6 text-sm text-zinc-500">See also the <a href="/memori-terms-of-use" className="text-indigo-400 underline underline-offset-4">Terms of Use</a>.</p>
 
         <div className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
           <div className="flex gap-4">

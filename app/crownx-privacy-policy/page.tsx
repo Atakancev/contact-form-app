@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
@@ -195,7 +196,7 @@ export default function CrownXPrivacyPolicy() {
             <span className="text-xs font-medium tracking-wide text-amber-400">CrownX</span>
           </div>
           <h1 className="mb-3 text-4xl font-bold tracking-tight">Privacy Policy</h1>
-          <p className="text-sm text-zinc-500">Last updated December 9, 2026</p>
+          <p className="text-sm text-zinc-500">Last updated December 25, 2026</p>
           <p className="mt-2 text-sm text-zinc-500">
             See also the <a href="/crownx-terms-of-use" className={link}>CrownX Terms of Use</a>.
           </p>
@@ -214,6 +215,8 @@ export default function CrownXPrivacyPolicy() {
             </div>
           </section>
         ))}
+
+        <PrivacyCore lang="en" />
 
         <section className="mt-8 rounded-xl border border-white/10 bg-[#111111] p-6">
           <h2 className="mb-3 font-semibold text-white">Contact</h2>

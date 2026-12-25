@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PrivacyCore } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "Isa's Restaurant Privacy Policy / Datenschutzerklärung",
@@ -103,6 +104,7 @@ function Policy({ lang, title, date, sections }: { lang: string; title: string; 
           </div>
         </div>
       ))}
+      <PrivacyCore lang={lang === 'de' ? 'de' : 'en'} />
     </section>
   );
 }
@@ -114,12 +116,12 @@ export default function IsasRestaurantPrivacyPolicy() {
         <div className="mx-auto max-w-2xl">
           <p className="mb-3 text-sm font-medium text-amber-400">Isa&apos;s Restaurant</p>
           <h1 className="mb-3 text-4xl font-bold tracking-tight">Privacy Policy / Datenschutz</h1>
-          <p className="text-sm"><a href="#en" className={link}>English</a> · <a href="#de" className={link}>Deutsch</a></p>
+          <p className="text-sm"><a href="#en" className={link}>English</a> · <a href="#de" className={link}>Deutsch</a> · <a href="/isas-restaurant-terms-of-use" className={link}>Terms of Use / Nutzungsbedingungen</a></p>
         </div>
       </header>
       <div className="mx-auto max-w-2xl divide-y divide-white/10 px-4 py-4">
-        <Policy lang="en" title="Privacy Policy" date="Last updated December 24, 2026" sections={en} />
-        <Policy lang="de" title="Datenschutzerklärung" date="Stand: 24. Dezember 2026" sections={de} />
+        <Policy lang="en" title="Privacy Policy" date="Last updated December 25, 2026" sections={en} />
+        <Policy lang="de" title="Datenschutzerklärung" date="Stand: 25. Dezember 2026" sections={de} />
       </div>
     </main>
   );

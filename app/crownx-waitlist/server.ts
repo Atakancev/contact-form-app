@@ -99,7 +99,7 @@ export async function notifyOwner(c: Confirmed, token: string): Promise<void> {
 }
 
 /** Plunk first when its key is configured, Resend as fallback (or the other way round). */
-async function deliver(mail: Mail): Promise<boolean> {
+export async function deliver(mail: Mail): Promise<boolean> {
   const providers = process.env.PLUNK_SECRET_KEY ? [sendWithPlunk, sendWithResend] : [sendWithResend, sendWithPlunk];
   for (const send of providers) {
     if (await send(mail)) return true;

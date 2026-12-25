@@ -12,7 +12,7 @@ const support: Support = {
   ],
   links: [
     { label: "About Memori", href: "https://www.atakancevik.com/memori" },
-    { label: "Privacy policy", href: "/memori-privacy-policy" },
+    { label: "Privacy policy", href: "/memori-privacy-policy" }, { label: 'Terms of Use', href: '/memori-terms-of-use' },
     { label: "App Store", href: "https://apps.apple.com/app/id6741082012" },
   ],
   project: "Memori",

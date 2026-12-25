@@ -11,8 +11,8 @@ export default function Cookies() {
     <LegalPage
       badge="CK Labs"
       title="Cookies & Endgerätezugriffe"
-      intro="Informationen nach § 25 TDDDG und Art. 13 DSGVO darüber, welche Informationen diese Website auf Ihrem Endgerät speichert oder ausliest."
-      updated="23. Dezember 2026"
+      intro="Informationen nach § 25 TDDDG und Art. 13 DSGVO darüber, welche Informationen kurzai.com und atakancevik.com auf Ihrem Endgerät speichert oder ausliest."
+      updated="25. Dezember 2026"
     >
       <Section title="Kurzfassung / Summary">
         <p>
@@ -52,7 +52,7 @@ export default function Cookies() {
               <tr className="border-b border-white/5 align-top">
                 <td className="py-2 pr-4">Cloudflare Turnstile</td>
                 <td className="py-2 pr-4">
-                  Schutz der Kontakt-, Support- und Kontolöschungsformulare vor Spam und
+                  Schutz der Kontakt-, Support-, Wartelisten-, Widerrufs- und Kontolöschungsformulare vor Spam und
                   automatisierten Angriffen (Bot-Erkennung)
                 </td>
                 <td className="py-2 pr-4">Nur auf Seiten mit Formular</td>
@@ -78,6 +78,12 @@ export default function Cookies() {
                 <td className="py-2 pr-4">Nur unter /updates</td>
                 <td className="py-2">Bis Sie ihn im Browser löschen</td>
               </tr>
+              <tr className="border-b border-white/5 align-top">
+                <td className="py-2 pr-4">Cookie <code>tycoonx-language</code></td>
+                <td className="py-2 pr-4">Merkt sich die Sprache, die Sie auf der TycoonX-Seite wählen</td>
+                <td className="py-2 pr-4">Nur atakancevik.com/tycoonx</td>
+                <td className="py-2">1 Jahr</td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -89,7 +95,7 @@ export default function Cookies() {
 
       <Section title="Rechtsgrundlage">
         <p>
-          Der Speicherzugriff durch Turnstile und die beiden Einträge im lokalen Speicher sind
+          Der Speicherzugriff durch Turnstile und die Einträge im lokalen Speicher und das Sprach-Cookie sind
           unbedingt erforderlich bzw. dienen einer von Ihnen ausdrücklich gewünschten Funktion
           (§ 25 Abs. 2 Nr. 2 TDDDG). Die Verarbeitung durch Turnstile erfolgt auf Grundlage unseres
           berechtigten Interesses am Schutz vor Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).

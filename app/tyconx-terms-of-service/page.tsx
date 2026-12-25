@@ -2,7 +2,7 @@ const sections = [
   {
     title: 'TycoonX and these Terms',
     body: [
-      'TycoonX is an entertainment and economic simulation game operated by CK-Labs. These Terms govern use of the TycoonX mobile and web applications, websites, support services, payment entitlements, community features, and related online services.',
+      'TycoonX is an entertainment and economic simulation game operated by Atakan Çevik, trading as CK-Labs (sole proprietorship), Prämonstratenserstraße 80, 51069 Köln, Germany. These Terms govern use of the TycoonX mobile and web applications, websites, support services, payment entitlements, community features, and related online services.',
       'Nothing in these Terms excludes, limits, or overrides rights that cannot legally be excluded or limited, including mandatory consumer rights in the European Union, Germany, or the user’s country of residence.',
     ],
   },
@@ -275,7 +275,7 @@ const sections = [
     title: 'Liability and statutory rights',
     body: [
       'CK-Labs liability is unlimited where limitation is prohibited by law, including for intent, gross negligence, injury to life, body, or health, fraudulently concealed defects, expressly assumed guarantees, and liability under mandatory product-liability law.',
-      'For damage caused by simple negligence, CK-Labs is liable for breach of essential contractual obligations only to the extent permitted by law. In such cases, liability may be limited to damage that was foreseeable and typical for the contract at the time it was concluded. Any mandatory stricter liability remains unaffected.',
+      'For slight negligence, CK-Labs is liable only for breach of essential contractual obligations, meaning obligations whose fulfilment makes proper performance of the contract possible in the first place and on which the user may regularly rely. In that case, liability is limited to the damage that is foreseeable and typical for this kind of contract. Any other liability for slight negligence is excluded. Any mandatory stricter liability remains unaffected.',
       'Nothing in these Terms limits statutory rights for defective, non-conforming, unavailable, or materially changed digital products where those rights cannot be waived.',
     ],
   },
@@ -310,7 +310,7 @@ const sections = [
     title: 'Consumer dispute resolution',
     body: [
       'CK-Labs aims to resolve account, purchase, entitlement, and consumer-contract disputes through TycoonX Support first.',
-      'To the extent German consumer-dispute law requires a general statement about participation in consumer conciliation, the applicable website and Terms will state whether CK-Labs is willing or legally obliged to participate in proceedings before a consumer conciliation body. Nothing in these Terms creates a voluntary general commitment to participate in such proceedings unless CK-Labs expressly makes that commitment or participation is required by law.',
+      'To the extent German consumer-dispute law requires a general statement about participation in consumer conciliation, CK-Labs states: CK-Labs is neither willing nor obliged to participate in proceedings before a consumer conciliation body. Nothing in these Terms creates a voluntary general commitment to participate in such proceedings unless CK-Labs expressly makes that commitment or participation is required by law.',
       'If a dispute concerning a consumer contract cannot be resolved directly and German Section 37 VSBG or another mandatory rule applies, CK-Labs will provide the legally required information in text form about the competent consumer conciliation body and state whether CK-Labs is willing or obliged to participate.',
       'The former European Commission Online Dispute Resolution platform was discontinued in 2025. TycoonX does not rely on, or direct consumers to, that discontinued platform as a current dispute-resolution mechanism.',
       'This section does not restrict a consumer’s right to use a competent court, statutory complaint mechanism, payment-provider process, or other mandatory remedy.',
@@ -328,7 +328,7 @@ export default function TycoonXTermsOfService() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">TycoonX · CK-Labs</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Terms of Service</h1>
-          <p className="text-zinc-500 text-sm">Last updated September 10, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
           <p className="text-zinc-400 text-sm leading-relaxed mt-6">
             These Terms govern TycoonX accounts, gameplay, virtual assets, Diamonds, one-time 30-Day VIP, limited-time Lifetime VIP, purchases, pricing, Apple App Store, Google Play, the official Xsolla-powered web shop, security, Company and Union economy mechanics, tenders, service changes, outages, enforcement, community features, and permanent discontinuation.
           </p>
@@ -360,7 +360,7 @@ export default function TycoonXTermsOfService() {
             <a href="/tyconx-support" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">TycoonX Support</a>
             <a href="mailto:cevikdev@gmail.com" className="inline-flex border border-white/10 hover:bg-white/5 transition text-zinc-300 text-sm font-medium px-4 py-2 rounded-lg">cevikdev@gmail.com</a>
           </div>
-          <p className="text-zinc-600 text-xs leading-relaxed mt-4">Additional legally required operator identity and address details must be made available in the applicable legal notice or imprint for the Service.</p>
+          <p className="text-zinc-600 text-xs leading-relaxed mt-4">Operator and address: see the <a href="/tycoonx-impressum" className="text-indigo-400 underline">legal notice</a>. To withdraw from a contract with CK-Labs online, use the <a href="/widerruf" className="text-indigo-400 underline">withdrawal function</a>.</p>
         </section>
       </div>
     </main>

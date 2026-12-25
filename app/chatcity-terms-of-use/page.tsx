@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { TermsSupplement } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "IslandX Terms of Use | CK Labs",
@@ -129,6 +130,16 @@ export default function ChatCityTermsOfUse() {
             </div>
           </div>
         ))}
+
+        {/* Only what the app text above does not cover, so that no rule appears twice. */}
+        <TermsSupplement
+          cfg={{
+            app: 'IslandX', lang: 'en', updated: '', privacy: '/chatcity-privacy-policy', age: '',
+            about: 'IslandX (formerly ChatCity) is an online community and game with rooms, chat and virtual items.',
+            ios: true, community: true, purchases: { items: 'diamonds and other digital content shown in the app' },
+          }}
+          only={['Purchases and right of withdrawal', 'Reports, moderation and complaints', 'Apple App Store']}
+        />
 
         <div className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
           <h2 className="text-white font-semibold mb-3">Contact</h2>

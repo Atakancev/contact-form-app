@@ -13,13 +13,14 @@ export default function Datenschutz() {
       title="Datenschutzerklärung"
       intro={
         <>
-          Diese Datenschutzerklärung gilt für die Nutzung dieser Website (inklusive Kontakt- und
-          Supportformularen). Für die Apps und Spiele gelten zusätzlich die jeweiligen
+          Diese Datenschutzerklärung gilt für die Nutzung von kurzai.com (inklusive Kontakt- und
+          Supportformularen) und von atakancevik.com. Für ck-labs.de gilt zusätzlich die{' '}
+          <A href="https://www.ck-labs.de/de/privacy">Datenschutzerklärung von ck-labs.de</A>. Für die Apps und Spiele gelten zusätzlich die jeweiligen
           app-spezifischen Datenschutzerklärungen, z. B. die{' '}
           <A href="/tyconx-privacy-policy">TycoonX Privacy Policy</A>.
         </>
       }
-      updated="23. Dezember 2026"
+      updated="25. Dezember 2026"
     >
       <Section title="1. Verantwortlicher">
         <p>
@@ -64,7 +65,28 @@ export default function Datenschutz() {
           Dublin 4, Irland) zugestellt. Wir löschen Anfragen, sobald sie abschließend bearbeitet
           sind, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
         </p>
+        <p>
+          E-Mails an info@ck-labs.de gehen an unser Postfach bei Zoho Corporation B.V., Beneluxlaan 4B, 3527 HT Utrecht,
+          Niederlande, mit Rechenzentrum in der EU.
+        </p>
       </Section>
+
+      <div id="widerruf" className="scroll-mt-6">
+        <Section title="3b. Online-Widerruf / Online withdrawal">
+          <p>
+            Über <A href="/widerruf">kurzai.com/widerruf</A> können Sie einen Vertrag widerrufen. Dabei verarbeiten wir Name,
+            E-Mail-Adresse, Ihre Angaben zum Vertrag sowie Datum und Uhrzeit und senden Ihnen eine Eingangsbestätigung. Die E-Mails
+            laufen über Plunk bzw. Resend in unser Postfach bei Google. Rechtsgrundlage ist Art. 6 Abs. 1 lit. c DSGVO (gesetzliche
+            Pflicht nach § 356a BGB) und Art. 6 Abs. 1 lit. b DSGVO. Wir speichern die Erklärung bis zum Ablauf der gesetzlichen
+            Verjährungs- und Aufbewahrungsfristen.
+          </p>
+          <p>
+            <em>English:</em> If you use the online withdrawal form, we process your name, email address, the contract details and the
+            time to handle the withdrawal and confirm receipt (Art. 6(1)(c) and (b) GDPR), and keep them until the statutory limitation
+            and retention periods end.
+          </p>
+        </Section>
+      </div>
 
       <div id="crownx-waitlist" className="scroll-mt-6">
         <Section title="3a. Spiele-Wartelisten / Game waitlists">
@@ -159,7 +181,7 @@ export default function Datenschutz() {
             <A href="https://policies.google.com/privacy">Datenschutzerklärung von Google</A>.
           </p>
           <p>
-            Schriftarten werden lokal ausgeliefert. Eine automatisierte Entscheidungsfindung
+            Schriftarten werden auf kurzai.com, atakancevik.com und ck-labs.de lokal ausgeliefert. Eine automatisierte Entscheidungsfindung
             einschließlich Profiling (Art. 22 DSGVO) findet nicht statt.
           </p>
           <p>
@@ -204,6 +226,15 @@ export default function Datenschutz() {
         </Section>
       </div>
 
+      <Section title="6b. Sprachwahl auf atakancevik.com">
+        <p>
+          Wählen Sie auf der TycoonX-Seite von atakancevik.com eine Sprache, speichern wir sie im Cookie{' '}
+          <code>tycoonx-language</code> für ein Jahr. Das Cookie wird nur durch Ihre Auswahl gesetzt und ist dafür unbedingt
+          erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG, Art. 6 Abs. 1 lit. f DSGVO). / If you choose a language on the TycoonX page of
+          atakancevik.com, it is stored in this cookie for one year.
+        </p>
+      </Section>
+
       <Section title="7. Ihre Rechte">
         <p>Sie haben jederzeit das Recht auf:</p>
         <ul className="list-disc pl-5 space-y-1">
@@ -211,12 +242,15 @@ export default function Datenschutz() {
           <li>Berichtigung (Art. 16 DSGVO) und Löschung (Art. 17 DSGVO)</li>
           <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
           <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
-          <li>
-            <strong className="text-white">Widerspruch</strong> gegen Verarbeitungen auf Grundlage
-            von Art. 6 Abs. 1 lit. f DSGVO aus Gründen, die sich aus Ihrer besonderen Situation
-            ergeben (Art. 21 DSGVO)
-          </li>
+          <li>Widerruf einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
         </ul>
+        <p className="rounded-lg border border-white/20 p-4">
+          <strong className="text-white">
+            Widerspruchsrecht (Art. 21 DSGVO): Sie können der Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO jederzeit
+            aus Gründen widersprechen, die sich aus Ihrer besonderen Situation ergeben. Direktwerbung können Sie jederzeit ohne
+            Angabe von Gründen widersprechen.
+          </strong>
+        </p>
         <p>
           Wenden Sie sich dazu an <A href="mailto:info@ck-labs.de">info@ck-labs.de</A>. Sie haben
           außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77

@@ -11,8 +11,8 @@ export default function Impressum() {
     <LegalPage
       badge="CK Labs"
       title="Impressum / Legal Notice"
-      intro="Anbieterinformationen für diese Website und alle hier veröffentlichten Seiten zu den Apps und Spielen von CK Labs (u. a. TycoonX, MafiaX, WarX, TradeRoad Online, Lingata, Scanata, CountFit, ChatCity, Memori, Sosyal Trakya)."
-      updated="5. Dezember 2026"
+      intro="Dieses Impressum gilt für kurzai.com, atakancevik.com und ck-labs.de, für die Social-Media-Auftritte von CK Labs, die hierher verlinken, und für unsere Apps und Spiele: TycoonX, MafiaX, CrownX, WarX, IslandX (früher ChatCity), CALMPUNK, Lilly’s Grove, Isa’s Restaurant (Lilly’s Restaurant), Dönerci Ata, CountFit, CountFit Online, Memori, Lingata, Sosyal Trakya und Schedulata."
+      updated="25. Dezember 2026"
     >
       <Section title="Angaben gemäß § 5 DDG">
         <p>
@@ -56,6 +56,48 @@ export default function Impressum() {
         </p>
       </Section>
 
+      <div id="dsa" className="scroll-mt-6">
+        <Section title="Kontaktstelle nach dem Digital Services Act / DSA contact point">
+          <p>
+            Zentrale Kontaktstelle für Behörden, die EU-Kommission, das Europäische Gremium für digitale Dienste (Art. 11 DSA)
+            und für Nutzerinnen und Nutzer (Art. 12 DSA): <A href="mailto:info@ck-labs.de">info@ck-labs.de</A>, auf Deutsch,
+            Englisch oder Türkisch.
+          </p>
+          <p>
+            <strong className="text-white">Rechtswidrige Inhalte melden (Art. 16 DSA):</strong> Bitte nenne die genaue Fundstelle
+            (Website-Adresse oder App, Nutzername, Zeit, Text oder Screenshot), warum du den Inhalt für rechtswidrig hältst, deinen
+            Namen und deine E-Mail-Adresse und dass du die Angaben in gutem Glauben für richtig hältst. Bei Darstellungen sexuellen
+            Missbrauchs von Kindern sind Name und E-Mail nicht nötig; schick uns bitte keine Dateien, nur die Fundstelle.
+          </p>
+          <p className="text-zinc-400 text-sm">
+            Contact point for authorities and users under Art. 11 and 12 DSA: info@ck-labs.de (German, English, Turkish). To report
+            illegal content, tell us exactly where it is, why you think it is illegal, your name and email address, and that you make
+            the report in good faith. For child sexual abuse material, no name is needed; send only the location, never the files.
+          </p>
+        </Section>
+      </div>
+
+      <Section title="Haftung für Inhalte">
+        <p>
+          Wir erstellen unsere Seiten mit Sorgfalt. Guides, Spielwerte und Termine können sich aber ändern oder Fehler enthalten;
+          maßgeblich ist, was in der jeweiligen App oder im Store angezeigt wird. Für fremde Inhalte, die Nutzer in unseren Apps
+          einstellen, sind diese selbst verantwortlich. Sobald wir von einer Rechtsverletzung erfahren, entfernen wir den Inhalt
+          unverzüglich. Unsere Haftung nach den gesetzlichen Vorschriften bleibt unberührt.
+        </p>
+      </Section>
+
+      <Section title="Rechte und Marken / Copyright and trademarks">
+        <p>
+          Texte, Bilder, Figuren, Logos und Software auf unseren Seiten und in unseren Apps sind geschützt. Nutzung über die
+          gesetzlichen Schranken hinaus braucht unsere vorherige Zustimmung. Suchmaschinen und KI-Suchen dürfen unsere Seiten finden und mit Link zitieren. Apple, App Store, Google Play und andere genannte Marken gehören ihren
+          Inhabern.
+        </p>
+        <p>
+          Siehst du ein eigenes Recht verletzt, schreib uns bitte zuerst an <A href="mailto:info@ck-labs.de">info@ck-labs.de</A>. Wir
+          prüfen berechtigte Hinweise sofort.
+        </p>
+      </Section>
+
       <Section title="Haftung für Links">
         <p>
           Diese Website enthält Links zu externen Websites Dritter (z. B. App Store, Google Play),
@@ -69,6 +111,7 @@ export default function Impressum() {
         <div className="flex flex-wrap gap-3 text-sm">
           <A href="/datenschutz">Datenschutz / Privacy</A>
           <A href="/cookies">Cookies</A>
+          <A href="/widerruf">Vertrag widerrufen</A>
           <A href="/tycoonx-impressum">TycoonX Impressum (inkl. DSA-Kontaktstelle)</A>
         </div>
       </Section>

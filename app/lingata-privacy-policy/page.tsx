@@ -1,81 +1,51 @@
 import type { Metadata } from 'next';
+import { A, LegalPage } from '../legal-ui';
+import { PolicySections, PrivacyCore, type Sec } from '../legal-core';
 
 export const metadata: Metadata = {
-  title: "Lingata Privacy Policy | CK Labs",
-  description: "How Lingata processes the text you enter for translation, what information is used, and how to contact CK Labs about privacy.",
+  title: 'Lingata Privacy Policy | CK Labs',
+  description: 'What Lingata sends to AI providers when you translate, speak or listen, what stays on your device, how long data is kept and your rights.',
 };
 
-const sections = [
-  {
-    title: 'Information You Provide',
-    content: 'When you use Lingata, you may enter words, phrases, or other text for translation. You may also provide information when you contact support, such as your name, email address, and the contents of your message.',
-  },
-  {
-    title: 'Translation Processing',
-    content: 'Text you submit for translation is processed to provide the translation you request. Depending on the translation feature and provider configured in the app, that text may be transmitted to a third-party translation service. The provider may process technical request data under its own privacy terms. Avoid submitting passwords, financial details, health information, or other sensitive personal information for translation.',
-  },
-  {
-    title: 'How Information Is Used',
-    content: 'Information is used to provide translation features, respond to support requests, maintain and secure the app, and address misuse or technical problems. We do not use translation text to identify you unless you include identifying information in that text.',
-  },
-  {
-    title: 'Storage and Retention',
-    content: 'Translation history and preferences may be stored on your device to support app features. Support messages are handled by our support systems and retained as needed to respond, maintain service records, and meet legal obligations. Third-party providers determine their own retention practices for information they process.',
-  },
-  {
-    title: 'Sharing and Service Providers',
-    content: 'We share information with service providers only as needed to operate the app, deliver requested translations, protect the service, or respond to you. We do not sell your personal information. Providers may process information according to their own terms and privacy notices.',
-  },
-  {
-    title: 'Your Choices and Privacy Requests',
-    content: 'You can choose what text to submit and can remove locally stored app data by clearing the app data or uninstalling the app, subject to your device backup settings. You may contact us to ask about access, correction, or deletion of information associated with a support request. We may need to verify your identity before responding.',
-  },
-  {
-    title: "Children's Privacy",
-    content: 'Lingata is not directed to children under 13. If you believe a child has provided personal information through the app or support form, contact us so we can review the request.',
-  },
-  {
-    title: 'Changes to This Policy',
-    content: 'We may update this policy as the app and its services change. The current version and its effective date will be published on this page.',
-  },
+// Same facts as the privacy text in the app: change both together.
+const sections: Sec[] = [
+  { title: 'The short version', body: ['Text or speech leaves your device only when you use a function that needs it. We keep no history of your texts, sound or transcripts on our servers. There are no ads and we do not sell data.'] },
+  { title: 'Text and files', body: [
+    'When you choose Translate or Correct and have accepted the first-use notice, your text goes to our service at Convex and from there through OpenRouter to the AI provider that creates the result. Loading alternative wordings sends the current result and the original for context. Replacements you type yourself stay on the device.',
+    'In file review, reading a page sends its image, and translating a file sends the extracted text, to the same AI provider. Shared files wait in a private inbox on your device and are removed after review; items older than 24 hours are deleted the next time the inbox is checked.',
+    'We do not store the content. The providers may keep it for a limited time under their own rules, and may process it outside the EU.',
+  ] },
+  { title: 'Talk, listening and dictation', body: [
+    'While Talk is on, what the microphone hears goes to OpenAI. When you listen to a room, the sound goes to ElevenLabs, which writes it down and tells voices apart, and the text goes to OpenAI for translation. We keep neither sound nor transcripts. We store only technical details such as time, length and languages, for 90 days.',
+    'Dictation uses the speech recognition of your device; Apple or Google may process the speech for it. The microphone is used only while you use one of these functions. Please tell other people and get their consent before they can be heard.',
+  ] },
+  { title: 'Sensitive content', body: ['Your texts can contain sensitive data about you or others, for example about health. Please do not enter such data, passwords, bank data or professional secrets. If you still choose to enter sensitive data about yourself, you do so with your explicit consent to the processing needed for the translation (Art. 9(2)(a) GDPR).'] },
+  { title: 'Account and usage limits', body: [
+    'Without an account, the app uses an anonymous installation key. If you sign in with Apple, we store your Apple account identifier, the name and email address Apple gives us, an encrypted Apple refresh key and your sessions.',
+    'To enforce limits and prevent abuse, we store how often the service is used, without your texts. Problem reports contain only the category you choose.',
+  ] },
+  { title: 'On your device', body: ['Your current draft, the result and your settings are stored on your device, in secure storage where the device supports it. "Clear current text" removes the draft and the result.'] },
+  { title: 'Who receives data', body: ['These providers process data only as far as their function needs it:'], list: [
+    'Convex: server and database, in the EU',
+    'OpenRouter and the AI provider it selects: translation and correction',
+    'OpenAI: Talk and translation of speech',
+    'ElevenLabs: writing down speech when you listen to a room',
+    'Apple: sign-in; Apple and Google: app store and speech recognition of the device',
+  ] },
+  { title: 'How long we keep data', body: ['Technical request data: about one day. Problem reports and usage records: 30 days. Technical details of live sessions: 90 days. Account data: until you delete the account in Settings, Account, which also revokes the access at Apple. Support emails: until your request is settled and legal retention periods have ended.'] },
+  { title: 'Children and changes', body: ['Lingata is not for children under 13. If you believe a child has used it, write to us and we will delete the data. We update this page when the app changes how it handles data, and announce important changes in the app.'] },
 ];
 
 export default function LingataPrivacyPolicy() {
   return (
-    <main className="min-h-screen bg-[#0a0a0a] text-white">
-      <div className="border-b border-white/5 px-4 py-16">
-        <div className="max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-3 py-1 mb-6">
-            <div className="w-1.5 h-1.5 rounded-full bg-indigo-400" />
-            <span className="text-indigo-400 text-xs font-medium tracking-wide">Lingata Translate</span>
-          </div>
-          <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated September 30, 2026</p>
-        </div>
-      </div>
-      <div className="max-w-2xl mx-auto px-4 py-12 space-y-1">
-        <p className="text-zinc-400 text-sm leading-relaxed px-6 mb-6">This policy explains how Lingata Translate handles information when you use the app.</p>
-        {sections.map((section, index) => (
-          <section key={section.title} className="group rounded-xl p-6 hover:bg-white/[0.03] transition">
-            <div className="flex gap-4">
-              <span className="text-xs text-zinc-600 font-mono mt-1 w-5 shrink-0">{String(index + 1).padStart(2, '0')}</span>
-              <div>
-                <h2 className="text-white font-semibold mb-3">{section.title}</h2>
-                <p className="text-zinc-400 text-sm leading-relaxed">{section.content}</p>
-              </div>
-            </div>
-          </section>
-        ))}
-        <div className="rounded-xl border border-white/10 bg-[#111111] p-6 mt-8">
-          <h2 className="text-white font-semibold mb-3">Contact</h2>
-          <p className="text-zinc-400 text-sm mb-4">For privacy questions or requests, contact CK-Labs.</p>
-          <a href="mailto:info@ck-labs.de" className="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 transition text-white text-sm font-medium px-4 py-2 rounded-lg">info@ck-labs.de</a>
-        </div>
-        <div className="flex gap-4 px-6 pt-8 text-sm">
-          <a href="/lingata-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Lingata Translate Support</a>
-          <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
-        </div>
-      </div>
-    </main>
+    <LegalPage badge="Lingata" title="Privacy Policy" updated="December 25, 2026" intro={<>For the Lingata app. See also the <A href="/lingata-terms-of-use">Terms of Use</A> and <A href="/lingata-support">Support</A>.</>}>
+      <PolicySections sections={sections} />
+      <PrivacyCore lang="en" bases={[
+        'Translation, correction, speech functions, account and support: to provide the service you asked for (Art. 6(1)(b) GDPR).',
+        'Microphone access and sensitive content: your consent (Art. 6(1)(a) and Art. 9(2)(a) GDPR).',
+        'Limits, security and problem reports: our legitimate interest in a safe and affordable service (Art. 6(1)(f) GDPR).',
+        'Storage on your device: strictly necessary for the functions you use (§ 25(2) no. 2 TDDDG).',
+      ]} />
+    </LegalPage>
   );
 }

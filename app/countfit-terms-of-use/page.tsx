@@ -1,34 +1,79 @@
 import type { Metadata } from 'next';
+import { TermsPage, type Sec } from '../legal-core';
 
 export const metadata: Metadata = {
-  title: "CountFit Online Terms of Use | CK Labs",
-  description: "Terms of Use for CountFit Online: account, fitness and health safety, community content, acceptable use, liability and contact.",
+  title: 'CountFit and CountFit Online Terms of Use | CK Labs',
+  description: 'Terms of Use for CountFit and CountFit Online: health and safety, AI coach, paid plans, withdrawal, community rules, liability and contact.',
 };
 
-const sections = [
-  ["1. About these terms", "These Terms of Use govern your use of CountFit Online (\"CountFit\"), a workout planning, logging and social fitness app. By creating an account or using CountFit, you agree to these terms and the Privacy Policy. If you do not agree, do not use the app. The provider can be contacted at info@ck-labs.de."],
-  ["2. Eligibility and account", "You must be at least 13 years old, or the higher minimum age required where you live. Use an email address you control and provide accurate information. Keep your sign-in codes and account access secure. You are responsible for activity under your account and must tell us if you suspect unauthorized use."],
-  ["3. Fitness and health safety", "CountFit provides general fitness information and tools, not medical advice, diagnosis or treatment. Exercise instructions, animations, plans, statistics and calorie estimates may be incomplete or inaccurate and are not a substitute for a doctor, physiotherapist or qualified coach. Ask a healthcare professional before starting a program if you have a health concern, injury, are pregnant, or are unsure whether exercise is appropriate. Stop if you feel pain, dizziness, unusual breathlessness or unwell, and seek help when needed. Exercise carries risk; you are responsible for choosing safe activities, loads and technique."],
-  ["4. Community and your content", "You retain ownership of content you submit. You give us permission to host, process and display it as needed to operate CountFit and according to your sharing settings. Do not post unlawful, hateful, harassing, threatening, sexually exploitative, deceptive or otherwise harmful content. Do not infringe others' rights or present dangerous health advice as professional guidance. We may restrict or remove content or accounts where reasonably necessary to protect users, comply with law or enforce these terms."],
-  ["5. Visibility and sharing", "Your profile and workout visibility depend on the privacy settings you choose. Public content may be visible to other users; private workout sharing is limited as described in the app. Content sent to another user or posted publicly may be copied or retained by its recipients even if you later remove it."],
-  ["6. Acceptable use", "Do not misuse, disrupt, reverse engineer or attempt unauthorized access to CountFit or its systems. Do not use the service to violate laws or another person's rights."],
-  ["7. Availability and changes", "We may update or discontinue parts of CountFit for operational, safety or legal reasons. We will give notice of material changes to these terms and request renewed acceptance where required. We aim to provide a reliable service but cannot guarantee uninterrupted availability."],
-  ["8. Suspension and ending use", "You may stop using CountFit and request account deletion through the app where available or by emailing info@ck-labs.de. We may suspend or end access for serious or repeated violations, security reasons, or legal requirements. Deletion and retention are explained in the Privacy Policy."],
-  ["9. Liability", "Nothing in these terms limits liability where such limitation is prohibited by law, including liability for intent, gross negligence, injury to life, body or health, or mandatory consumer rights. To the extent permitted by law, we are responsible for foreseeable loss caused by our breach of essential obligations; otherwise liability for slight negligence is excluded. CountFit is provided subject to applicable statutory warranties."],
-  ["10. Governing law and contact", "Mandatory consumer protections and the courts available to you under applicable law remain unaffected. For questions about these terms, contact info@ck-labs.de."],
+const extra: Sec[] = [
+  {
+    "title": "Not medical advice",
+    "body": [
+      "CountFit is a training log and motivation tool. All content in the app, including exercise animations, 3D models, illustrations, instructions, voice coaching, workout plans, calorie estimates and statistics, is for general information only. It is not medical, health or professional fitness advice and does not replace a doctor, physiotherapist or qualified coach."
+    ]
+  },
+  {
+    "title": "Check your health first",
+    "body": [
+      "Talk to a doctor before you start any exercise program, especially if you are pregnant, injured, have a heart, lung, joint or other medical condition, take medication, or have not trained in a long time. Stop exercising right away if you feel pain, dizziness, shortness of breath or discomfort, and get medical help if needed."
+    ]
+  },
+  {
+    "title": "Animations and instructions are guidance only",
+    "body": [
+      "Exercise animations and descriptions show a general movement pattern. They may be simplified, may not match your body, equipment or ability, and may contain mistakes. You are responsible for choosing exercises, weights, reps and rest that are safe for you, for using correct technique, for warming up, and for using a spotter and safe equipment where appropriate."
+    ]
+  },
+  {
+    "title": "Your training is your decision",
+    "body": [
+      "Physical exercise carries a risk of injury, illness and, in rare cases, death, even when it is done correctly. You train voluntarily. We do not see you train and cannot check your health, technique, equipment or surroundings. You decide whether and how you train, and you are responsible for that decision. We are not liable for the general risks of sport or for training that ignores these safety notes. If we are at fault, the section on liability applies."
+    ]
+  },
+  {
+    "title": "AI coach",
+    "body": [
+      "The AI coach builds workouts, answers questions and suggests changes to your plan. It is software, not a trainer or a doctor, and it can be wrong. Check every suggestion and change what does not fit you. Do not use it for injuries, illness or emergencies. The number of messages and reviews is limited."
+    ]
+  },
+  {
+    "title": "Paid plans in CountFit Online",
+    "body": [
+      "The basic app is free. You can also buy:",
+      "CountFit Pro removes the limits of the free version and adds the features listed on the plans screen.",
+      "Pro Duo is Pro for you and one partner.",
+      "CountFit Coach is for trainers and has places for the number of students shown. Your students get Pro while they are linked to you and your plan is running, up to that number.",
+      "The plans screen shows what a plan contains, how long it runs and what it costs. Lifetime is a single payment that does not renew. It gives you Pro for as long as CountFit Online is offered."
+    ]
+  },
+  {
+    "title": "Payment, renewal and free trial",
+    "body": [
+      "You pay through your Apple or Google Play account, at the price shown before you confirm. Monthly and yearly plans renew automatically for the same period until you cancel. The store charges you within 24 hours before the current period ends.",
+      "If a plan has a free trial, you see its length and the price after it before you start. The paid period begins when the trial ends, unless you cancel at least 24 hours before. Each person can use the trial once.",
+      "If a price changes, the store tells you in advance and asks for your consent where the law requires it."
+    ]
+  },
+  {
+    "title": "Cancelling",
+    "body": [
+      "You can cancel at any time in the subscription settings of your Apple or Google Play account, at least 24 hours before the period ends. You keep the plan until the end of the period you paid for. After that you are back on the free version and keep all your data.",
+      "Deleting the app or your CountFit account does not cancel a subscription. Buying Lifetime does not cancel one either."
+    ]
+  }
 ];
 
 export default function CountFitTermsOfUse() {
   return (
-    <main className="min-h-screen bg-[#0a0a0a] text-white">
-      <header className="border-b border-white/5 px-4 py-16"><div className="mx-auto max-w-2xl">
-        <span className="mb-6 inline-flex rounded-full border border-indigo-500/20 bg-indigo-500/10 px-3 py-1 text-xs text-indigo-400">CountFit</span>
-        <h1 className="mb-3 text-4xl font-bold tracking-tight">Terms of Use</h1>
-        <p className="text-sm text-zinc-500">Last updated November 7, 2026</p>
-      </div></header>
-      <div className="mx-auto max-w-2xl space-y-1 px-4 py-12">
-        {sections.map(([title, body], i) => <section key={title} className="rounded-xl p-6 hover:bg-white/[0.03]"><div className="flex gap-4"><span className="mt-1 w-5 shrink-0 font-mono text-xs text-zinc-600">{String(i + 1).padStart(2, "0")}</span><div><h2 className="mb-3 font-semibold">{title}</h2><p className="text-sm leading-relaxed text-zinc-400">{body}</p></div></div></section>)}
-      </div>
-    </main>
+    <TermsPage
+      versions={[{
+        app: 'CountFit and CountFit Online', lang: 'en', updated: 'December 25, 2026', privacy: '/countfit-privacy-policy',
+        about: 'CountFit is an iPhone app for counting and logging training that works without an account. CountFit Online is a separate app with an account, training plans, community features and an optional AI coach; it is not released yet. Rules about accounts, community, plans and the AI coach apply to CountFit Online only.',
+        age: 'You must be at least 13 years old, or older if the law where you live sets a higher minimum age for online services.',
+        ios: true, ads: true, community: true, ai: true, extra,
+        purchases: { items: 'the removal of ads in CountFit and paid plans in CountFit Online', subscription: true },
+      }]}
+    />
   );
 }
