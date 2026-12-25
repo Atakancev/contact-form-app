@@ -1,4 +1,5 @@
 import GameList from './GameList';
+import LatestGuides from './_guides/LatestGuides';
 import SupportPage, { supportMetadata, type Support } from './SupportPage';
 
 const support: Support = {
@@ -29,13 +30,17 @@ const jsonLd = {
   ],
 };
 
+export const revalidate = 900;
 export const metadata = supportMetadata(support);
 
 export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <SupportPage support={support}><GameList /></SupportPage>
+      <SupportPage support={support}>
+        <GameList />
+        <div className="mx-auto w-full max-w-3xl px-4 pb-12 text-white"><LatestGuides /></div>
+      </SupportPage>
     </>
   );
 }

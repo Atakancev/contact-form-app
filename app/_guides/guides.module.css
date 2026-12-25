@@ -1,0 +1,12 @@
+.box { width: 100%; }
+.box h2 { font-size: 1.35rem; font-weight: 700; margin: 0 0 16px; color: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.card {
+  display: block; overflow: hidden; border-radius: 16px; text-decoration: none; color: inherit;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .11); transition: border-color .15s, transform .15s;
+}
+.card:hover { border-color: rgba(255, 255, 255, .32); transform: translateY(-2px); }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.card span { display: block; padding: 12px 14px 15px; font-size: 15px; line-height: 1.4; font-weight: 600; color: #ececf0; }
+.all { margin: 16px 0 0; font-size: 15px; }
+.all a { color: #ececf0; text-underline-offset: 4px; text-decoration: underline; }

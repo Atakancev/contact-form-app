@@ -21,7 +21,6 @@ export type GameData = {
   shotName?: string;
   finalTitle: string; finalText: string; finalCtas?: Cta[]; finalNote?: { text: string; link: string; href: string };
   socials?: { label: string; href: string }[];
-  guides?: { hub: string; items: { title: string; href: string; cover: string }[] };
   faq: { q: string; a: string }[];
   os: string; genre: string[]; category?: string; playMode?: string; downloadUrl?: string[]; sameAs?: string[];
   support?: string; iosAppId?: string; theme: Theme;
@@ -70,12 +69,6 @@ export const GAMES: Record<GameSlug, GameData> = {
     heroBack: 10, chars: true,
     finalTitle: "Your kingdom waits", finalText: "Get one email when CrownX launches. No spam, unsubscribe any time.", finalCtas: finalWaitlist,
     finalNote: { text: "On Android?", link: "Join the closed test on Google Play.", href: CROWNX_TEST },
-    guides: { hub: "https://www.ck-labs.de/updates/index.html", items: [
-      { title: "Guild guide: Guild Help, weekly chests, tech and relics", href: "https://www.ck-labs.de/updates/en/crownx-83.html", cover: "/updates/assets/cover-crownx-83.jpg" },
-      { title: "Raids: build a shortlist worth coming back to", href: "https://www.ck-labs.de/updates/en/crownx-save-a-raid-target.html", cover: "/updates/assets/cover-crownx-save-a-raid-target.jpg" },
-      { title: "How to defend your castle and provinces", href: "https://www.ck-labs.de/updates/en/crownx-85.html", cover: "/updates/assets/cover-crownx-85.jpg" },
-      { title: "Guild levels, parishes and elections", href: "https://www.ck-labs.de/updates/en/crownx-118.html", cover: "/updates/assets/cover-crownx-118.jpg" },
-    ] },
     faq: [
       { q: "What is CrownX?", a: "CrownX is a free medieval strategy game for mobile. You build a kingdom, raise an army, join a guild and fight real players for your nation on one shared world map." },
       { q: "Is CrownX pay-to-win?", a: "No. Paid perks are for comfort, never power. You can be #1 without paying." },
@@ -123,10 +116,6 @@ export const GAMES: Record<GameSlug, GameData> = {
       { label: "YouTube", href: "https://www.youtube.com/@tycoonxgame" }, { label: "Facebook", href: "https://facebook.com/tycoonxgame" },
       { label: "Reddit", href: "https://www.reddit.com/r/TycoonX/" }, { label: "Discord", href: "https://discord.gg/9hyZXmAW7" },
     ],
-    guides: { hub: "https://www.ck-labs.de/updates/index.html", items: [
-      { title: "What is the best multiplayer tycoon game?", href: "https://www.atakancevik.com/updates/en/best-multiplayer-tycoon-game.html", cover: "/updates/assets/cover-tycoonx-pool-1.jpg" },
-      { title: "TycoonX: run a real multiplayer company", href: "https://www.atakancevik.com/updates/en/tycoonx-multiplayer-company-game.html", cover: "/updates/assets/cover-tycoonx-pool-2.jpg" },
-    ] },
     faq: [
       { q: "What is TycoonX?", a: "TycoonX is a free multiplayer tycoon game. You grow crops, make products and sell them to real players, run a company with real employees, and also paint, write, make music, fish and play mini games." },
       { q: "Is TycoonX pay-to-win?", a: "No. TycoonX is free to play with no pay-to-win and no forced ads." },

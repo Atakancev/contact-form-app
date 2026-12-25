@@ -126,7 +126,7 @@
   text-decoration: none; display: block; border-radius: 18px; overflow: hidden;
   background: var(--panel); border: 1px solid var(--line);
 }
-.guide img { width: 100%; height: auto; display: block; }
+.guide img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .guide span { display: block; padding: 14px 16px; color: var(--ink); font-weight: 700; }
 
 .faq { max-width: 800px; margin: 0 auto; padding: 24px clamp(16px, 4vw, 48px) 56px; }

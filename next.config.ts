@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   // Each game has one waitlist address. These are the old language versions.
   async redirects() {
     return [
+      { source: '/updates', destination: '/updates/index.html', permanent: true },
       { source: '/crownx-waitlist/:lang(en|de|tr)', destination: '/crownx-waitlist', permanent: true },
       { source: '/waitlist/:game/:lang(en|de|tr)', destination: '/waitlist/:game', permanent: true },
     ];

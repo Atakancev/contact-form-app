@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { BrandFonts, BrandTitle, Headline, brandVars } from "./brand";
 import StoreBar, { Arrow, StoreIcon, storeKind, type StoreLink } from "./StoreBar";
+import { coverUrl, getGuides } from "../_guides/guides";
 import s from "./gamepage.module.css";
 import { GAMES, MAIN_HOST, type GameData, type GameSlug, type SiteId } from "./games";
 
@@ -192,20 +193,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
         )}
       </section>
 
-      {g.guides && (
-        <section className={s.guides}>
-          <h2 className={s.h2}><Headline slug={g.slug}>{`${g.name} guides`}</Headline></h2>
-          <div className={s.guideGrid}>
-            {g.guides.items.map((x) => (
-              <a key={x.href} href={x.href} className={s.guide}>
-                <Image src={x.cover} alt="" width={600} height={315} loading="lazy" />
-                <span>{x.title}</span>
-              </a>
-            ))}
-          </div>
-          <p className={s.small}><a href={g.guides.hub}>All game updates and guides <Arrow /></a></p>
-        </section>
-      )}
+      <GameGuides slug={g.slug} name={g.name} lang={lang} />
 
       <section className={s.faq}>
         <h2 className={s.h2}>{ui.faq}</h2>
@@ -227,5 +215,32 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
       </footer>
       <StoreBar icon={asset(g, "icon.jpg")} name={g.name} note={g.claim} links={barLinks} lang={lang} />
     </Root>
+  );
+}
+
+const GUIDES = {
+  en: { title: (name: string) => `${name} guides`, all: "All game guides" },
+  tr: { title: (name: string) => `${name} rehberleri`, all: "Tüm oyun rehberleri" },
+};
+
+/** The newest guides about this game, straight from the guides engine. */
+async function GameGuides({ slug, name, lang }: { slug: GameSlug; name: string; lang: "en" | "tr" }) {
+  const guides = await getGuides(lang, slug, 6);
+  if (!guides.length) return null;
+  const hub = `https://${guides[0].site}/updates/${lang === "en" ? "" : `${lang}/`}index.html`;
+  return (
+    <section className={s.guides}>
+      <h2 className={s.h2}><Headline slug={slug}>{GUIDES[lang].title(name)}</Headline></h2>
+      <div className={s.guideGrid}>
+        {guides.map((x) => (
+          <a key={x.url} href={x.url} className={s.guide}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={coverUrl(x.cover)} alt="" width={800} height={450} loading="lazy" decoding="async" />
+            <span>{x.title}</span>
+          </a>
+        ))}
+      </div>
+      <p className={s.small}><a href={hub}>{GUIDES[lang].all} <Arrow /></a></p>
+    </section>
   );
 }
