@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "IslandX Terms of Use | CK Labs",
-  description: "Terms of Use for IslandX (formerly ChatCity): accounts, Community Rules, your content, diamonds and refunds, moderation and AI features.",
+  description: "Terms of Use for IslandX (formerly ChatCity): accounts, Community Rules, your content, diamonds and refunds, moderation, AI features, liability and law.",
 };
 
 // The same text as the English terms of use in the app: change both together.
@@ -11,6 +11,7 @@ const sections = [
     title: "Using IslandX",
     paragraphs: [
       "These terms govern IslandX, operated by CK Labs. By checking the onboarding agreement and tapping Accept & enter, you agree to these terms and the Community Rules and acknowledge the Privacy Policy. Read the Privacy Policy for information about personal data. Contact info@ck-labs.de for support.",
+      "CK Labs is the business name of Atakan Çevik, Prämonstratenserstraße 80, 51069 Köln, Germany.",
     ],
   },
   {
@@ -31,6 +32,7 @@ const sections = [
     paragraphs: [
       "You retain rights you have in content you submit. Submit only content you have permission to use. You allow CK Labs and its service providers to store, process and display that content as needed to deliver the features you choose and moderate the service.",
       "Public features may show your display name and photo with your content. This permission does not transfer ownership of your content.",
+      "You are responsible for what you post. If you culpably violate other people’s rights and they make claims against us because of it, you must compensate us for the resulting damage as provided by law.",
     ],
   },
   {
@@ -39,6 +41,7 @@ const sections = [
       "Use the in-app report, block and mute controls if content or another user causes concern. You may also contact info@ck-labs.de.",
       "CK Labs may remove content, restrict features, suspend or terminate accounts that violate these terms or applicable law. Contact support if you believe a moderation decision was incorrect.",
       "Moderation does not guarantee every message or user is safe.",
+      "Automatic checks can also hide, replace or remove content and pause your chat. Where the law requires it, we tell you why. If you disagree, write to us and a person will review the decision.",
     ],
   },
   {
@@ -48,6 +51,7 @@ const sections = [
       "Prices, durations and any payment conditions must be shown before a transaction. Store billing, refunds and cancellation rules apply to purchases through Apple or Google, together with applicable consumer rights.",
       "Deleting an account does not itself cancel a store subscription or request a refund; manage any subscription with the store.",
       "If the store refunds a purchase, we take the diamonds back. If you have already spent them, the missing amount is deducted from diamonds you receive later.",
+      "You receive a personal right to use diamonds and other virtual items in the app; you do not own them. Diamonds are delivered immediately. By buying them you ask for this and accept that, where the law allows, your right of withdrawal ends once they are delivered. We may remove diamonds and items gained through cheating, bugs or fraud. Your legal rights if something you bought does not work are unaffected.",
     ],
   },
   {
@@ -60,18 +64,33 @@ const sections = [
     title: "Availability and fair use",
     paragraphs: [
       "Features can change or be unavailable during maintenance or technical problems. Do not exploit bugs, automate abuse, attempt unauthorized access or interfere with other users or the service. Nothing in these terms excludes mandatory consumer rights or liabilities that cannot lawfully be excluded.",
+      "Cheats, bots, modified apps, several accounts used to gain extra rewards, and buying or selling accounts or diamonds outside the app are not allowed. We do not promise that IslandX is always available or free of errors.",
     ],
   },
   {
     title: "Leaving the service",
     paragraphs: [
       "You can sign out at any time or permanently delete your account from Profile → Account & privacy. Deletion removes associated content and owned app data from active systems and cannot be undone. See the Privacy Policy for retention details.",
+      "We may end your access with 30 days’ notice, or immediately if you seriously or repeatedly break these terms. If we close IslandX, we announce it in the app at least 30 days before, where reasonably possible.",
     ],
   },
   {
     title: "Updates and contact",
     paragraphs: [
       "The current terms are available in the app. Material changes should be communicated before they apply where required. Questions and complaints can be sent to CK Labs at info@ck-labs.de.",
+      "If we change these terms in an important way, we tell you in the app and ask for your agreement where the law requires it. If one part of these terms is invalid, the rest still applies.",
+    ],
+  },
+  {
+    title: "Liability",
+    paragraphs: [
+      "We are fully liable for intent and gross negligence, for injury to life, body or health, under product liability law, and wherever the law does not allow a limit. For slight negligence we are liable only if we breach an essential duty, meaning a duty that makes the contract possible in the first place and on which you may rely. In that case our liability is limited to the damage that is typical and foreseeable. Otherwise our liability for slight negligence is excluded. We are not responsible for what other users say or do, or for deals you make with them, unless the law makes us responsible.",
+    ],
+  },
+  {
+    title: "Law and disputes",
+    paragraphs: [
+      "German law applies, without the UN Convention on Contracts for the International Sale of Goods. If you are a consumer, the mandatory consumer protection of the country where you live still applies, and you can use the courts there. We are neither willing nor obliged to take part in dispute resolution before a consumer arbitration board.",
     ],
   },
 ];
@@ -121,6 +140,7 @@ export default function ChatCityTermsOfUse() {
 
         <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
           <a href="/chatcity-privacy-policy" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Privacy Policy</a>
+          <a href="/impressum" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Impressum</a>
           <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
         </div>
