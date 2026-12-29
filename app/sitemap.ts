@@ -10,7 +10,7 @@ const PAGES = [
   '/tycoonx-delete-account', '/tycoonx-security', '/tycoonx-eula', '/tycoonx-impressum',
   '/mafiax-privacy-policy', '/crownx-privacy-policy', '/crownx-terms-of-use',
   '/countfit-privacy-policy', '/countfit-terms-of-use', '/memori-privacy-policy', '/lillys-grove-privacy-policy',
-  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/comfort-break-privacy-policy', '/isas-restaurant-privacy-policy', '/chatcity-privacy-policy', '/chatcity-terms-of-use', '/kesan-privacy-policy', '/lingata-privacy-policy', '/warx-privacy-policy',
+  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/comfort-break-privacy-policy', '/isas-restaurant-privacy-policy', '/chatcity-privacy-policy', '/chatcity-terms-of-use', '/chatcity-child-safety', '/kesan-privacy-policy', '/lingata-privacy-policy', '/warx-privacy-policy',
   '/mafiax-terms-of-use', '/kesan-terms-of-use', '/donerci-ata-terms-of-use', '/comfort-break-terms-of-use', '/isas-restaurant-terms-of-use', '/memori-terms-of-use', '/warx-terms-of-use', '/lingata-terms-of-use',
   '/impressum', '/datenschutz', '/cookies', '/widerruf',
 ];

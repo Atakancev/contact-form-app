@@ -25,6 +25,7 @@ const sections = [
       "When you play an expedition, we turn a random ID that the app creates on your device, and your network address, into scrambled codes (hashes). We use these codes only to recognise when one person plays with several accounts, so that rewards and levels stay fair. We do not store the ID or the network address itself for this, and we delete the codes after 30 days.",
       "When you buy diamonds, Apple or Google processes the payment. We never receive your card details. The app gives the store your account’s random ID so that the diamonds reach the right account. We receive and store the product, transaction number, time and refund status, linked to your account.",
       "If you look around without an account, we create a temporary visitor account and delete it after about 14 days. The app stores your sign-in and settings on your device so that it works.",
+      "When you join, we ask for your month and year of birth. We only save your age. We also save which version of our rules you agreed to and when.",
     ],
   },
   {
@@ -51,6 +52,7 @@ const sections = [
       "Translation and AI resident features may send the relevant conversation text and context to configured AI providers, including Google Gemini, OpenAI or OpenRouter and its selected model provider. Do not include passwords or sensitive personal information in chat or translation requests. These services may process information outside your country under their own applicable service terms and data protection arrangements.",
       "Our support helper is an AI. When you send a support ticket, feature request, bug report or follow-up message, its text and screenshots are sent to OpenAI to answer you, ask short questions, summarize the request for our team and check public posts against the Community Rules. Related account information is included: your diamond balance, private room rental, chat pauses, avatar order status and recent game notifications. Do not include passwords or sensitive personal information there either. You can ask for a person at any time; new messages in that request are then no longer sent to the AI.",
       "To keep the city safe, room and expedition chat, nicknames, profile photos, photo captions and comments are sent to OpenAI and checked automatically. Content can then be hidden, replaced or removed, and chat can be paused. You can ask us for a review by a person. Recent public room chat with display names is also sent to OpenAI to write the city news. Hetzner runs our realtime server. Apple and Google handle purchases under their own responsibility. When data is processed outside the EU, we rely on the safeguards the law provides, such as the EU-U.S. Data Privacy Framework or standard contractual clauses. We do not sell your data, show third-party ads or track you across other apps.",
+      "Photos you share in the city feed are checked in the same way. We ask for your agreement to the AI features when you join. If you no longer agree, you can delete your account at any time.",
     ],
   },
   {
@@ -72,7 +74,7 @@ const sections = [
   {
     title: "Age and safety",
     paragraphs: [
-      "IslandX is intended for users aged 13 or older, subject to a higher minimum age or parental consent requirement where local law requires it. Do not share personal contact details, identity documents or financial information. Parents or guardians can contact info@ck-labs.de about an underage account.",
+      "IslandX is for people aged 16 or older. A higher minimum age applies where local law requires it. Do not share personal contact details, identity documents or financial information. Parents or guardians can contact info@ck-labs.de about an underage account.",
     ],
   },
   {
@@ -93,7 +95,7 @@ export default function ChatCityPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">IslandX</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 29, 2026</p>
         </div>
       </div>
 
@@ -133,6 +135,7 @@ export default function ChatCityPrivacyPolicy() {
 
         <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
           <a href="/chatcity-terms-of-use" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Terms of Use</a>
+          <a href="/chatcity-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
           <a href="/impressum" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Impressum</a>
           <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>

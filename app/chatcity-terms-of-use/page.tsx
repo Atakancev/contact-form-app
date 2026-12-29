@@ -18,7 +18,7 @@ const sections = [
   {
     title: "Accounts and eligibility",
     paragraphs: [
-      "You must be at least 13 and meet any higher age or parental consent requirement that applies in your location. Provide accurate account information, keep login credentials secret and use your own account. Do not impersonate another person or evade a suspension. You are responsible for activity you authorize through your account.",
+      "You must be at least 16 and meet any higher minimum age that applies in your location. Provide accurate account information, keep login credentials secret and use your own account. Do not impersonate another person or evade a suspension. You are responsible for activity you authorize through your account.",
     ],
   },
   {
@@ -106,7 +106,7 @@ export default function ChatCityTermsOfUse() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">IslandX</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Terms of Use</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 25, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 29, 2026</p>
         </div>
       </div>
 
@@ -151,6 +151,7 @@ export default function ChatCityTermsOfUse() {
 
         <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
           <a href="/chatcity-privacy-policy" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Privacy Policy</a>
+          <a href="/chatcity-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
           <a href="/impressum" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Impressum</a>
           <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
