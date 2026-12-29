@@ -12,6 +12,7 @@ const TEXT: Record<string, string> = {
   'lillys-grove': 'Cozy garden game',
   'lillys-restaurant': 'Cozy restaurant game',
   'donerci-ata': 'Funny döner shop game',
+  'comfort-break': 'Funny motorway services tycoon',
   islandx: 'Chat and dance island',
   calmpunk: 'Relaxing drive and taxi in the year 2100',
 };

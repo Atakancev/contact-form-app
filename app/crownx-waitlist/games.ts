@@ -1,12 +1,13 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
 type Game = {
   name: string;
+  names?: Partial<Record<WaitlistLocale, string>>; // when the game has another name in that language
   icon: string; // absolute path on kurzai.com, used in emails
   androidUrl?: string;
   updatesUrl?: string;
@@ -215,6 +216,46 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  'comfort-break': {
+    name: 'Comfort Break',
+    names: { de: 'Pinkelpause', tr: 'İhtiyaç Molası' },
+    icon: '/waitlist-icons/comfort-break.png',
+    text: {
+      en: {
+        metaTitle: 'Comfort Break waitlist – funny motorway tycoon game',
+        metaDescription: 'Comfort Break is a funny tycoon game: turn one portable loo and a goose in a tie into proper motorway services. Join the waitlist for launch news.',
+        title: 'He bought a hotel. He got a loo.',
+        lead: 'Ata bought a five-star hotel with sea view online. What arrived was one portable loo by the motorway, a puddle and a goose in a tie who believes it runs the place. Leave your email and we will tell you when Comfort Break opens its door.',
+        points: [
+          'Build a tea garden, shop, petrol station, motel and even a Goose Office.',
+          'Set prices, pick builders and see exactly why somebody drove past.',
+          'Plays offline, with no account and no forced ads.',
+        ],
+      },
+      de: {
+        metaTitle: 'Pinkelpause-Warteliste – das lustige Rasthof-Spiel',
+        metaDescription: 'Pinkelpause ist ein lustiges Aufbauspiel: Mach aus einem Klohäuschen und einer Gans mit Krawatte eine richtige Raststätte. Trag dich in die Warteliste ein.',
+        title: 'Hotel gekauft. Klo bekommen.',
+        lead: 'Ata hat im Internet ein Fünf-Sterne-Hotel mit Meerblick gekauft. Geliefert wurden ein Klohäuschen an der Autobahn, eine Pfütze und eine Gans mit Krawatte, die sich für den Chef hält. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald Pinkelpause die Tür aufmacht.',
+        points: [
+          'Bau Teegarten, Kiosk, Tankstelle, Motel und sogar ein Gänsebüro.',
+          'Leg die Preise fest, such dir Handwerker aus und sieh, warum jemand vorbeigefahren ist.',
+          'Läuft ohne Internet, ohne Konto und ohne Zwangswerbung.',
+        ],
+      },
+      tr: {
+        metaTitle: 'İhtiyaç Molası bekleme listesi – komik tesis oyunu',
+        metaDescription: 'İhtiyaç Molası komik bir işletme oyunu: tek kabinden, bir de kravatlı kazdan koca bir dinlenme tesisi kur. Bekleme listesine katıl, çıkınca haber verelim.',
+        title: 'Otel aldı. Tuvalet geldi.',
+        lead: 'Ata internetten deniz manzaralı, beş yıldızlı otel aldı. Gelen: otoyol kenarında tek kişilik bir kabin, bir su birikintisi, bir de kendini müdür sanan kravatlı bir kaz. E-posta adresini bırak, kapı açılınca sana haber verelim.',
+        points: [
+          'Çay bahçesi, bakkal, benzinlik, motel, hatta Kaz Müdürlüğü kur.',
+          'Fiyatı sen koy, ustayı sen seç, kimin neden geçip gittiğini gör.',
+          'İnternetsiz oynanır. Hesap yok, araya giren reklam yok.',
+        ],
+      },
+    },
+  },
   islandx: {
     name: 'IslandX',
     icon: '/waitlist-icons/islandx.png',
@@ -264,7 +305,9 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın' };
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', 'İhtiyaç Molası': '’nın' };
+
+export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 
 function swap<T extends Record<string, unknown>>(obj: T, name: string): T {
   const out: Record<string, unknown> = {};
@@ -277,12 +320,12 @@ function swap<T extends Record<string, unknown>>(obj: T, name: string): T {
 export function copyFor(game: GameId, locale: WaitlistLocale) {
   const base = COPY[locale];
   if (game === 'crownx') return base;
-  const g = GAMES[game];
-  return { ...swap(base, g.name), ...g.text![locale], eyebrow: `${g.name} · ${base.eyebrow.split('·')[1].trim()}` };
+  const name = nameFor(game, locale);
+  return { ...swap(base, name), ...GAMES[game].text![locale], eyebrow: `${name} · ${base.eyebrow.split('·')[1].trim()}` };
 }
 
 export const mailFor = (game: GameId, locale: WaitlistLocale) =>
-  game === 'crownx' ? MAIL[locale] : swap(MAIL[locale], GAMES[game].name);
+  game === 'crownx' ? MAIL[locale] : swap(MAIL[locale], nameFor(game, locale));
 
 export const pagesFor = (game: GameId, locale: WaitlistLocale) =>
-  game === 'crownx' ? PAGES[locale] : swap(PAGES[locale], GAMES[game].name);
+  game === 'crownx' ? PAGES[locale] : swap(PAGES[locale], nameFor(game, locale));

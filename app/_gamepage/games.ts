@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "calmpunk";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -423,6 +423,50 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Casual", "Simulation", "Comedy"], playMode: "SinglePlayer", support: "https://kurzai.com/donerci-ata-support",
     theme: { bg: ["#ffe2a0", "#fbcf78", "#f4bd5c"], accent: "#b3200f", accent2: "#a61c0e", title1: "#dd3a26", titleShadow: "#4a2314", ink: "#4a2314", muted: "#54321f", panel: "rgba(255,248,234,.9)", line: "rgba(74,35,20,.32)", btnInk: "#fff8ea", btnShadow: "#4a2314", sec: ["#1f8f8b", "#157270", "#0b4a49"], secInk: "#ffffff" },
   },
+
+  "comfort-break": {
+    slug: "comfort-break", name: "Comfort Break", route: "/comfort-break", status: "soon",
+    metaTitle: "Comfort Break: Funny Motorway Services Tycoon Game",
+    description: "Comfort Break is a funny tycoon game about a motorway stop. Start with one portable loo and a goose in a tie, build proper services. Plays offline.",
+    keywords: ["Comfort Break", "motorway services game", "rest stop tycoon", "rest stop game", "funny tycoon game", "offline tycoon game", "toilet tycoon", "business simulation game", "Pinkelpause Spiel", "Rasthof Tycoon", "İhtiyaç Molası oyunu", "dinlenme tesisi oyunu"],
+    ogTitle: "Comfort Break: He bought a hotel. He got a loo.",
+    ogDescription: "One portable loo, one goose in a tie, one dream. Build the finest motorway services. Plays offline. Join the waitlist.",
+    what: "The funny motorway services tycoon",
+    badge: "Coming soon · Join the waitlist", claim: "He bought a hotel. He got a loo.",
+    lead: "Ata bought a five-star hotel with sea view online. What arrived was one portable loo by the motorway. The sea is a puddle, and in it lives a goose in a tie who believes it runs the place. Now make the advert true.",
+    ctas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    promises: [
+      { icon: "noads", title: "No forced ads", text: "Video presents play only when you ask for one." },
+      { icon: "offline", title: "Plays offline", text: "No account and no signal needed, not even in the tunnel." },
+      { icon: "calm", title: "Broke is not the end", text: "Trouble always gives notice, and the game goes on." },
+      { icon: "build", title: "15 things to build", text: "From one loo to petrol, a motel and a Goose Office." },
+    ],
+    features: [
+      { shot: 2, kicker: "For honour and lemons", title: "Open the door. Hold your breath.", text: "Scrub the cabin yourself: mud, stickers and cobwebs all come off by hand. You never know what turns up, from false teeth to a treasure map.", points: ["Scrub, plunge, pour tea, count change, stop the pump on the penny", "Not in the mood? Hire somebody"] },
+      { shot: 3, kicker: "Which tomorrow?", title: "Three builders, one job.", text: "Builders come to your folding table with their offers. One is cheap, one is good, one is on time. Nobody is all three, so read the small print and haggle.", points: ["15 buildings, each with three or four tiers", "Over 100 extras, from a winking mirror to a toilet-roll airship"] },
+      { shot: 4, kicker: "Those are not flowers", title: "Prices up, bushes full.", text: "Set the price for the loo, the tea, the toast and more. The curve shows how many guests pay and how many leave. Go too high and they consider the hedge.", points: ["Watch demand bend while you move the price", "Guests weigh up price, queue and cleanliness"] },
+      { shot: 6, kicker: "The Manager is looking into it", title: "Whoever drives by has a reason.", text: "The road report shows who drove past and why: missed the sign, needed nothing, or went elsewhere. The goose has remarks.", points: ["Every traveller has a bladder, a wallet and a limit", "Fix the reason and more cars pull in"] },
+      { shot: 5, kicker: "Mum, look!", title: "Yesterday one loo, today all this.", text: "Tea garden, corner shop, restaurant, petrol, car wash, motel and a pond. Cars, vans and coaches fill the car park, and so do wedding parties.", points: ["Weather and seasons change what people want", "Work your way up to five stars"] },
+      { shot: 7, kicker: "The goose resigned", title: "A bit too much tea.", text: "Pour the tea by hand and stop in time. If you don't, the sea view comes early.", points: ["Tea for the guests, sugar on the side", "Small jobs you do with your own finger"] },
+      { shot: 8, kicker: "No interest, just cake", title: "Mum's savings club beats the bank.", text: "The phone never stops: Mum, your sister, your rival Ferit across the road, Inspector Nizami and the man from the bank. Each has a problem and a proposal.", points: ["Hundreds of decisions, headlines and chats", "Nobody forgets your answer"] },
+      { shot: 9, kicker: "It never falls. So far.", title: "There are shares. And debts, obviously.", text: "Loans, shares, insurance, coach contracts and wholesalers who love to haggle. All with play money, thankfully.", points: ["Read the news: tomorrow's rain sells today's paper", "Getting rich quickly would be suspicious"] },
+    ],
+    shotAlt: ["Comfort Break: He bought a hotel. He got a loo. Ata stares at one blue portable loo by the motorway, plays offline", "Open the door, hold your breath: scrubbing the cabin clean by hand", "Three builders with three offers for a brick toilet block", "Prices up, bushes full: the price screen with its demand curve", "Yesterday one loo, today all this: busy motorway services with cars and guests", "Whoever drives by has a reason: the road report", "A bit too much tea: pouring tea by hand", "Mum's savings club beats the bank: the savings circle on the phone", "There are shares, and debts, obviously: a price chart in the game", "The sea view is in progress: the services at night, Ata and the goose in deckchairs"],
+    heroBack: 5, chars: true,
+    finalTitle: "The sea view is in progress.", finalText: "Leave your email and we will write once Comfort Break opens its door. No spam, and you can leave the queue any time.",
+    finalCtas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    faq: [
+      { q: "What is Comfort Break?", a: "Comfort Break is a funny tycoon game for phones. You start with one portable loo by the motorway and build it into full motorway services with a tea garden, shop, restaurant, petrol station and motel." },
+      { q: "Can I play Comfort Break offline?", a: "Yes. The game runs without internet and without an account. Only purchases and video presents need a connection." },
+      { q: "Are there ads?", a: "No ad ever interrupts the game. Video presents play only when you tap one, and purchases are optional." },
+      { q: "Is it a real business game?", a: "Yes. You set prices, watch demand, hire staff, choose builders, take loans, buy shares and sign coach contracts. The goose is less serious." },
+      { q: "Can I lose the game?", a: "Going broke is not the end. Trouble gives notice, and you can carry on." },
+      { q: "Is Comfort Break the same game as Pinkelpause and İhtiyaç Molası?", a: "Yes. It is called Pinkelpause in German and İhtiyaç Molası in Turkish. The game speaks English, German and Turkish." },
+      { q: "When can I play?", a: "Comfort Break is not out yet. Join the waitlist and we will email you when it launches on iPhone and Android." },
+    ],
+    os: "iOS, Android", genre: ["Simulation", "Tycoon", "Comedy"], playMode: "SinglePlayer", support: "https://kurzai.com/comfort-break-support",
+    theme: { bg: ["#ffe9dc", "#ffd9c6", "#ffc9ae"], accent: "#b3200f", accent2: "#a61c0e", title1: "#d9271d", titleShadow: "#4a2314", ink: "#4a2314", muted: "#5a3322", panel: "rgba(255,248,234,.92)", line: "rgba(74,35,20,.32)", btnInk: "#fff8ea", btnShadow: "#4a2314", sec: ["#1b72b3", "#135a90", "#0b3b61"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "islandx", "calmpunk"];
+export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];

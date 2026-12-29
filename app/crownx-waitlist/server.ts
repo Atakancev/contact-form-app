@@ -1,6 +1,6 @@
 import { Resend } from 'resend';
 import { WaitlistLocale } from './copy';
-import { GAMES, GameId, mailFor } from './games';
+import { GAMES, GameId, mailFor, nameFor } from './games';
 
 export const SITE_URL = 'https://kurzai.com';
 const FROM_EMAIL = 'waitlist@ck-labs.de';
@@ -51,7 +51,7 @@ export async function sendConfirmationEmail(email: string, locale: WaitlistLocal
 <span style="display:none;max-height:0;overflow:hidden">${e(m.preheader)}</span>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b0d12;padding:32px 12px"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#141821;border:1px solid #262b38;border-radius:18px">
-<tr><td style="padding:32px 32px 8px"><img src="${SITE_URL}${g.icon}" width="56" height="56" alt="${e(g.name)}" style="border-radius:14px;display:block"></td></tr>
+<tr><td style="padding:32px 32px 8px"><img src="${SITE_URL}${g.icon}" width="56" height="56" alt="${e(nameFor(game, locale))}" style="border-radius:14px;display:block"></td></tr>
 <tr><td style="padding:8px 32px 0"><h1 style="margin:0 0 12px;font-size:24px;line-height:1.25;color:#ffffff">${e(m.heading)}</h1>
 <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#c9d0dd">${e(m.body)}</p>
 <a href="${confirm}" style="display:inline-block;background:#f5c451;color:#1a1204;font-weight:700;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:12px">${e(m.button)}</a>

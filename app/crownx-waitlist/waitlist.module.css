@@ -9,6 +9,7 @@
 .page[data-brand="lillys-restaurant"] .title { color: #ffd9cf; }
 .page[data-brand="donerci-ata"] .title { color: #ffdf9e; }
 .page[data-brand="donerci-ata"] .logo { width: 180px; }
+.page[data-brand="comfort-break"] .title { color: #ffd2c2; }
 .page[data-brand="islandx"] .title { background: linear-gradient(180deg, #fff9ea 25%, #ffd79a); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* CALMPUNK: laid out like the game's title screen */

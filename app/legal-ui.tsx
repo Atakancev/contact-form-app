@@ -20,7 +20,7 @@ export function LegalPage({
           <div className="w-1.5 h-1.5 rounded-full bg-indigo-400" />
           <span className="text-indigo-400 text-xs font-medium tracking-wide">{badge}</span>
         </div>
-        <h1 className="text-4xl font-bold tracking-tight mb-3">{title}</h1>
+        <h1 className="text-3xl font-bold tracking-tight mb-3 [overflow-wrap:anywhere] sm:text-4xl">{title}</h1>
         {intro && <p className="text-zinc-400 text-sm leading-relaxed mb-10">{intro}</p>}
         <div className="space-y-6">{children}</div>
         <p className="text-zinc-600 text-xs mt-8">Stand / Last updated: {updated}</p>
