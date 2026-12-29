@@ -14,6 +14,7 @@ const support: Support = {
     { label: "IslandX privacy policy", href: "/islandx-privacy-policy" },
     { label: "IslandX terms of use", href: "/islandx-terms-of-use" },
     { label: "IslandX child safety", href: "/islandx-child-safety" },
+    { label: "Delete your IslandX account", href: "/islandx-delete-account" },
   ],
   project: "IslandX",
 };
