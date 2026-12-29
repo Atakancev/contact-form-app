@@ -28,7 +28,7 @@ export default function Impressum() {
         <p>
           E-Mail: <A href="mailto:info@ck-labs.de">info@ck-labs.de</A>
           <br />
-          Telefon: <A href="tel:+4915750464587">+49 15750464587</A>
+          Telefon: <A href="tel:+491777197390">+49 177 7197390</A>
           <br />
           Website: <A href="https://ck-labs.de">ck-labs.de</A>
         </p>

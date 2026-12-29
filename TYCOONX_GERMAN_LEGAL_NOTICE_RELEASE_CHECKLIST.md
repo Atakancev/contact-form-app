@@ -12,7 +12,7 @@ The public page currently identifies:
 
 - Atakan Cevik, trading as CK-Labs;
 - Prämonstratenserstraße 80, 51069 Köln, Germany;
-- telephone +49 15750464587;
+- telephone +49 177 7197390;
 - email cevikdev@gmail.com;
 - a conditional DSA contact point for TycoonX functions to which Articles 11 or 12 DSA apply;
 - German and English as contact languages; and

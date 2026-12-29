@@ -29,8 +29,8 @@ export default function TycoonXImpressum() {
             <div className="space-y-2 text-zinc-300">
               <p>
                 Telefon:{' '}
-                <a href="tel:+4915750464587" className="text-indigo-400 hover:text-indigo-300 transition">
-                  +49 15750464587
+                <a href="tel:+491777197390" className="text-indigo-400 hover:text-indigo-300 transition">
+                  +49 177 7197390
                 </a>
               </p>
               <p>

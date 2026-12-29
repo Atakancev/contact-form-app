@@ -14,7 +14,7 @@ Deutschland
 
 ## Kontakt
 
-Telefon: +49 15750464587  
+Telefon: +49 177 7197390  
 E-Mail: cevikdev@gmail.com
 
 Für Anfragen zu Konten, Käufen, Sicherheit, Datenschutz, Moderation, Community-Sicherheit oder TycoonX allgemein kann zusätzlich der öffentliche TycoonX-Support genutzt werden.

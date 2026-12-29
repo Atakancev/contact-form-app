@@ -58,7 +58,7 @@ Atakan Cevik, trading as CK-Labs
 Prämonstratenserstraße 80  
 51069 Köln  
 Germany  
-Telephone: +49 15750464587  
+Telephone: +49 177 7197390  
 Email: cevikdev@gmail.com
 
 ## 6. Updates and Supported Versions

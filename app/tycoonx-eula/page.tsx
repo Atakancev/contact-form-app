@@ -38,7 +38,7 @@ const sections = [
     title: 'Maintenance and Support',
     body: [
       'CK-Labs is solely responsible for providing maintenance and support services for the Licensed Application as specified by CK-Labs or as required by applicable law. Apple has no obligation whatsoever to provide maintenance or support services for TycoonX.',
-      'Questions, complaints, or claims concerning TycoonX may be directed to Atakan Cevik, trading as CK-Labs, Prämonstratenserstraße 80, 51069 Köln, Germany, telephone +49 15750464587, email cevikdev@gmail.com.',
+      'Questions, complaints, or claims concerning TycoonX may be directed to Atakan Cevik, trading as CK-Labs, Prämonstratenserstraße 80, 51069 Köln, Germany, telephone +49 177 7197390, email cevikdev@gmail.com.',
     ],
   },
   {
