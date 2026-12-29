@@ -3,7 +3,7 @@ import { TermsSupplement } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "IslandX Terms of Use | CK Labs",
-  description: "Terms of Use for IslandX (formerly ChatCity): accounts, Community Rules, your content, diamonds and refunds, moderation, AI features, liability and law.",
+  description: "Terms of Use for IslandX: accounts, Community Rules, your content, diamonds and refunds, moderation, AI features, liability and law.",
 };
 
 // The same text as the English terms of use in the app: change both together.
@@ -96,7 +96,7 @@ const sections = [
   },
 ];
 
-export default function ChatCityTermsOfUse() {
+export default function IslandXTermsOfUse() {
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-white">
       <div className="border-b border-white/5 px-4 py-16">
@@ -112,7 +112,7 @@ export default function ChatCityTermsOfUse() {
 
       <div className="max-w-2xl mx-auto px-4 py-12 space-y-1">
         <p className="text-zinc-400 text-sm leading-relaxed px-6 mb-6">
-          These are the terms for using IslandX (formerly ChatCity).
+          These are the terms for using IslandX.
         </p>
 
         {sections.map((section, index) => (
@@ -134,8 +134,8 @@ export default function ChatCityTermsOfUse() {
         {/* Only what the app text above does not cover, so that no rule appears twice. */}
         <TermsSupplement
           cfg={{
-            app: 'IslandX', lang: 'en', updated: '', privacy: '/chatcity-privacy-policy', age: '',
-            about: 'IslandX (formerly ChatCity) is an online community and game with rooms, chat and virtual items.',
+            app: 'IslandX', lang: 'en', updated: '', privacy: '/islandx-privacy-policy', age: '',
+            about: 'IslandX is an online community and game with rooms, chat and virtual items.',
             ios: true, community: true, purchases: { items: 'diamonds and other digital content shown in the app' },
           }}
           only={['Purchases and right of withdrawal', 'Reports, moderation and complaints', 'Apple App Store']}
@@ -150,10 +150,10 @@ export default function ChatCityTermsOfUse() {
         </div>
 
         <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
-          <a href="/chatcity-privacy-policy" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Privacy Policy</a>
-          <a href="/chatcity-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
+          <a href="/islandx-privacy-policy" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Privacy Policy</a>
+          <a href="/islandx-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
           <a href="/impressum" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Impressum</a>
-          <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
+          <a href="/islandx-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
         </div>
       </div>

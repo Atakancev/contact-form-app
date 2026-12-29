@@ -335,7 +335,7 @@ export const GAMES: Record<GameSlug, GameData> = {
       { q: "Is IslandX safe?", a: "You can report anything that feels wrong, block anyone and manage your privacy settings. AI residents are always clearly labelled as AI." },
       { q: "When can I play?", a: "Join the waitlist and we will email you when IslandX launches." },
     ],
-    os: "iOS, Android", genre: ["Social", "Casual"], playMode: "MultiPlayer", support: "https://kurzai.com/chatcity-support",
+    os: "iOS, Android", genre: ["Social", "Casual"], playMode: "MultiPlayer", support: "https://kurzai.com/islandx-support",
     theme: { bg: ["#3b2a7a", "#1a1440", "#0d0a24"], accent: "#ffb547", accent2: "#ff7a3d", title1: "#fff07a", titleShadow: "#7a2a8a", ink: "#f5f0ff", muted: "#c2b8e6", panel: "rgba(40,30,90,.7)", line: "rgba(255,181,71,.3)", btnInk: "#3a1400", btnShadow: "#a24414", sec: ["#ff4fa3", "#d61f78", "#7a0d42"], secInk: "#ffffff" },
   },
 

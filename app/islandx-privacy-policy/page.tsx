@@ -3,7 +3,7 @@ import { PrivacyCore } from '../legal-core';
 
 export const metadata: Metadata = {
   title: "IslandX Privacy Policy | CK Labs",
-  description: "How IslandX (formerly ChatCity) uses and protects your data: account, profile, chat, AI features, fair play checks, purchases, retention and deletion.",
+  description: "How IslandX uses and protects your data: account, profile, chat, AI features, fair play checks, purchases, retention and deletion.",
 };
 
 // The same text as the English privacy policy in the app: change both together.
@@ -85,7 +85,7 @@ const sections = [
   },
 ];
 
-export default function ChatCityPrivacyPolicy() {
+export default function IslandXPrivacyPolicy() {
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-white">
       <div className="border-b border-white/5 px-4 py-16">
@@ -101,7 +101,7 @@ export default function ChatCityPrivacyPolicy() {
 
       <div className="max-w-2xl mx-auto px-4 py-12 space-y-1">
         <p className="text-zinc-400 text-sm leading-relaxed px-6 mb-6">
-          This Privacy Policy explains how IslandX (formerly ChatCity) handles information when you use the app.
+          This Privacy Policy explains how IslandX handles information when you use the app.
         </p>
 
         {sections.map((section, index) => (
@@ -134,10 +134,10 @@ export default function ChatCityPrivacyPolicy() {
         </div>
 
         <div className="flex flex-wrap gap-4 px-6 pt-8 text-sm">
-          <a href="/chatcity-terms-of-use" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Terms of Use</a>
-          <a href="/chatcity-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
+          <a href="/islandx-terms-of-use" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Terms of Use</a>
+          <a href="/islandx-child-safety" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Child Safety</a>
           <a href="/impressum" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Impressum</a>
-          <a href="/chatcity-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
+          <a href="/islandx-support" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">IslandX Support</a>
           <a href="/" className="text-zinc-500 hover:text-zinc-300 underline underline-offset-4 transition">Contact form</a>
         </div>
       </div>

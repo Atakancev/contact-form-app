@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
       { source: '/updates', destination: '/updates/index.html', permanent: true },
       { source: '/crownx-waitlist/:lang(en|de|tr)', destination: '/crownx-waitlist', permanent: true },
       { source: '/waitlist/:game/:lang(en|de|tr)', destination: '/waitlist/:game', permanent: true },
+      { source: '/chatcity-:page(privacy-policy|terms-of-use|child-safety|support)', destination: '/islandx-:page', permanent: true },
     ];
   },
   turbopack: {
