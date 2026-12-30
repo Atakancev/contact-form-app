@@ -7,7 +7,7 @@ const support: Support = {
   intro: 'A bug, a question or an idea? Fill in the form and we will get back to you. You can write in English, German or Turkish.',
   help: [
     'Tell us your phone model and what you were doing in the game.',
-    'Your saved game is only on your phone. Please do not delete the app before we have answered.',
+    'Add your player code from the settings of the game. Please do not delete the app before we have answered.',
     'Use the email address you want the answer sent to.',
   ],
   links: [
