@@ -3,7 +3,7 @@ import { legalAlternates, type LegalDoc } from './tycoonx-legal/legal-metadata';
 
 const SITE = 'https://kurzai.com';
 const DOCS: LegalDoc[] = ['terms', 'purchases', 'privacy', 'community'];
-// Waitlists are in /updates/sitemap.xml. /games/* is left out: its canonical is on atakancevik.com.
+// Waitlists are in /updates/sitemap.xml. /games/* redirects to atakancevik.com.
 const PAGES = [
   '', '/tyconx-support', '/mafiax-support', '/crownx-support', '/countfit-support', '/memori-support',
   '/lillys-grove-support', '/donerci-ata-support', '/comfort-break-support', '/rakunido-support', '/trade-road-support', '/isas-restaurant-support', '/islandx-support', '/kesan-support', '/warx-support', '/lingata-support', '/kesan-safety-standards',

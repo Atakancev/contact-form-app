@@ -1,9 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The game pages live on atakancevik.com. Google treated the copies here as duplicates,
+  // so they redirect. Pictures under /games/<slug>/ are still served from this site.
   // Each game has one waitlist address. These are the old language versions.
   async redirects() {
     return [
+      { source: '/games/mafiax', destination: 'https://www.atakancevik.com/mafia-x', permanent: true },
+      { source: '/games/:slug(tycoonx|crownx|trade-road|warx|countfit-online|rakunido|lillys-grove|lillys-restaurant|donerci-ata|comfort-break|islandx|calmpunk)', destination: 'https://www.atakancevik.com/:slug', permanent: true },
       { source: '/updates', destination: '/updates/index.html', permanent: true },
       { source: '/crownx-waitlist/:lang(en|de|tr)', destination: '/crownx-waitlist', permanent: true },
       { source: '/waitlist/:game/:lang(en|de|tr)', destination: '/waitlist/:game', permanent: true },

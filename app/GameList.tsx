@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { GAMES, GAME_ORDER } from './_gamepage/games';
+import { GAMES, GAME_ORDER, MAIN_HOST } from './_gamepage/games';
 import { gamePath, isGame } from './crownx-waitlist/games';
 
 type Item = { name: string; text: string; href: string; icon: string; waitlist?: string };
@@ -23,7 +23,7 @@ const TEXT: Record<string, string> = {
 const games: Item[] = GAME_ORDER.map((slug) => ({
   name: GAMES[slug].name,
   text: TEXT[slug] ?? '',
-  href: `/games/${slug}`,
+  href: `${MAIN_HOST}${GAMES[slug].route}`,
   icon: `/games/${slug}/icon.webp`,
   waitlist: GAMES[slug].status === 'soon' && isGame(slug) ? `${gamePath(slug)}?src=kurzai-home` : undefined,
 }));
