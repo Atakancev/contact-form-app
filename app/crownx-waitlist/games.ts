@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido' | 'trade-road';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido', 'trade-road'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido' | 'trade-road' | 'warx';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido', 'trade-road', 'warx'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -334,6 +334,45 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  warx: {
+    name: 'WarX',
+    icon: '/waitlist-icons/warx.png',
+    text: {
+      en: {
+        metaTitle: 'WarX waitlist – world conquest strategy game',
+        metaDescription: 'WarX is an online war strategy game for phones: build a base, train an army and take cities for your country on one shared world map. Join the waitlist.',
+        title: 'Geography exam. Now with tanks.',
+        lead: 'Build a base, train an army and take the next city for your country, on one world map that everybody shares. Ten minutes a day are enough, so it fits into a lunch break. Leave your email and we will tell you when WarX launches.',
+        points: [
+          '193 countries, more than 4,200 cities and one map for everyone.',
+          'Your base can never be destroyed. Go ahead, sleep.',
+          'Infantry, tanks, drones and artillery. The tanks hate mountains.',
+        ],
+      },
+      de: {
+        metaTitle: 'WarX: Warteliste zum Strategiespiel auf der Weltkarte',
+        metaDescription: 'WarX ist ein Online-Strategiespiel fürs Handy: Basis bauen, Armee ausbilden und Städte für dein Land erobern, auf einer gemeinsamen Weltkarte. Zur Warteliste.',
+        title: 'Erdkunde-Klausur. Jetzt mit Panzern.',
+        lead: 'Bau eine Basis, bilde eine Armee aus und erobere die nächste Stadt für dein Land, auf einer Weltkarte, die sich alle teilen. Zehn Minuten am Tag reichen, das passt in jede Mittagspause. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald WarX startet. Das Spiel ist auf Englisch.',
+        points: [
+          '193 Länder, über 4.200 Städte und eine Karte für alle.',
+          'Deine Basis kann niemand zerstören. Schlaf ruhig.',
+          'Infanterie, Panzer, Drohnen und Artillerie. Die Panzer hassen Berge.',
+        ],
+      },
+      tr: {
+        metaTitle: 'WarX bekleme listesi – dünya haritasında strateji oyunu',
+        metaDescription: 'WarX telefon için online bir savaş ve strateji oyunu: üs kur, ordu eğit, herkesin paylaştığı dünya haritasında ülken için şehir al. Bekleme listesine katıl.',
+        title: 'Coğrafya sınavı. Bu sefer tanklı.',
+        lead: 'Üssünü kur, ordunu eğit ve herkesin paylaştığı tek bir dünya haritasında ülken için sıradaki şehri al. Günde on dakika yetiyor, yani öğle arasına sığıyor. E-posta adresini bırak, WarX çıkınca sana haber verelim. Oyunun dili İngilizce.',
+        points: [
+          '193 ülke, 4.200’den fazla şehir ve herkes için tek harita.',
+          'Üssünü kimse yok edemez. Rahat uyu.',
+          'Piyade, tank, dron ve topçu. Tanklar dağlardan nefret ediyor.',
+        ],
+      },
+    },
+  },
   islandx: {
     name: 'IslandX',
     icon: '/waitlist-icons/islandx.png',
@@ -383,7 +422,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', 'İhtiyaç Molası': '’nın' };
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', WarX: '’in', 'İhtiyaç Molası': '’nın' };
 
 export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 

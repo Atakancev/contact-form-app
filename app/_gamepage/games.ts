@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido" | "trade-road";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido" | "trade-road" | "warx";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -555,6 +555,52 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Role-playing", "Adventure", "Multiplayer"], playMode: "MultiPlayer", support: "https://kurzai.com/trade-road-support",
     theme: { bg: ["#24476b", "#152732", "#0c151a"], accent: "#ffc653", accent2: "#e39924", title1: "#ffd264", titleShadow: "#0b1418", ink: "#fff2d8", muted: "#d3ccbc", panel: "rgba(35,47,54,.92)", line: "rgba(203,166,91,.42)", btnInk: "#172126", btnShadow: "#7a4c0c", sec: ["#2f68dc", "#173b9c", "#0d2360"], secInk: "#ffffff" },
   },
+
+  warx: {
+    slug: "warx", name: "WarX", route: "/warx", status: "soon",
+    metaTitle: "WarX: World Conquest Strategy Game on One Shared Map",
+    description: "WarX is an online war strategy game for phones. Build a base, train an army and take the next city for your country on one world map that everyone shares.",
+    keywords: ["WarX", "war strategy game mobile", "world conquest game", "world map strategy game", "country war game", "multiplayer war game", "online strategy game for phone", "tank strategy game", "geography war game", "dünya haritası savaş oyunu", "strateji oyunu", "Strategiespiel Weltkarte", "CK Labs"],
+    ogTitle: "WarX: Geography exam. Now with tanks.",
+    ogDescription: "193 countries, one shared map and a commander with a sandwich. Take the next city before the neighbors do. Join the waitlist.",
+    what: "World conquest strategy game",
+    badge: "Coming soon · Join the waitlist", claim: "Geography exam. Now with tanks.",
+    lead: "Remember falling asleep in geography class? This is the makeup exam. Build a base, train an army and take the next city for your country, on one world map that everybody shares and nobody agrees on.",
+    ctas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    promises: [
+      { icon: "attack", title: "One shared map", text: "193 countries and 4,200+ cities. When a city falls, the border moves for everyone." },
+      { icon: "base", title: "Indestructible base", text: "Your home city can fall. Your base stays. It just sulks at half speed." },
+      { icon: "soldier", title: "Ten minutes a day", text: "Collect, train, attack, claim. Then look busy at work again." },
+      { icon: "tank", title: "Strategy counts", text: "Terrain, troops and timing decide. Nothing you can buy adds damage." },
+    ],
+    features: [
+      { shot: 2, kicker: "Bring your own pencil", title: "The neighbors started\u00a0it", text: "One world map, shared by every player. Attack a city that touches your land, take it, and the border moves. Now you have new neighbors, and they have opinions.", points: ["193 countries and more than 4,200 cities", "The map never resets, so your work is still there tomorrow"] },
+      { shot: 3, kicker: "One hand on the sandwich", title: "Invade on your lunch\u00a0break", text: "Pick a city, send your troops and hit it together with your country. The country that does the most damage gets the city. You get back to your desk and say nothing.", points: ["Fight side by side with other players", "Not finished? Your damage still counts for hours"] },
+      { shot: 4, kicker: "Good morning. Still there.", title: "Sleep. Your base can’t be destroyed", text: "Build a factory, a refinery, barracks and more. They keep working while you snore. If your home city is taken, the base makes half until your country frees it.", points: ["Supplies, fuel and money pile up while you are away", "Leave a garrison and your cities fight back without you"] },
+      { shot: 5, kicker: "Adult life", title: "A perfectly normal to-do\u00a0list", text: "Collect fuel. Train ten tanks. Take a city. Call Mom back. Three out of four is a good day.", points: ["Three daily missions with rewards", "A short visit is enough to be useful"] },
+      { shot: 6, kicker: "Push harder", title: "Tanks hate mountains", text: "Infantry, armor, drones and artillery each have a favorite place to be. Armor loves open plains and gets stuck complaining on a slope, so look at the ground before you send everybody.", points: ["Four troop types, and terrain that matters", "Missiles weaken a city, but only troops can take it"] },
+      { shot: 7, kicker: "No election needed", title: "Promoted for tapping\u00a0a\u00a0lot", text: "The most useful player of the week becomes the country’s commander and picks the target. The throne is optional. The megaphone is not.", points: ["No votes, no campaign posters", "Start a squad of up to 50 with its own chat"] },
+      { shot: 8, kicker: "Full-time villain", title: "Rob his camps. He’s rude anyway.", text: "General Vex and his Black Legion are completely made up, and so is their charm. Raid their camps around your base and take home what they were hugging.", points: ["Raid camps on your own local map", "The villain is invented. No real country is the bad guy"] },
+      { shot: 9, kicker: "28 days", title: "Tiny country. Big problem.", text: "A campaign lasts 28 days, then one country wins. Size helps less than showing up. Afterwards the argument starts again, on the same map.", points: ["Rankings for countries and players", "Capitals never fall, so nobody gets wiped off the map"] },
+    ],
+    shotAlt: ["WarX: Your credit card won’t fire. A commander stuffs a giant credit card into a cannon", "The neighbors started it: the shared world map and a commander with a giant pencil", "Invade on your lunch break: a city battle and a commander with a sandwich", "Sleep, your base can’t be destroyed: the base and a commander asleep in bunny slippers", "A perfectly normal to-do list: collect fuel, train ten tanks, take a city, call Mom back", "Tanks hate mountains: choosing troops while a commander pushes a tired tank uphill", "Promoted for tapping a lot: the country screen and a commander on a golden tank throne", "Rob his camps, he’s rude anyway: the local map and General Vex hugging his money", "Tiny country, big problem: the country ranking and a cheering Colonel Mara", "Geography exam, now with tanks: a commander sweats over a test"],
+    heroBack: 2, chars: true,
+    finalTitle: "The exam starts soon.", finalText: "Leave your email and we will write when WarX launches. No spam, and you can desert at any time.",
+    finalCtas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    faq: [
+      { q: "What is WarX?", a: "WarX is an online war strategy game for phones. You build a base in a real home city, train troops and help your country take cities on one world map that all players share." },
+      { q: "Is WarX free?", a: "Yes. You can start as a guest without an email address, and nothing you can buy adds damage." },
+      { q: "How much time does it need?", a: "About ten minutes a day are enough to collect, train and fight. More is allowed. We do not judge." },
+      { q: "Can I lose everything?", a: "No. Your base can never be destroyed. Troops are used up in battle and cities can change hands, but you always keep your base." },
+      { q: "Does the map reset?", a: "No. A country wins a campaign every 28 days, but the borders stay where they are." },
+      { q: "Do I need internet?", a: "Yes. Everybody plays on the same live map, so the game needs a connection." },
+      { q: "Which languages does the game speak?", a: "The game is in English for now." },
+      { q: "Is it about real wars?", a: "No. The war in the game is fiction, and the villain, General Vex, is invented. Countries and cities are only the playing field. Players need to be at least 13." },
+      { q: "When can I play?", a: "WarX is not out yet. Join the waitlist and we will email you when it launches on iPhone and Android." },
+    ],
+    os: "iOS, Android", genre: ["Strategy", "War", "Multiplayer"], playMode: "MultiPlayer", support: "https://kurzai.com/warx-support",
+    theme: { bg: ["#3a4a3a", "#16242f", "#0b1422"], accent: "#ffc800", accent2: "#f0a000", title1: "#ffe066", titleShadow: "#08101c", ink: "#ffffff", muted: "#c3d0de", panel: "rgba(24,38,56,.94)", line: "#33465b", btnInk: "#0b1422", btnShadow: "#8a5a00", sec: ["#6f8b45", "#556e38", "#2f3f1e"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["tycoonx", "mafiax", "crownx", "calmpunk", "trade-road", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx"];
+export const GAME_ORDER: GameSlug[] = ["tycoonx", "mafiax", "crownx", "calmpunk", "trade-road", "warx", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx"];

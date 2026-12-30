@@ -9,6 +9,7 @@ const TEXT: Record<string, string> = {
   mafiax: 'Buy up the city and rob the bank with your Family, 18+',
   crownx: 'Build a kingdom, fight for your nation, still get some sleep',
   'trade-road': 'Fantasy RPG: fight, trade or dress up as a cactus and rob',
+  warx: 'Conquer the world map on your lunch break. Tanks included',
   'countfit-online': 'Workouts with a voice coach, daily chests and leagues',
   rakunido: 'A raccoon keeps track of chores, shopping and costs. In German',
   'lillys-grove': 'Grow, bake, cuddle pets and catch a monster fish',

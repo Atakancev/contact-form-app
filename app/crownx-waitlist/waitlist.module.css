@@ -13,6 +13,7 @@
 .page[data-brand="trade-road"] .title { color: #fff2d8; }
 .page[data-brand="trade-road"] .hl { color: #ffc653; }
 .page[data-brand="trade-road"] .logo { width: min(92%, 380px); }
+.page[data-brand="warx"] .hl { color: #ffc800; }
 .page[data-brand="islandx"] .title { background: linear-gradient(180deg, #fff9ea 25%, #ffd79a); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* CALMPUNK: laid out like the game's title screen */
