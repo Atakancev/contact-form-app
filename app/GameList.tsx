@@ -5,18 +5,18 @@ import { gamePath, isGame } from './crownx-waitlist/games';
 type Item = { name: string; text: string; href: string; icon: string; waitlist?: string };
 
 const TEXT: Record<string, string> = {
-  tycoonx: 'Multiplayer business tycoon',
-  mafiax: 'Online mafia strategy RPG, 18+',
-  crownx: 'Medieval kingdom strategy',
-  'trade-road': 'Funny fantasy RPG with a camel',
-  'countfit-online': 'Fitness that feels like a game',
-  rakunido: 'Household app with a raccoon, in German',
-  'lillys-grove': 'Cozy garden game',
-  'lillys-restaurant': 'Cozy restaurant game',
-  'donerci-ata': 'Funny döner shop game',
-  'comfort-break': 'Funny motorway services tycoon',
-  islandx: 'Chat and dance island',
-  calmpunk: 'Relaxing drive and taxi in the year 2100',
+  tycoonx: 'Farm, trade and run a company with other players',
+  mafiax: 'Buy up the city and rob the bank with your Family, 18+',
+  crownx: 'Build a kingdom, fight for your nation, still get some sleep',
+  'trade-road': 'Fantasy RPG: fight, trade or dress up as a cactus and rob',
+  'countfit-online': 'Workouts with a voice coach, daily chests and leagues',
+  rakunido: 'A raccoon keeps track of chores, shopping and costs. In German',
+  'lillys-grove': 'Grow, bake, cuddle pets and catch a monster fish',
+  'lillys-restaurant': 'A cozy restaurant game where nobody gets angry',
+  'donerci-ata': 'Döner shop comedy: carve the meat, watch the cat',
+  'comfort-break': 'Tycoon game: from one portable loo to motorway services',
+  islandx: 'Chat and dance with people from all over the world',
+  calmpunk: 'A calm driving game set in 2100. The car can drive itself',
 };
 
 const games: Item[] = GAME_ORDER.map((slug) => ({
@@ -29,9 +29,9 @@ const games: Item[] = GAME_ORDER.map((slug) => ({
 
 const live: Item[] = [
   ...games.filter((g) => !g.waitlist),
-  { name: 'CountFit', text: 'Sets and reps tracker', href: 'https://www.atakancevik.com/countfit', icon: '/app-icons/countfit.webp' },
-  { name: 'Memori', text: 'Daily selfie journal', href: 'https://www.atakancevik.com/memori', icon: '/app-icons/memori.webp' },
-  { name: 'Sosyal Trakya', text: 'Local social network, in Turkish', href: 'https://www.atakancevik.com/sosyal-trakya', icon: '/app-icons/sosyal-trakya.webp' },
+  { name: 'CountFit', text: 'A voice calls your sets and rests, charts show your progress', href: 'https://www.atakancevik.com/countfit', icon: '/app-icons/countfit.webp' },
+  { name: 'Memori', text: 'One photo a day becomes a time-lapse', href: 'https://www.atakancevik.com/memori', icon: '/app-icons/memori.webp' },
+  { name: 'Sosyal Trakya', text: 'Neighbors in Turkish Thrace talk here. In Turkish', href: 'https://www.atakancevik.com/sosyal-trakya', icon: '/app-icons/sosyal-trakya.webp' },
 ];
 
 function Group({ title, items }: { title: string; items: Item[] }) {
