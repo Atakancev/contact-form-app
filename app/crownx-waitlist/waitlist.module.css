@@ -42,3 +42,21 @@
   .page[data-brand="calmpunk"] .inner > :not(.calmArt) { position: relative; z-index: 1; }
   .calmMark { width: 340px; margin: 0 0 44px; }
 }
+
+/* Rakunido: the light enamel of its fridge, paper for the form, a tomato button that looks like a magnet */
+.page[data-brand="rakunido"] { background: linear-gradient(#f7faef, #dfe9d0); }
+.page[data-brand="rakunido"] .logo { width: min(66%, 250px); }
+.page[data-brand="rakunido"] :is(p, li, label, label span) { color: #55514a; }
+.page[data-brand="rakunido"] .eyebrow { color: #bd2f18; text-transform: none; letter-spacing: 0; font-size: 16px; }
+.page[data-brand="rakunido"] .title { color: #27231f; letter-spacing: -.035em; line-height: 1.03; }
+.page[data-brand="rakunido"] a { color: #bd2f18; }
+.page[data-brand="rakunido"] .panel { background: #fffefb; border-color: transparent; border-radius: 22px; box-shadow: 0 10px 28px rgba(64, 58, 30, .14); }
+.page[data-brand="rakunido"] input[type="email"] { background: #f7faef; border-color: #8d9777; color: #27231f; --tw-ring-color: #bd2f18; }
+.page[data-brand="rakunido"] input[type="email"]::placeholder { color: #6b675e; }
+.page[data-brand="rakunido"] input[type="checkbox"] { accent-color: #d23b22; }
+.page[data-brand="rakunido"] button[type="submit"] { background: #d23b22; color: #fffefb; border-radius: 18px; box-shadow: 0 5px 0 #8e2311; }
+.page[data-brand="rakunido"] button[type="submit"]:hover { filter: brightness(1.05); }
+.page[data-brand="rakunido"] button[type="submit"]:focus-visible { outline: 2px solid #27231f; outline-offset: 3px; }
+.page[data-brand="rakunido"] [role="status"] { background: #e9f2da; border-color: #b9ce6e; }
+.page[data-brand="rakunido"] [role="status"] h2 { color: #27231f; }
+.page[data-brand="rakunido"] [role="alert"] { color: #a3200c; }

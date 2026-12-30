@@ -12,7 +12,7 @@ export type Support = {
   help: string[];
   links: Link[];
   project?: string;
-  language?: 'en' | 'tr';
+  language?: 'en' | 'de' | 'tr';
 };
 
 export const supportMetadata = (s: Support): Metadata => ({ title: s.title, description: s.description });

@@ -5,7 +5,7 @@ import "./fonts.css";
 import s from "./gamepage.module.css";
 
 export type BrandSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "countfit" | "calmpunk" | "comfort-break" | "memori" | "sosyal-trakya";
+  | "lillys-restaurant" | "donerci-ata" | "countfit" | "calmpunk" | "comfort-break" | "rakunido" | "memori" | "sosyal-trakya";
 type Brand = {
   display: string; dw: number; label: string; lw: number; body: string;
   preload: string[]; // files in /public/fonts
@@ -22,6 +22,7 @@ export const BRANDS: Record<BrandSlug, Brand> = {
   "lillys-restaurant": { display: "Lilita One", dw: 400, label: "Lilita One", lw: 400, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [760, 357] },
   "donerci-ata": { display: "Fredoka", dw: 700, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["fredoka-latin", "fredoka-latin-ext"], logo: [827, 900] },
   "comfort-break": { display: "Fredoka", dw: 700, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["fredoka-latin", "fredoka-latin-ext"], logo: [900, 485] },
+  rakunido: { display: "Bricolage Grotesque", dw: 800, label: "Bricolage Grotesque", lw: 700, body: "Onest", preload: ["bricolage-800", "onest-400"], logo: [900, 456] },
   countfit: { display: "Manrope", dw: 600, label: "Manrope", lw: 700, body: "Manrope", preload: ["manrope-latin"] },
   calmpunk: { display: "Manrope", dw: 400, label: "Manrope", lw: 700, body: "Manrope", preload: ["manrope-latin"], logo: [1000, 132] },
   memori: { display: "Baloo 2", dw: 800, label: "Baloo 2", lw: 700, body: "Nunito", preload: ["baloo-2-latin"], accentWord: true },

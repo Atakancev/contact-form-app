@@ -23,8 +23,9 @@ const inputClass =
 const btnClass =
   'bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-800 disabled:text-indigo-400 text-white font-medium px-6 py-2.5 rounded-lg text-sm transition';
 
-export default function ContactForm({ initialProject, language = 'en' }: { initialProject?: string; language?: 'en' | 'tr' }) {
+export default function ContactForm({ initialProject, language = 'en' }: { initialProject?: string; language?: 'en' | 'de' | 'tr' }) {
   const isTurkish = language === 'tr';
+  const isGerman = language === 'de';
   const [step, setStep] = useState<Step>(initialProject ? 'name' : 'project');
   const [project, setProject] = useState(initialProject ?? '');
   const [name, setName] = useState('');
@@ -64,8 +65,8 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {/* Step: project */}
         {step === 'project' && (
           <div className="animate-fadeIn">
-            <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{isTurkish ? 'İletişime geç' : 'Get in touch'}</p>
-            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Ne hakkında iletişime geçiyorsun?' : 'What are you reaching out about?'}</h2>
+            <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{isTurkish ? 'İletişime geç' : isGerman ? 'Schreib uns' : 'Get in touch'}</p>
+            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Ne hakkında iletişime geçiyorsun?' : isGerman ? 'Worum geht es?' : 'What are you reaching out about?'}</h2>
             <div className="flex flex-col gap-3">
               {PROJECTS.map(({ label, icon }) => (
                 <button
@@ -94,24 +95,24 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'name' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Adın nedir?' : "What's your name?"}</h2>
+            <h2 className="text-2xl font-bold text-white mb-8">{isTurkish ? 'Adın nedir?' : isGerman ? 'Wie heißt du?' : "What's your name?"}</h2>
             <input
               autoFocus
               type="text"
               value={name}
               onChange={e => setName(e.target.value)}
               onKeyDown={e => handleEnter(e, () => name.trim() && setStep('email'))}
-              placeholder={isTurkish ? 'Adın' : 'Your name'}
+              placeholder={isTurkish ? 'Adın' : isGerman ? 'Dein Name' : 'Your name'}
               className={inputClass}
             />
             <div className="flex justify-between items-center mt-4">
-              <button onClick={() => { setStep('project'); if (initialProject) setProject(initialProject); }} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : '← Back'}</button>
+              <button onClick={() => { setStep('project'); if (initialProject) setProject(initialProject); }} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : isGerman ? '← Zurück' : '← Back'}</button>
               <button
                 onClick={() => setStep('email')}
                 disabled={!name.trim()}
                 className={btnClass}
               >
-                {isTurkish ? 'Devam et →' : 'Continue →'}
+                {isTurkish ? 'Devam et →' : isGerman ? 'Weiter →' : 'Continue →'}
               </button>
             </div>
           </div>
@@ -121,25 +122,25 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'email' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? `Merhaba ${name}!` : `Hi ${name}!`}</h2>
-            <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Sana geri dönüş yapabilmemiz için — sana ulaşabileceğimiz en iyi e-posta adresi nedir?' : "In case we need to contact you back — where's the best email to reach you?"}</p>
+            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? `Merhaba ${name}!` : isGerman ? `Hallo ${name}!` : `Hi ${name}!`}</h2>
+            <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Sana geri dönüş yapabilmemiz için — sana ulaşabileceğimiz en iyi e-posta adresi nedir?' : isGerman ? 'An welche E-Mail-Adresse sollen wir antworten?' : "In case we need to contact you back — where's the best email to reach you?"}</p>
             <input
               autoFocus
               type="email"
               value={email}
               onChange={e => setEmail(e.target.value)}
               onKeyDown={e => handleEnter(e, () => isValidEmail(email) && setStep('message'))}
-              placeholder={isTurkish ? 'sen@example.com' : 'you@example.com'}
+              placeholder={isTurkish ? 'sen@example.com' : isGerman ? 'du@example.com' : 'you@example.com'}
               className={inputClass}
             />
             <div className="flex justify-between items-center mt-4">
-              <button onClick={() => setStep('name')} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : '← Back'}</button>
+              <button onClick={() => setStep('name')} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : isGerman ? '← Zurück' : '← Back'}</button>
               <button
                 onClick={() => setStep('message')}
                 disabled={!isValidEmail(email)}
                 className={btnClass}
               >
-                {isTurkish ? 'Devam et →' : 'Continue →'}
+                {isTurkish ? 'Devam et →' : isGerman ? 'Weiter →' : 'Continue →'}
               </button>
             </div>
           </div>
@@ -149,14 +150,14 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
         {step === 'message' && (
           <div className="animate-fadeIn">
             <p className="text-zinc-500 text-sm mb-3 uppercase tracking-widest">{project}</p>
-            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? 'Aklında ne var?' : "What's on your mind?"}</h2>
-            <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Bize her şeyi anlat — seni dinliyoruz.' : "Tell us everything — we're listening."}</p>
+            <h2 className="text-2xl font-bold text-white mb-2">{isTurkish ? 'Aklında ne var?' : isGerman ? 'Was möchtest du uns sagen?' : "What's on your mind?"}</h2>
+            <p className="text-zinc-400 mb-8 text-sm">{isTurkish ? 'Bize her şeyi anlat — seni dinliyoruz.' : isGerman ? 'Schreib einfach los. Wir lesen alles.' : "Tell us everything — we're listening."}</p>
             <textarea
               autoFocus
               rows={6}
               value={message}
               onChange={e => setMessage(e.target.value)}
-              placeholder={isTurkish ? 'Mesajını buraya yaz...' : 'Write your message here...'}
+              placeholder={isTurkish ? 'Mesajını buraya yaz...' : isGerman ? 'Deine Nachricht ...' : 'Write your message here...'}
               className={`${inputClass} resize-none`}
             />
             {errorMsg && <p className="text-sm text-red-400 mt-2">{errorMsg}</p>}
@@ -166,17 +167,17 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
               className="mt-4"
             />
             <p className="mt-3 text-xs leading-relaxed text-zinc-500">
-              {isTurkish ? 'Bilgilerini yalnızca talebini yanıtlamak için kullanırız. ' : 'We use your details only to answer your request. '}
-              <a href="/datenschutz" className="text-indigo-400 underline underline-offset-4">{isTurkish ? 'Gizlilik' : 'Privacy'}</a>
+              {isTurkish ? 'Bilgilerini yalnızca talebini yanıtlamak için kullanırız. ' : isGerman ? 'Wir nutzen deine Angaben nur, um dir zu antworten. ' : 'We use your details only to answer your request. '}
+              <a href="/datenschutz" className="text-indigo-400 underline underline-offset-4">{isTurkish ? 'Gizlilik' : isGerman ? 'Datenschutz' : 'Privacy'}</a>
             </p>
             <div className="flex justify-between items-center mt-4">
-              <button onClick={() => setStep('email')} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : '← Back'}</button>
+              <button onClick={() => setStep('email')} className="text-sm text-zinc-500 hover:text-zinc-300 transition">{isTurkish ? '← Geri' : isGerman ? '← Zurück' : '← Back'}</button>
               <button
                 onClick={handleSubmit}
                 disabled={!message.trim() || loading || !turnstileToken}
                 className={btnClass}
               >
-                {loading ? (isTurkish ? 'Gönderiliyor...' : 'Sending...') : (isTurkish ? 'Mesajı gönder →' : 'Send Message →')}
+                {loading ? (isTurkish ? 'Gönderiliyor...' : isGerman ? 'Wird gesendet ...' : 'Sending...') : (isTurkish ? 'Mesajı gönder →' : isGerman ? 'Nachricht senden →' : 'Send Message →')}
               </button>
             </div>
           </div>
@@ -190,15 +191,15 @@ export default function ContactForm({ initialProject, language = 'en' }: { initi
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            <h2 className="text-2xl font-bold text-white mb-3">{isTurkish ? `Mesajını aldık, ${name}!` : `We've got your message, ${name}!`}</h2>
+            <h2 className="text-2xl font-bold text-white mb-3">{isTurkish ? `Mesajını aldık, ${name}!` : isGerman ? `Deine Nachricht ist da, ${name}!` : `We've got your message, ${name}!`}</h2>
             <p className="text-zinc-400 text-sm leading-relaxed mb-8">
-              {isTurkish ? <><span className="text-indigo-400 font-medium">{project}</span> hakkında bizimle iletişime geçtiğin için teşekkürler.<br />Ekibimiz mesajını dikkatle inceleyecek ve en kısa sürede <span className="text-white font-medium">{email}</span> adresinden sana dönüş yapacak.</> : <>Thank you for reaching out about <span className="text-indigo-400 font-medium">{project}</span>.<br />Our team will carefully review your message and get back to you at <span className="text-white font-medium">{email}</span> as soon as possible. We're excited to connect!</>}
+              {isTurkish ? <><span className="text-indigo-400 font-medium">{project}</span> hakkında bizimle iletişime geçtiğin için teşekkürler.<br />Ekibimiz mesajını dikkatle inceleyecek ve en kısa sürede <span className="text-white font-medium">{email}</span> adresinden sana dönüş yapacak.</> : isGerman ? <>Danke, dass du uns wegen <span className="text-indigo-400 font-medium">{project}</span> schreibst.<br />Wir antworten dir so bald wie möglich an <span className="text-white font-medium">{email}</span>.</> : <>Thank you for reaching out about <span className="text-indigo-400 font-medium">{project}</span>.<br />Our team will carefully review your message and get back to you at <span className="text-white font-medium">{email}</span> as soon as possible. We're excited to connect!</>}
             </p>
             <button
               onClick={() => { setStep('project'); setProject(initialProject ?? ''); setName(''); setEmail(''); setMessage(''); }}
               className="text-sm text-zinc-500 hover:text-zinc-300 transition"
             >
-              {isTurkish ? 'Başka bir mesaj gönder' : 'Send another message'}
+              {isTurkish ? 'Başka bir mesaj gönder' : isGerman ? 'Noch eine Nachricht senden' : 'Send another message'}
             </button>
           </div>
         )}

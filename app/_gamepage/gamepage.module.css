@@ -301,3 +301,37 @@
 .page[data-brand="calmpunk"] .primary { box-shadow: 0 10px 30px rgba(127, 233, 245, .18); }
 .page[data-brand="calmpunk"] .fText li { font-weight: 500; }
 @media (max-width: 860px) { .page[data-brand="calmpunk"] .fTitle::after { margin-inline: auto; } }
+
+/* Rakunido: a retro fridge. Quiet enamel, paper notes held by a red magnet, buttons that look like magnets */
+.page[data-brand="rakunido"] :is(.claim, .fTitle, .h2) { color: #27231f; letter-spacing: -.035em; line-height: 1.02; }
+.page[data-brand="rakunido"] .fTitle { font-size: clamp(34px, 4.6vw, 56px); margin: 20px 0 16px; }
+.page[data-brand="rakunido"] .promise h2 { color: #27231f; letter-spacing: -.02em; font-size: 20px; line-height: 1.12; }
+.page[data-brand="rakunido"] .kicker {
+  position: relative; display: inline-block; rotate: -1.4deg; padding: 13px 20px 11px; border-radius: 3px;
+  background: #fffefb; color: #27231f; box-shadow: 0 6px 14px rgba(64,58,30,.2);
+  font: 700 18px/1.2 "Shantell Sans", var(--fBody); letter-spacing: 0; text-transform: none;
+}
+.page[data-brand="rakunido"] .kicker::before {
+  content: ""; position: absolute; top: -9px; left: 50%; margin-left: -10px; width: 20px; height: 20px;
+  background: var(--bullet) center / 26px no-repeat;
+}
+.page[data-brand="rakunido"] :is(.primary, .navCta) { background: #d23b22; }
+.page[data-brand="rakunido"] .primary { font-size: 18px; padding: 15px 26px; border-radius: 20px; box-shadow: 0 5px 0 var(--btnShadow); }
+.page[data-brand="rakunido"] .primary:active { transform: translateY(5px); box-shadow: 0 0 0 var(--btnShadow); }
+.page[data-brand="rakunido"] .promise { border: 0; border-radius: 22px; box-shadow: 0 6px 18px rgba(64,58,30,.1); }
+.page[data-brand="rakunido"] .fText li { border: 0; border-radius: 16px; box-shadow: 0 2px 8px rgba(64,58,30,.08); }
+.page[data-brand="rakunido"] .feature + .feature { border-top: 0; }
+.page[data-brand="rakunido"] :is(.heroShot, .fShot img, .gItem img) { box-shadow: 0 18px 36px rgba(64,58,30,.24); }
+.page[data-brand="rakunido"] .icon { box-shadow: 0 5px 14px rgba(64,58,30,.22); }
+.page[data-brand="rakunido"] :is(.knight, .queen, .finalArt) { filter: drop-shadow(0 9px 10px rgba(39,35,31,.28)); }
+.page[data-brand="rakunido"] .logo img { width: min(78%, 360px); filter: drop-shadow(0 8px 12px rgba(64,58,30,.24)); }
+.page[data-brand="rakunido"] .finalArt { width: 230px; margin: -120px auto 18px; }
+.page[data-brand="rakunido"] .final { border: 0; box-shadow: 0 10px 30px rgba(64,58,30,.12); margin-top: 130px; }
+@media (min-width: 861px) {
+  .page[data-brand="rakunido"] .knight { width: 235px; left: -38px; }
+  .page[data-brand="rakunido"] .queen { width: 190px; right: -14px; }
+}
+@media (max-width: 860px) {
+  .page[data-brand="rakunido"] .knight { width: 150px; left: -4px; }
+  .page[data-brand="rakunido"] .queen { width: 116px; right: 0; }
+}

@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -256,6 +256,45 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  rakunido: {
+    name: 'Rakunido',
+    icon: '/waitlist-icons/rakunido.png',
+    text: {
+      en: {
+        metaTitle: 'Rakunido waitlist – the household app with a raccoon',
+        metaDescription: 'Rakunido puts chores, shopping and shared costs in one place, with a raccoon under the sink. It starts in German. Join the waitlist for launch news.',
+        title: 'Your flatmate is a raccoon.',
+        lead: 'Waschbert lives under the sink and keeps an eye on things: who takes the bins out, what is missing from the fridge and who still gets money. Leave your email and we will tell you when Rakunido launches. The app starts in German.',
+        points: [
+          'Chores, one shopping list for everybody and shared costs in one place.',
+          'For flatshares, couples, families or just you.',
+          'No ads. What you keep under “Nur ich” (only me) stays private.',
+        ],
+      },
+      de: {
+        metaTitle: 'Rakunido-Warteliste – die Haushalts-App mit Waschbär',
+        metaDescription: 'Rakunido bringt Putzplan, Einkauf und geteilte Kosten an einen Ort, mit einem Waschbären unter der Spüle. Trag dich in die Warteliste ein.',
+        title: 'Dein Mitbewohner ist ein Waschbär.',
+        lead: 'Waschbert wohnt unter der Spüle und passt auf: Wer bringt den Müll raus? Was fehlt im Kühlschrank? Wer bekommt noch Geld? Lass deine E-Mail-Adresse da. Wir sagen dir Bescheid, sobald er bei dir einziehen kann.',
+        points: [
+          'Putzplan, eine Einkaufsliste für alle und geteilte Kosten an einem Ort.',
+          'Für WG, Paar, Familie oder nur für dich.',
+          'Keine Werbung. Und „Nur ich“ bleibt privat.',
+        ],
+      },
+      tr: {
+        metaTitle: 'Rakunido bekleme listesi – rakunlu ev işleri uygulaması',
+        metaDescription: 'Rakunido ev işlerini, alışverişi ve ortak masrafları tek yerde toplar; lavabonun altında bir de rakun yaşar. Bekleme listesine katıl, çıkınca haber verelim.',
+        title: 'Ev arkadaşın bir rakun.',
+        lead: 'Waschbert lavabonun altında yaşar ve her şeye göz kulak olur: Çöpü kim atacak? Dolapta ne eksik? Kimin kime borcu var? E-posta adresini bırak, Rakunido çıkınca sana haber verelim. Uygulama önce Almanca çıkacak.',
+        points: [
+          'Ev işleri, ortak alışveriş listesi ve ortak masraflar tek yerde.',
+          'Ev arkadaşları, çiftler, aileler ya da yalnız yaşayanlar için.',
+          'Reklam yok. “Nur ich” (yalnızca ben) bölümünü senden başka kimse görmez.',
+        ],
+      },
+    },
+  },
   islandx: {
     name: 'IslandX',
     icon: '/waitlist-icons/islandx.png',
@@ -305,7 +344,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', 'İhtiyaç Molası': '’nın' };
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'İhtiyaç Molası': '’nın' };
 
 export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 

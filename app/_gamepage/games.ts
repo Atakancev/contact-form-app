@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -11,7 +11,7 @@ type Theme = {
   sec: [string, string, string]; secInk: string;
 };
 export type GameData = {
-  slug: GameSlug; name: string; route: string; status: "live" | "soon"; lang?: "tr"; // page language, English if left out
+  slug: GameSlug; name: string; route: string; status: "live" | "soon"; lang?: "de" | "tr"; app?: true; // app: not a game. lang: page language, English if left out
   metaTitle: string; description: string; keywords: string[]; ogTitle: string; ogDescription: string;
   /** Says in plain words what it is. Part of the main heading, so search engines and AI tools read more than a name. */
   what: string;
@@ -467,6 +467,50 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Simulation", "Tycoon", "Comedy"], playMode: "SinglePlayer", support: "https://kurzai.com/comfort-break-support",
     theme: { bg: ["#ffe9dc", "#ffd9c6", "#ffc9ae"], accent: "#b3200f", accent2: "#a61c0e", title1: "#d9271d", titleShadow: "#4a2314", ink: "#4a2314", muted: "#5a3322", panel: "rgba(255,248,234,.92)", line: "rgba(74,35,20,.32)", btnInk: "#fff8ea", btnShadow: "#4a2314", sec: ["#1b72b3", "#135a90", "#0b3b61"], secInk: "#ffffff" },
   },
+  rakunido: {
+    slug: "rakunido", name: "Rakunido", route: "/rakunido", status: "soon", lang: "de", app: true,
+    metaTitle: "Rakunido: Putzplan, Einkauf und Kosten für WG, Paar, Familie",
+    description: "Rakunido ist die Haushalts-App mit Waschbär: Putzplan, gemeinsame Einkaufsliste, geteilte Kosten und ein Kühlschrank für Zettel. Trag dich in die Warteliste ein.",
+    keywords: ["Rakunido", "WG App", "Putzplan App", "Haushaltsplaner App", "Einkaufsliste teilen", "Ausgaben teilen WG", "Haushalt App Paare", "Familienplaner App", "Aufgaben im Haushalt verteilen", "Mitbewohner App"],
+    ogTitle: "Rakunido: Dein Mitbewohner ist ein Waschbär.",
+    ogDescription: "Putzplan, Einkauf und Geld an einem Ort. Und ein Waschbär unter der Spüle. Trag dich in die Warteliste ein.",
+    what: "Die App für Putzplan, Einkauf und Geld zu Hause",
+    badge: "Kommt bald · Warteliste offen", claim: "Dein Mitbewohner ist ein Waschbär.",
+    lead: "Waschbert wohnt unter der Spüle. Niemand hat ihn eingestellt, trotzdem passt er auf: Wer bringt den Müll raus? Was fehlt im Kühlschrank? Wer bekommt noch Geld? In Rakunido steht alles an einem Ort, für die WG, für Paare, für Familien und für dich allein.",
+    ctas: [{ label: "Auf die Warteliste", waitlist: true, primary: true }],
+    promises: [
+      { icon: "noads", title: "Keine Werbung. Nie.", text: "Keine Anzeigen und niemand, der dich verfolgt." },
+      { icon: "private", title: "„Nur ich“ bleibt privat", text: "Was dort steht, siehst nur du. Der Rest gehört deiner Gruppe." },
+      { icon: "everyone", title: "Für jedes Zuhause", text: "WG, Paar, Familie, Freunde oder allein. Oma geht auch ohne App." },
+      { icon: "free", title: "Das Wichtige ist kostenlos", text: "Aufgaben, Einkauf, Kühlschrank, Chat und Ausgaben." },
+    ],
+    features: [
+      { shot: 2, kicker: "Jetzt bist du dran.", title: "Der Müll war joggen.", text: "Unter „Heute“ siehst du, was ansteht. Wisch eine Aufgabe nach rechts, und ein Schwamm putzt sie weg. Bleibt viel liegen, wird auch die Küche im Bild unordentlich.", points: ["Eine Person, abwechselnd oder wer will", "Späte Aufgaben geben jeden Tag mehr Punkte"] },
+      { shot: 3, kicker: "Eine Liste für alle", title: "Klopapier. Jetzt ist es ernst.", text: "Alle schreiben auf dieselbe Liste. Wer im Laden ist, tippt auf „Im Laden“. Dann rufen die anderen noch schnell, was fehlt.", points: ["Haken gehen auch ohne Netz im Supermarkt", "Danach wird aus dem Einkauf gleich eine Ausgabe"] },
+      { shot: 4, kicker: "Auf den Cent", title: "Auch der Kater zahlt mit.", text: "Eine Zahl zeigt dir, was du bekommst oder noch zahlst. Hinter „Warum?“ steht, wie sie entstanden ist. Familien nehmen einfach einen gemeinsamen Topf.", points: ["Gleich teilen, anders teilen oder jemanden auslassen", "Der Kontoauszug wird auf deinem Gerät gelesen, nicht hochgeladen"] },
+      { shot: 5, kicker: "Ich bin ein Schwamm.", title: "Wer hat Günther gegessen?", text: "Am Kühlschrank hängen eure Zettel, Umfragen und Fotos. Du antwortest mit einem Magneten: draufziehen, klack, hält.", points: ["Der Zettel-Übersetzer macht aus Wut einen netten Zettel", "Zettel für später gehen erst an ihrem Tag auf"] },
+      { shot: 6, kicker: "Ausreden sind schon drin", title: "Heute nicht. Da ist ein Pinguin.", text: "Manchmal geht es nicht. Verschieb die Aufgabe und häng eine absurde Ausrede an den Kühlschrank. Die anderen dürfen Magnete daran kleben.", points: ["Morgen, am Wochenende oder an einem anderen Tag", "„Heute geht nichts“: Dann fragt niemand, warum"] },
+      { shot: 7, kicker: "Du bleibst nett.", title: "Wir schicken dir die Enten.", text: "Bohrmaschine verliehen? 20 Euro auch? Waschbert schreibt die Erinnerung für dich: lieb, lustig oder als Pate mit kleinem Hut.", points: ["Geld und Dinge, mit Datum und Foto", "Nur die eine Person sieht die Erinnerung"] },
+      { shot: 8, kicker: "Jeden Montag", title: "Und der goldene Schwamm geht an …", text: "Bei den Müll-Oscars bekommen alle Titel für das, was sie in der Woche wirklich gemacht haben. Einen letzten Platz gibt es nicht.", points: ["Punkte als Team, als Rennen oder ganz aus", "Ein „Danke“ ist nur einen Tipp entfernt"] },
+      { shot: 9, kicker: "Er sortiert das.", title: "Sag es einfach dem Waschbären.", text: "„Klopapier, Käse, Müll jeden Dienstag, Kevin hat 32 Euro Pizza bezahlt.“ Waschbert macht daraus Einkauf, Aufgabe und Ausgabe. Du schaust kurz drüber und tippst auf Ja.", points: ["Geht auch ohne KI", "Mit KI nur, wenn du sie einschaltest"] },
+    ],
+    shotAlt: ["Rakunido: Dein Mitbewohner ist ein Waschbär. Waschbert sitzt mit Tasse in seiner Wohnung unter der Spüle", "Der Müll war joggen: die Seite Heute mit offenen Aufgaben und Hausfrieden", "Klopapier, jetzt ist es ernst: die gemeinsame Einkaufsliste", "Auch der Kater zahlt mit: wer bekommt Geld und wer zahlt noch", "Wer hat Günther gegessen? Zettel und Magnete am Kühlschrank", "Heute nicht, da ist ein Pinguin: Aufgabe verschieben und Ausrede wählen", "Wir schicken dir die Enten: Erinnerung an geliehenes Geld im Paten-Ton", "Und der goldene Schwamm geht an: die Müll-Oscars der Woche", "Sag es einfach dem Waschbären: ein Satz mit Einkauf, Aufgabe und Ausgabe", "31 Löffel fehlen, er weiß von nichts: Waschbert auf dem Löffelthron"],
+    heroBack: 2, chars: true,
+    finalTitle: "31 Löffel fehlen. Er weiß von nichts.", finalText: "Lass deine E-Mail-Adresse da. Wir schreiben dir, sobald Waschbert bei dir einziehen kann. Kein Spam, und du kannst dich jederzeit abmelden.",
+    finalCtas: [{ label: "Auf die Warteliste", waitlist: true, primary: true }],
+    faq: [
+      { q: "Was ist Rakunido?", a: "Rakunido ist eine App für alles, was beim Zusammenwohnen anfällt: Aufgaben und Putzplan, Einkaufsliste, gemeinsame Ausgaben, Verliehenes und ein Kühlschrank für Zettel und Chat. Waschbert, der Waschbär unter der Spüle, hilft dabei." },
+      { q: "Für wen ist die App?", a: "Für WGs, Paare, Familien und Freunde. Auch wer allein wohnt, kann alles nutzen. Du kannst in mehreren Gruppen sein, und Menschen ohne App lassen sich trotzdem eintragen." },
+      { q: "Brauche ich ein Passwort oder eine E-Mail-Adresse?", a: "Nein. Ein Name reicht. Du bekommst einen geheimen Schlüssel, mit dem du auf einem anderen Gerät wieder in dein Konto kommst." },
+      { q: "Was kostet Rakunido?", a: "Aufgaben, Einkauf, Kühlschrank, Chat und das Teilen von Ausgaben sind kostenlos. Für Extras ist später ein freiwilliges Plus geplant. Werbung gibt es nie." },
+      { q: "Wird mein Kontoauszug hochgeladen?", a: "Nein. Die Datei wird auf deinem Gerät gelesen. Gespeichert wird nur, was du selbst als Ausgabe auswählst. Hast du die KI eingeschaltet, kann sie bei unklaren Händlernamen helfen und bekommt dafür nur den gekürzten Text dieser Zeilen." },
+      { q: "Liest eine KI mit?", a: "Nur wenn du sie einschaltest, am Anfang ist sie aus. Bekannte Namen, IBAN, Telefonnummern und Mail-Adressen in Texten werden vorher ersetzt. Fotos werden so geschickt, wie sie sind. Ohne KI funktioniert die App auch." },
+      { q: "In welchen Sprachen gibt es die App?", a: "Zum Start auf Deutsch, in einfachen, kurzen Sätzen." },
+      { q: "Wann kommt Rakunido?", a: "Rakunido ist noch nicht erschienen. Trag dich in die Warteliste ein, dann schreiben wir dir zum Start für iPhone und Android." },
+    ],
+    os: "iOS, Android", genre: ["Lifestyle", "Productivity"], category: "LifestyleApplication", support: "https://kurzai.com/rakunido-support",
+    theme: { bg: ["#f7faef", "#edf3e3", "#dfe9d0"], accent: "#bd2f18", accent2: "#c43219", title1: "#d23b22", titleShadow: "#8e2311", ink: "#27231f", muted: "#55514a", panel: "#fffefb", line: "#d3dfbf", btnInk: "#fffefb", btnShadow: "#8e2311", sec: ["#2f7a3d", "#296b36", "#1a4a23"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];
+export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];

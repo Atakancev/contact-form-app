@@ -30,3 +30,8 @@
 @font-face{font-family:"Fredoka TR";font-weight:600;font-display:swap;src:url(/fonts/fredoka-tr-600.woff2) format("woff2");unicode-range:U+011E-011F, U+0130, U+015E-015F}
 @font-face{font-family:"Fredoka TR";font-weight:700;font-display:swap;src:url(/fonts/fredoka-tr-700.woff2) format("woff2");unicode-range:U+011E-011F, U+0130, U+015E-015F}
 @font-face{font-family:"Lilita One TR";font-weight:400;font-display:swap;src:url(/fonts/lilita-one-tr-400.woff2) format("woff2");unicode-range:U+011E-011F, U+0130, U+015E-015F}
+@font-face{font-family:"Bricolage Grotesque";font-weight:700;font-display:swap;src:url(/fonts/bricolage-700.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-weight:800;font-display:swap;src:url(/fonts/bricolage-800.woff2) format("woff2")}
+@font-face{font-family:"Onest";font-weight:400;font-display:swap;src:url(/fonts/onest-400.woff2) format("woff2")}
+@font-face{font-family:"Onest";font-weight:600;font-display:swap;src:url(/fonts/onest-600.woff2) format("woff2")}
+@font-face{font-family:"Shantell Sans";font-weight:700;font-display:swap;src:url(/fonts/shantell-700.woff2) format("woff2")}

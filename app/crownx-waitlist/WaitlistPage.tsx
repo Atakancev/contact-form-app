@@ -35,7 +35,7 @@ export default function WaitlistPage({ locale, game = 'crownx' }: { locale: Wait
     url: `${SITE}${gamePath(game)}`,
     inLanguage: locale,
     primaryImageOfPage: `${SITE}/games/${game}/og.jpg`,
-    about: { '@type': game === 'countfit-online' ? 'MobileApplication' : 'VideoGame', name: g.name, ...(g.names ? { alternateName: Object.values(g.names) } : {}), url: `https://www.atakancevik.com/${game}` },
+    about: { '@type': game === 'countfit-online' || game === 'rakunido' ? 'MobileApplication' : 'VideoGame', name: g.name, ...(g.names ? { alternateName: Object.values(g.names) } : {}), url: `https://www.atakancevik.com/${game}` },
     publisher: { '@type': 'Organization', '@id': 'https://www.ck-labs.de/#organization', name: 'CK Labs', url: 'https://www.ck-labs.de' },
   };
   return (

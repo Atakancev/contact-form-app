@@ -5,6 +5,7 @@ import s from "./storebar.module.css";
 export type StoreLink = { kind: "apple" | "google" | "waitlist"; href: string; label?: string };
 const TEXT = {
   en: { apple: ["Download on the", "App Store"], google: ["Get it on", "Google Play"], waitlist: ["Coming soon", "Join the waitlist"], bar: "Download" },
+  de: { apple: ["Laden im", "App Store"], google: ["Jetzt bei", "Google Play"], waitlist: ["Kommt bald", "Auf die Warteliste"], bar: "Laden" },
   tr: { apple: ["Hemen indir", "App Store"], google: ["Hemen indir", "Google Play"], waitlist: ["Çok yakında", "Listeye katıl"], bar: "İndir" },
 };
 
@@ -33,7 +34,7 @@ export const storeKind = (href?: string) =>
   href?.includes("apps.apple.com") ? "apple" as const : href?.includes("play.google.com") ? "google" as const : null;
 
 export default function StoreBar({ icon, name, note, links, lang = "en" }: {
-  icon: string; name: string; note: string; links: StoreLink[]; lang?: "en" | "tr";
+  icon: string; name: string; note: string; links: StoreLink[]; lang?: "en" | "de" | "tr";
 }) {
   const t = TEXT[lang];
   return (

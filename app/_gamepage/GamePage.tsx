@@ -18,6 +18,7 @@ export type Site = {
 
 const UI = {
   en: { join: "Join the waitlist", why: "Why", shots: "All screenshots", by: "by", made: "made by", support: "Support", faq: "FAQ" },
+  de: { join: "Auf die Warteliste", why: "Warum", shots: "Alle Bilder", by: "von", made: "gemacht von", support: "Hilfe", faq: "Fragen und Antworten" },
   tr: { join: "Listeye katıl", why: "Neden", shots: "Bütün ekran görüntüleri", by: "·", made: "yapan:", support: "Destek", faq: "Sık sorulanlar" },
 };
 
@@ -40,7 +41,7 @@ export function gameMetadata(slug: GameSlug): Metadata {
     keywords: g.keywords,
     authors: [{ name: "Atakan Cevik", url: MAIN_HOST }],
     alternates: { canonical: url },
-    openGraph: { title: g.ogTitle, description: g.ogDescription, url, siteName: g.name, type: "website", locale: g.lang === "tr" ? "tr_TR" : "en_US",
+    openGraph: { title: g.ogTitle, description: g.ogDescription, url, siteName: g.name, type: "website", locale: { en: "en_US", de: "de_DE", tr: "tr_TR" }[g.lang ?? "en"],
       images: [{ url: og, width: 1200, height: 630, alt: g.name }] },
     twitter: { card: "summary_large_image", title: g.ogTitle, description: g.ogDescription, images: [og] },
     robots: { index: true, follow: true },
@@ -88,11 +89,11 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
   const jsonLd = [
     {
       "@context": "https://schema.org",
-      "@type": ["VideoGame", "MobileApplication"],
+      "@type": g.app ? "MobileApplication" : ["VideoGame", "MobileApplication"],
       name: g.name, description: g.description, url: canonicalUrl(g),
       image: `${MAIN_HOST}${asset(g, "icon.jpg")}`,
       applicationCategory: g.category ?? "GameApplication",
-      operatingSystem: g.os, genre: g.genre,
+      operatingSystem: g.os, ...(g.app ? {} : { genre: g.genre }),
       ...(g.playMode ? { playMode: g.playMode } : {}),
       ...(g.downloadUrl ? { downloadUrl: g.downloadUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}),
       ...(g.sameAs ? { sameAs: g.sameAs } : {}),
@@ -220,11 +221,12 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
 
 const GUIDES = {
   en: { title: (name: string) => `${name} guides`, all: "All game guides" },
+  de: { title: (name: string) => `Guides zu ${name}`, all: "Alle Guides" },
   tr: { title: (name: string) => `${name} rehberleri`, all: "Tüm oyun rehberleri" },
 };
 
 /** The newest guides about this game, straight from the guides engine. */
-async function GameGuides({ slug, name, lang }: { slug: GameSlug; name: string; lang: "en" | "tr" }) {
+async function GameGuides({ slug, name, lang }: { slug: GameSlug; name: string; lang: "en" | "de" | "tr" }) {
   const guides = await getGuides(lang, slug, 6);
   if (!guides.length) return null;
   const hub = `https://${guides[0].site}/updates/${lang === "en" ? "" : `${lang}/`}index.html`;
