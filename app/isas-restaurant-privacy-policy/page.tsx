@@ -12,7 +12,7 @@ const link = 'text-amber-400 underline underline-offset-4 hover:text-amber-300';
 const en: [string, string][] = [
   [
     "The short version",
-    "<p>Isa's Restaurant can be played without signing in. We do not ask for a name, e-mail address or phone number. There are optional purchases and optional reward videos, but no analytics tools in the game.</p>"
+    "<p>Isa's Restaurant can be played without signing in. We do not ask for a name, e-mail address or phone number. There are optional purchases and optional reward videos. How long the game is played we count ourselves, without another company's analytics service.</p>"
   ],
   [
     "Who is responsible",
@@ -20,7 +20,7 @@ const en: [string, string][] = [
   ],
   [
     "What data we process",
-    "<ul>\n<li><strong>Anonymous account.</strong> The first time the game starts with internet, it makes a random id and a short restaurant code.</li>\n<li><strong>Your restaurant.</strong> The saved game with the name you give your restaurant, and up to five earlier copies as a backup. Please don't choose a name that identifies you if you would rather not be recognised.</li>\n<li><strong>Friends.</strong> Who you are friends with through the restaurant code, and which ready-made greetings you leave in each other's guest book. Friends see your restaurant's name, level, rating and looks.</li>\n<li><strong>Letters to support.</strong> What you write to us through the mailbox in the game, the pictures you add, your stars for the answer, the game version and the kind of device (iOS, Android or browser). Only you and our team can see this.</li>\n<li><strong>Ideas, bug reports, comments and votes.</strong> Bug reports and comments are public, and ideas are once we have approved them: every player can then see the text, your restaurant's name and your level. Pictures on a bug report are seen only by our team. We also store what you reported and whom you hid.</li>\n<li><strong>Technical data.</strong> On every connection our host, Cloudflare, processes your IP address to deliver the request and to stop abuse. We store no IP addresses in our database.</li>\n<li><strong>Purchases.</strong> You pay Apple or Google; we never see payment details. We receive the receipt number and the product, and check the purchase with the store. For a membership we also ask now and then until when it is paid, and we ask the store whether a purchase was refunded. Once a purchase is confirmed, the game also reports it to RevenueCat, which shows us our sales: the receipt, the product and price, a random id that has nothing to do with your restaurant code, and technical details of the app and device. If you buy nothing, nothing is sent there.</li>\n</ul>"
+    "<ul>\n<li><strong>Anonymous account.</strong> The first time the game starts with internet, it makes a random id and a short restaurant code.</li>\n<li><strong>Your restaurant.</strong> The saved game with the name you give your restaurant, and up to seven earlier copies as a backup. Please don't choose a name that identifies you if you would rather not be recognised.</li>\n<li><strong>Friends.</strong> Who you are friends with through the restaurant code, and which ready-made greetings you leave in each other's guest book. Friends see your restaurant's name, level, rating and looks.</li>\n<li><strong>Letters to support.</strong> What you write to us through the mailbox in the game, the pictures you add, your stars for the answer, the game version and the kind of device (iOS, Android or browser). Only you and our team can see this.</li>\n<li><strong>Ideas, bug reports, comments and votes.</strong> Bug reports and comments are public, and ideas are once we have approved them: every player can then see the text, your restaurant's name and your level. Pictures on a bug report are seen only by our team. We also store what you reported and whom you hid.</li>\n<li><strong>Technical data.</strong> On every connection our host, Cloudflare, processes your IP address to deliver the request and to stop abuse. We store no IP addresses in our database.</li>\n<li><strong>Errors.</strong> When something breaks in the game, it tells us what broke and where in the program, with the game version and the kind of device. We do not record whose restaurant it was.</li>\n<li><strong>Play time.</strong> The game counts how long and how often it is played each day and which parts were reached for the first time (such as the first guest or the first visit to the shop). We store this with your random id, the game version and the kind of device, to see how the game is used and where players get stuck. We do not use it for advertising or share it for that.</li>\n<li><strong>Purchases.</strong> You pay Apple or Google; we never see payment details. We receive the receipt number and the product, and check the purchase with the store. For a membership we also ask now and then until when it is paid, and we ask the store whether a purchase was refunded. Once a purchase is confirmed, the game also reports it to RevenueCat, which shows us our sales: the receipt, the product and price, a random id that has nothing to do with your restaurant code, and technical details of the app and device. If you buy nothing, nothing is sent there.</li>\n</ul>"
   ],
   [
     "Reward videos (ads)",
@@ -28,7 +28,7 @@ const en: [string, string][] = [
   ],
   [
     "What for, and on which legal basis",
-    "<p>Account, backup, friends, mailbox and purchases: to provide the game (Art. 6(1)(b) GDPR). Ads: your consent (Art. 6(1)(a) GDPR). Purchase receipts: legal duties to keep records (Art. 6(1)(c) GDPR). Protection against abuse, also on the boards in the mailbox, and the overview of our sales: our legitimate interest (Art. 6(1)(f) GDPR).</p>"
+    "<p>Account, backup, friends, mailbox and purchases: to provide the game (Art. 6(1)(b) GDPR). Ads: your consent (Art. 6(1)(a) GDPR). Purchase receipts: legal duties to keep records (Art. 6(1)(c) GDPR). Protection against abuse, also on the boards in the mailbox, error reports, play time and the overview of our sales: our legitimate interest (Art. 6(1)(f) GDPR).</p>"
   ],
   [
     "Who receives data",
@@ -36,7 +36,7 @@ const en: [string, string][] = [
   ],
   [
     "How long",
-    "<p>Until you delete it: in the game under Settings, \"Delete my data\", or in one of the ways on <a href=\"https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/delete\">Delete your data</a>. Purchase receipts (receipt number and product) are kept for as long as the law requires and so that no purchase is paid out twice; after deletion they are no longer connected to any restaurant; the copy at RevenueCat never was.</p>"
+    "<p>Until you delete it: in the game under Settings, \"Delete my data\", or in one of the ways on <a href=\"https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/delete\">Delete your data</a>. Play time is deleted after 400 days at the latest. Purchase receipts (receipt number and product) are kept for as long as the law requires and so that no purchase is paid out twice; after deletion they are no longer connected to any restaurant; the copy at RevenueCat never was.</p>"
   ],
   [
     "Your rights",
@@ -51,7 +51,7 @@ const en: [string, string][] = [
 const de: [string, string][] = [
   [
     "Kurz gesagt",
-    "<p>Isa's Restaurant lässt sich ohne Anmeldung spielen. Wir fragen nicht nach Name, E-Mail oder Telefonnummer. Es gibt freiwillige Käufe und freiwillige Belohnungsvideos, aber keine Analyse-Werkzeuge im Spiel.</p>"
+    "<p>Isa's Restaurant lässt sich ohne Anmeldung spielen. Wir fragen nicht nach Name, E-Mail oder Telefonnummer. Es gibt freiwillige Käufe und freiwillige Belohnungsvideos. Wie lange gespielt wird, zählen wir selbst, ohne Analyse-Dienst eines anderen Anbieters.</p>"
   ],
   [
     "Wer verantwortlich ist",
@@ -59,7 +59,7 @@ const de: [string, string][] = [
   ],
   [
     "Welche Daten wir verarbeiten",
-    "<ul>\n<li><strong>Anonymes Konto.</strong> Beim ersten Start mit Internet legt das Spiel eine zufällige Kennung und einen kurzen Restaurantcode an.</li>\n<li><strong>Dein Restaurant.</strong> Der Spielstand mit dem Namen, den du deinem Restaurant gibst, und bis zu fünf frühere Stände als Sicherung. Gib dem Restaurant bitte keinen Namen, der dich erkennbar macht, wenn du das nicht möchtest.</li>\n<li><strong>Freunde.</strong> Mit wem du über den Restaurantcode befreundet bist und welche fertigen Grüße ihr euch ins Gästebuch schreibt. Freunde sehen Name, Level, Bewertung und Aussehen deines Restaurants.</li>\n<li><strong>Briefe an die Hilfe.</strong> Was du uns über den Briefkasten im Spiel schreibst, die Bilder, die du dazulegst, deine Sterne für die Antwort, die Spielversion und die Art des Geräts (iOS, Android oder Browser). Das sehen nur du und unser Team.</li>\n<li><strong>Ideen, Fehlermeldungen, Kommentare und Stimmen.</strong> Fehlermeldungen und Kommentare sind öffentlich, Ideen, sobald wir sie freigegeben haben: Alle Spielenden sehen dann den Text, den Namen deines Restaurants und dein Level. Bilder zu einer Fehlermeldung sieht nur unser Team. Wir speichern auch, was du gemeldet und wen du ausgeblendet hast.</li>\n<li><strong>Technische Daten.</strong> Bei jeder Verbindung verarbeitet unser Anbieter Cloudflare deine IP-Adresse, um die Anfrage zuzustellen und Missbrauch zu verhindern. In unserer Datenbank speichern wir keine IP-Adressen.</li>\n<li><strong>Käufe.</strong> Bezahlt wird bei Apple oder Google; Zahlungsdaten sehen wir nie. Wir erhalten die Belegnummer und das gekaufte Produkt und prüfen den Kauf beim Store. Bei einer Mitgliedschaft fragen wir außerdem ab und zu, bis wann sie bezahlt ist, und beim Store, ob ein Kauf erstattet wurde. Ist ein Kauf bestätigt, meldet das Spiel ihn außerdem an RevenueCat, das uns unsere Verkäufe zeigt: den Beleg, das Produkt und den Preis, eine zufällige Kennung, die nichts mit deinem Restaurantcode zu tun hat, und technische Angaben zu App und Gerät. Wer nichts kauft, von dem geht nichts dorthin.</li>\n</ul>"
+    "<ul>\n<li><strong>Anonymes Konto.</strong> Beim ersten Start mit Internet legt das Spiel eine zufällige Kennung und einen kurzen Restaurantcode an.</li>\n<li><strong>Dein Restaurant.</strong> Der Spielstand mit dem Namen, den du deinem Restaurant gibst, und bis zu sieben frühere Stände als Sicherung. Gib dem Restaurant bitte keinen Namen, der dich erkennbar macht, wenn du das nicht möchtest.</li>\n<li><strong>Freunde.</strong> Mit wem du über den Restaurantcode befreundet bist und welche fertigen Grüße ihr euch ins Gästebuch schreibt. Freunde sehen Name, Level, Bewertung und Aussehen deines Restaurants.</li>\n<li><strong>Briefe an die Hilfe.</strong> Was du uns über den Briefkasten im Spiel schreibst, die Bilder, die du dazulegst, deine Sterne für die Antwort, die Spielversion und die Art des Geräts (iOS, Android oder Browser). Das sehen nur du und unser Team.</li>\n<li><strong>Ideen, Fehlermeldungen, Kommentare und Stimmen.</strong> Fehlermeldungen und Kommentare sind öffentlich, Ideen, sobald wir sie freigegeben haben: Alle Spielenden sehen dann den Text, den Namen deines Restaurants und dein Level. Bilder zu einer Fehlermeldung sieht nur unser Team. Wir speichern auch, was du gemeldet und wen du ausgeblendet hast.</li>\n<li><strong>Technische Daten.</strong> Bei jeder Verbindung verarbeitet unser Anbieter Cloudflare deine IP-Adresse, um die Anfrage zuzustellen und Missbrauch zu verhindern. In unserer Datenbank speichern wir keine IP-Adressen.</li>\n<li><strong>Fehler.</strong> Geht im Spiel etwas schief, meldet es uns, was wo im Programm schiefging, dazu die Spielversion und die Art des Geräts. Wessen Restaurant es war, halten wir nicht fest.</li>\n<li><strong>Spielzeit.</strong> Das Spiel zählt, wie lange und wie oft es an jedem Tag gespielt wird und welche Abschnitte zum ersten Mal erreicht wurden (zum Beispiel der erste Gast oder der erste Besuch im Laden). Das speichern wir zusammen mit deiner zufälligen Kennung, der Spielversion und der Art des Geräts. So sehen wir, wie das Spiel genutzt wird und wo es hakt. Für Werbung nutzen wir das nicht und geben es dafür nicht weiter.</li>\n<li><strong>Käufe.</strong> Bezahlt wird bei Apple oder Google; Zahlungsdaten sehen wir nie. Wir erhalten die Belegnummer und das gekaufte Produkt und prüfen den Kauf beim Store. Bei einer Mitgliedschaft fragen wir außerdem ab und zu, bis wann sie bezahlt ist, und beim Store, ob ein Kauf erstattet wurde. Ist ein Kauf bestätigt, meldet das Spiel ihn außerdem an RevenueCat, das uns unsere Verkäufe zeigt: den Beleg, das Produkt und den Preis, eine zufällige Kennung, die nichts mit deinem Restaurantcode zu tun hat, und technische Angaben zu App und Gerät. Wer nichts kauft, von dem geht nichts dorthin.</li>\n</ul>"
   ],
   [
     "Belohnungsvideos (Werbung)",
@@ -67,7 +67,7 @@ const de: [string, string][] = [
   ],
   [
     "Wofür und auf welcher Grundlage",
-    "<p>Konto, Sicherung, Freunde, Briefkasten und Käufe: um das Spiel bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Werbung: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Kaufbelege: gesetzliche Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Schutz vor Missbrauch, auch an den Brettern im Briefkasten, und die Übersicht über unsere Verkäufe: unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p>"
+    "<p>Konto, Sicherung, Freunde, Briefkasten und Käufe: um das Spiel bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Werbung: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Kaufbelege: gesetzliche Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Schutz vor Missbrauch, auch an den Brettern im Briefkasten, Fehlermeldungen des Spiels, Spielzeit und die Übersicht über unsere Verkäufe: unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p>"
   ],
   [
     "Wer Daten erhält",
@@ -75,7 +75,7 @@ const de: [string, string][] = [
   ],
   [
     "Wie lange",
-    "<p>Bis du sie löschst: im Spiel unter Einstellungen, „Meine Daten löschen“, oder auf einem der Wege auf <a href=\"https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/delete?lang=de\">Daten löschen</a>. Kaufbelege (Belegnummer und Produkt) bewahren wir so lange auf, wie das Gesetz es verlangt und damit kein Kauf zweimal eingelöst wird; nach dem Löschen sind sie mit keinem Restaurant mehr verbunden; die Kopie bei RevenueCat war es nie.</p>"
+    "<p>Bis du sie löschst: im Spiel unter Einstellungen, „Meine Daten löschen“, oder auf einem der Wege auf <a href=\"https://lillys-restaurant.chatcity-assets-abc4a316.workers.dev/delete?lang=de\">Daten löschen</a>. Spielzeiten löschen wir spätestens nach 400 Tagen. Kaufbelege (Belegnummer und Produkt) bewahren wir so lange auf, wie das Gesetz es verlangt und damit kein Kauf zweimal eingelöst wird; nach dem Löschen sind sie mit keinem Restaurant mehr verbunden; die Kopie bei RevenueCat war es nie.</p>"
   ],
   [
     "Deine Rechte",
@@ -120,8 +120,8 @@ export default function IsasRestaurantPrivacyPolicy() {
         </div>
       </header>
       <div className="mx-auto max-w-2xl divide-y divide-white/10 px-4 py-4">
-        <Policy lang="en" title="Privacy Policy" date="Last updated December 25, 2026" sections={en} />
-        <Policy lang="de" title="Datenschutzerklärung" date="Stand: 25. Dezember 2026" sections={de} />
+        <Policy lang="en" title="Privacy Policy" date="Last updated December 30, 2026" sections={en} />
+        <Policy lang="de" title="Datenschutzerklärung" date="Stand: 30. Dezember 2026" sections={de} />
       </div>
     </main>
   );
