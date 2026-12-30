@@ -30,8 +30,8 @@ const games: Item[] = GAME_ORDER.map((slug) => ({
 const live: Item[] = [
   ...games.filter((g) => !g.waitlist),
   { name: 'CountFit', text: 'A voice calls your sets and rests, charts show your progress', href: 'https://www.atakancevik.com/countfit', icon: '/app-icons/countfit.webp' },
-  { name: 'Memori', text: 'One photo a day becomes a time-lapse', href: 'https://www.atakancevik.com/memori', icon: '/app-icons/memori.webp' },
   { name: 'Sosyal Trakya', text: 'Neighbors in Turkish Thrace talk here. In Turkish', href: 'https://www.atakancevik.com/sosyal-trakya', icon: '/app-icons/sosyal-trakya.webp' },
+  { name: 'Memori', text: 'One photo a day becomes a time-lapse', href: 'https://www.atakancevik.com/memori', icon: '/app-icons/memori.webp' },
 ];
 
 function Group({ title, items }: { title: string; items: Item[] }) {
@@ -64,8 +64,8 @@ function Group({ title, items }: { title: string; items: Item[] }) {
 export default function GameList() {
   return (
     <section aria-label="Games and apps" className="mx-auto w-full max-w-3xl px-4 pb-12 text-white">
-      <Group title="Coming soon: join a waitlist" items={games.filter((g) => g.waitlist)} />
       <Group title="Out now" items={live} />
+      <Group title="Coming soon: join a waitlist" items={games.filter((g) => g.waitlist)} />
     </section>
   );
 }

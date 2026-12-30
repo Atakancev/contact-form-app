@@ -557,4 +557,4 @@ export const GAMES: Record<GameSlug, GameData> = {
   },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "trade-road", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];
+export const GAME_ORDER: GameSlug[] = ["tycoonx", "mafiax", "crownx", "calmpunk", "trade-road", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx"];
