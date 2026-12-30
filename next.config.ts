@@ -13,14 +13,9 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'www.atakancevik.com',
-      },
-    ],
-  },
+  // Pictures are already sized for the pages, so they are served as they are.
+  // Vercel counts every conversion against a monthly limit.
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

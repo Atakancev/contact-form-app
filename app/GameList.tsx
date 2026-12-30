@@ -22,15 +22,15 @@ const games: Item[] = GAME_ORDER.map((slug) => ({
   name: GAMES[slug].name,
   text: TEXT[slug] ?? '',
   href: `/games/${slug}`,
-  icon: `/games/${slug}/icon.jpg`,
+  icon: `/games/${slug}/icon.webp`,
   waitlist: GAMES[slug].status === 'soon' && isGame(slug) ? `${gamePath(slug)}?src=kurzai-home` : undefined,
 }));
 
 const live: Item[] = [
   ...games.filter((g) => !g.waitlist),
-  { name: 'CountFit', text: 'Sets and reps tracker', href: 'https://www.atakancevik.com/countfit', icon: 'https://www.atakancevik.com/countfit.jpg' },
-  { name: 'Memori', text: 'Daily selfie journal', href: 'https://www.atakancevik.com/memori', icon: 'https://www.atakancevik.com/memori.jpg' },
-  { name: 'Sosyal Trakya', text: 'Local social network, in Turkish', href: 'https://www.atakancevik.com/sosyal-trakya', icon: 'https://www.atakancevik.com/sosyal-kesan.png' },
+  { name: 'CountFit', text: 'Sets and reps tracker', href: 'https://www.atakancevik.com/countfit', icon: '/app-icons/countfit.webp' },
+  { name: 'Memori', text: 'Daily selfie journal', href: 'https://www.atakancevik.com/memori', icon: '/app-icons/memori.webp' },
+  { name: 'Sosyal Trakya', text: 'Local social network, in Turkish', href: 'https://www.atakancevik.com/sosyal-trakya', icon: '/app-icons/sosyal-trakya.webp' },
 ];
 
 function Group({ title, items }: { title: string; items: Item[] }) {

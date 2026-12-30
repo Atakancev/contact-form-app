@@ -126,7 +126,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
         <div className={s.heroInner}>
           <div className={s.heroText}>
             <div className={s.brand}>
-              <Image src={asset(g, "icon.jpg")} alt={`${g.name} app icon`} width={72} height={72} className={s.icon} priority />
+              <Image src={asset(g, "icon.webp")} alt={`${g.name} app icon`} width={72} height={72} className={s.icon} priority />
               <span className={s.badge}>{g.badge}</span>
             </div>
             <BrandTitle slug={g.slug} name={g.name} what={g.what} />
@@ -214,7 +214,7 @@ export default function GamePage({ slug, site }: { slug: GameSlug; site: Site })
           ))}
         </span>
       </footer>
-      <StoreBar icon={asset(g, "icon.jpg")} name={g.name} note={g.claim} links={barLinks} lang={lang} />
+      <StoreBar icon={asset(g, "icon.webp")} name={g.name} note={g.claim} links={barLinks} lang={lang} />
     </Root>
   );
 }
