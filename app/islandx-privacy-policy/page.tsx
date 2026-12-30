@@ -26,6 +26,7 @@ const sections = [
       "When you buy diamonds, Apple or Google processes the payment. We never receive your card details. The app gives the store your account’s random ID so that the diamonds reach the right account. We receive and store the product, transaction number, time and refund status, linked to your account.",
       "If you look around without an account, we create a temporary visitor account and delete it after about 14 days. The app stores your sign-in and settings on your device so that it works.",
       "When you join, we ask for your month and year of birth. We only save your age. We also save which version of our rules you agreed to and when.",
+      "If the app runs into an error, it sends us an anonymous report: the error, the place in the code, the app version and whether it is iPhone, Android or web. It contains no account or device identifier and is deleted 90 days after the error last occurred.",
     ],
   },
   {
@@ -53,6 +54,7 @@ const sections = [
       "Our support helper is an AI. When you send a support ticket, feature request, bug report or follow-up message, its text and screenshots are sent to OpenAI to answer you, ask short questions, summarize the request for our team and check public posts against the Community Rules. Related account information is included: your diamond balance, private room rental, chat pauses, avatar order status and recent game notifications. Do not include passwords or sensitive personal information there either. You can ask for a person at any time; new messages in that request are then no longer sent to the AI.",
       "To keep the city safe, room and expedition chat, nicknames, profile photos, photo captions and comments are sent to OpenAI and checked automatically. Content can then be hidden, replaced or removed, and chat can be paused. You can ask us for a review by a person. Recent public room chat with display names is also sent to OpenAI to write the city news. Hetzner runs our realtime server. Apple and Google handle purchases under their own responsibility. When data is processed outside the EU, we rely on the safeguards the law provides, such as the EU-U.S. Data Privacy Framework or standard contractual clauses. We do not sell your data, show third-party ads or track you across other apps.",
       "Photos you share in the city feed are checked in the same way. We ask for your agreement to the AI features when you join. If you no longer agree, you can delete your account at any time.",
+      "Plunk delivers our account emails, such as the code for a new password. For this it receives your email address and the content of the email.",
     ],
   },
   {
@@ -95,7 +97,7 @@ export default function IslandXPrivacyPolicy() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">IslandX</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Privacy Policy</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 29, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 30, 2026</p>
         </div>
       </div>
 
