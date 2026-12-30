@@ -8,6 +8,7 @@ const TEXT: Record<string, string> = {
   tycoonx: 'Multiplayer business tycoon',
   mafiax: 'Online mafia strategy RPG, 18+',
   crownx: 'Medieval kingdom strategy',
+  'trade-road': 'Funny fantasy RPG with a camel',
   'countfit-online': 'Fitness that feels like a game',
   rakunido: 'Household app with a raccoon, in German',
   'lillys-grove': 'Cozy garden game',

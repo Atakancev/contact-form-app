@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido" | "trade-road";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -511,6 +511,50 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Lifestyle", "Productivity"], category: "LifestyleApplication", support: "https://kurzai.com/rakunido-support",
     theme: { bg: ["#f7faef", "#edf3e3", "#dfe9d0"], accent: "#bd2f18", accent2: "#c43219", title1: "#d23b22", titleShadow: "#8e2311", ink: "#27231f", muted: "#55514a", panel: "#fffefb", line: "#d3dfbf", btnInk: "#fffefb", btnShadow: "#8e2311", sec: ["#2f7a3d", "#296b36", "#1a4a23"], secInk: "#ffffff" },
   },
+
+  "trade-road": {
+    slug: "trade-road", name: "Trade Road Online", route: "/trade-road", status: "soon",
+    metaTitle: "Trade Road Online: Funny Fantasy RPG with a Camel Boss",
+    description: "Trade Road Online is a fantasy RPG for phones. Fight with sword, spear or bow, haul goods between desert cities or rob other players' caravans.",
+    keywords: ["Trade Road Online", "fantasy RPG mobile", "caravan game", "trader and thief game", "online RPG with auto hunt", "idle RPG", "multiplayer RPG for phone", "camel game", "Ticaret Yolu oyunu", "kervan oyunu", "Karawanen Spiel", "CK Labs"],
+    ogTitle: "Trade Road Online: Fantasy RPG. Camel in charge.",
+    ogDescription: "Fight monsters, haul goods, dress as a cactus. A fantasy RPG run by a camel called Sami. Join the waitlist.",
+    what: "The fantasy RPG run by a camel",
+    badge: "Coming soon · Join the waitlist", claim: "Fantasy RPG. Camel in charge.",
+    lead: "This is Sami. Sami runs the caravan, mostly from a deckchair. You do the rest: fight monsters, carry goods across the desert, or put on a cactus costume and rob other players.",
+    ctas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    promises: [
+      { icon: "hunt", title: "One free hour away", text: "Close the app and your hero hunts on for up to an hour." },
+      { icon: "players", title: "Real players", text: "The caravans you rob belong to somebody. So does yours." },
+      { icon: "weapons", title: "Sword, spear or bow", text: "Three ways to fight. Sami will watch all of them." },
+      { icon: "pet", title: "Pets that fight", text: "Tigers, a wolf and a small storm dragon. Mostly safe." },
+    ],
+    features: [
+      { shot: 2, kicker: "Teamwork", title: "You fight. I supervise.", text: "Pick a monster, set your skills and hunt. The fight plays out live, with critical hits, drops and a camel who saw it all in a dream.", points: ["Learn sword, spear or bow skills", "Fight by hand or switch on Auto Hunt"] },
+      { shot: 3, kicker: "Business lunch", title: "Go eat lunch. Keep hunting.", text: "Start Auto Hunt and close the app. Your hero hunts on for up to an hour for free, and a report tells you what happened while you were chewing.", points: ["Gold, XP and drops go to your own hero", "Tell it when to stop: after time, kills or a level"] },
+      { shot: 4, kicker: "The bathtub is essential", title: "Pack light, they said.", text: "Become a trader. Load your camel in one city, ride across an open map and sell in another. Festivals pay more, sandstorms slow you down.", points: ["Cities, oases and mountain passes on one shared road", "Riskier roads can pay better"] },
+      { shot: 5, kicker: "I am a plant", title: "Trust no cactus.", text: "Or become a thief. Hide by the road, wait for a caravan and take what falls off. The trader is a real player and will be cross.", points: ["Lie in ambush where riders cannot see you", "Cities and camps are safe: no fighting there"] },
+      { shot: 6, kicker: "You go first", title: "599K HP. One frying pan.", text: "Unique bosses hide somewhere in a maze. Follow the hints, find the lair and hit it together. Everyone chips away at the same health bar.", points: ["The Emberveil Huntress has 598,720 health", "Hunters share the fight"] },
+      { shot: 7, kicker: "It was a nice sword", title: "30% chance. 100% confidence.", text: "Fuse your gear to make it stronger. The game shows the odds before you press the button. You will press it anyway.", points: ["The chance is on the screen every time", "Protection stones exist for nervous people"] },
+      { shot: 8, kicker: "Very friendly. Help.", title: "Adopt a tiger. Stay calm.", text: "Pets walk, hunt and grow beside you. Feed them, or they go home without you.", points: ["Emberstripe, Frost Tiger, Night Wolf and Storm Wyrm", "One pet fights at your side at a time"] },
+    ],
+    shotAlt: ["Trade Road Online: Fantasy RPG, camel in charge. Sami the camel is carried on a golden sofa by four tired bears", "You fight, I supervise: the hunting screen with a sword fighter and Sami in a deckchair", "Go eat lunch, keep hunting: one free hour of hunting with the app closed", "Pack light, they said: the trader map around the city of Hotan and an overloaded camel", "Trust no cactus: the thief map in the red canyon and Sami dressed as a cactus", "599K HP, one frying pan: the boss Emberveil Huntress in her maze", "30% chance, 100% confidence: a failed fusion in the forge", "Adopt a tiger, stay calm: the pet keeper with four pets", "You're hired, bring snacks: Sami stamps your contract"],
+    heroBack: 2, chars: true,
+    finalTitle: "You’re hired. Bring snacks.", finalText: "Leave your email and we will write when the caravan sets off. No spam, and you can jump off the camel any time.",
+    finalCtas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    faq: [
+      { q: "What is Trade Road Online?", a: "Trade Road Online is a fantasy RPG for phones. You hunt monsters, improve your gear and travel a desert trade road as a trader or a thief, together with other players." },
+      { q: "Can I play with the app closed?", a: "Partly. Auto Hunt keeps going for up to one hour after you close the app, for free. Caravans, bosses and the forge need you." },
+      { q: "Do I need internet?", a: "Yes. It is an online game with one shared world, so it needs a connection and an account." },
+      { q: "What is the difference between trader and thief?", a: "Traders buy goods in one city and deliver them to another for profit. Thieves wait on the road and try to take the goods. You choose your side." },
+      { q: "Which weapons are there?", a: "Sword, spear and bow. Each has its own skills." },
+      { q: "Which languages does the game speak?", a: "English and Turkish." },
+      { q: "Is the camel really in charge?", a: "Sami thinks so. We have stopped arguing." },
+      { q: "When can I play?", a: "Trade Road Online is not out yet. Join the waitlist and we will email you when it launches on iPhone and Android." },
+    ],
+    os: "iOS, Android", genre: ["Role-playing", "Adventure", "Multiplayer"], playMode: "MultiPlayer", support: "https://kurzai.com/trade-road-support",
+    theme: { bg: ["#24476b", "#152732", "#0c151a"], accent: "#ffc653", accent2: "#e39924", title1: "#ffd264", titleShadow: "#0b1418", ink: "#fff2d8", muted: "#d3ccbc", panel: "rgba(35,47,54,.92)", line: "rgba(203,166,91,.42)", btnInk: "#172126", btnShadow: "#7a4c0c", sec: ["#2f68dc", "#173b9c", "#0d2360"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];
+export const GAME_ORDER: GameSlug[] = ["crownx", "tycoonx", "mafiax", "trade-road", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx", "calmpunk"];

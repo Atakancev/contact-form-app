@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido' | 'trade-road';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido', 'trade-road'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -295,6 +295,45 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  'trade-road': {
+    name: 'Trade Road Online',
+    icon: '/waitlist-icons/trade-road.png',
+    text: {
+      en: {
+        metaTitle: 'Trade Road Online waitlist – fantasy RPG with a camel',
+        metaDescription: 'Trade Road Online is a fantasy RPG for phones: fight monsters, haul goods or rob caravans dressed as a cactus. Join the waitlist for launch news.',
+        title: 'Fantasy RPG. Camel in charge.',
+        lead: 'Sami the camel runs the caravan, mostly from a deckchair. You fight, haul and occasionally pretend to be a cactus. Leave your email and we will tell you when Trade Road Online sets off.',
+        points: [
+          'Fight with sword, spear or bow, and hunt giant bosses together.',
+          'Carry goods as a trader, or rob other players as a thief.',
+          'Close the app and your hero hunts on for up to an hour, for free.',
+        ],
+      },
+      de: {
+        metaTitle: 'Trade Road Online: Warteliste zum Fantasy-Rollenspiel',
+        metaDescription: 'Trade Road Online ist ein Fantasy-Rollenspiel fürs Handy: Monster jagen, Waren schleppen oder als Kaktus verkleidet Karawanen überfallen. Zur Warteliste.',
+        title: 'Fantasy-Rollenspiel. Chef ist ein Kamel.',
+        lead: 'Sami, das Kamel, leitet die Karawane, meistens vom Liegestuhl aus. Du kämpfst, schleppst und tust ab und zu so, als wärst du ein Kaktus. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald es losgeht. Das Spiel gibt es auf Englisch und Türkisch.',
+        points: [
+          'Kämpf mit Schwert, Speer oder Bogen und jag riesige Bosse gemeinsam mit anderen.',
+          'Bring als Händler Waren ans Ziel oder überfall als Dieb andere Spieler.',
+          'App zu? Dein Held jagt bis zu einer Stunde kostenlos weiter.',
+        ],
+      },
+      tr: {
+        metaTitle: 'Trade Road Online bekleme listesi – patronu deve olan RPG',
+        metaDescription: 'Trade Road Online telefon için fantastik bir RPG: canavar avla, mal taşı ya da kaktüs kılığında kervan soy. Bekleme listesine katıl, çıkınca haber verelim.',
+        title: 'Fantastik RPG. Patron deve.',
+        lead: 'Kervanı deve Sami yönetiyor, çoğunlukla şezlongdan. Sen dövüşüyor, yük taşıyor, arada bir de kaktüs taklidi yapıyorsun. E-posta adresini bırak, kervan yola çıkınca sana haber verelim.',
+        points: [
+          'Kılıç, mızrak ya da yayla dövüş; dev canavarları başkalarıyla birlikte avla.',
+          'Tüccar olup mal taşı ya da hırsız olup diğer oyuncuları soy.',
+          'Uygulamayı kapat, kahramanın bir saate kadar ücretsiz avlanmaya devam etsin.',
+        ],
+      },
+    },
+  },
   islandx: {
     name: 'IslandX',
     icon: '/waitlist-icons/islandx.png',
@@ -344,7 +383,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'İhtiyaç Molası': '’nın' };
+const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', 'İhtiyaç Molası': '’nın' };
 
 export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 
