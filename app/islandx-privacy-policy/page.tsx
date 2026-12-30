@@ -27,6 +27,7 @@ const sections = [
       "If you look around without an account, we create a temporary visitor account and delete it after about 14 days. The app stores your sign-in and settings on your device so that it works.",
       "When you join, we ask for your month and year of birth. We only save your age. We also save which version of our rules you agreed to and when.",
       "If the app runs into an error, it sends us an anonymous report: the error, the place in the code, the app version and whether it is iPhone, Android or web. It contains no account or device identifier and is deleted 90 days after the error last occurred.",
+      "We count on which days and for how many minutes you play, and when you first reach places such as a room or a shop. This is linked to your account. We use it only to improve the game, never for advertising. We delete play time after 400 days and the rest with your account. The legal basis is our legitimate interest (Art. 6(1)(f) GDPR). You can object at any time.",
     ],
   },
   {
