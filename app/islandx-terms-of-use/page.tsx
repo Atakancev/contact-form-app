@@ -53,6 +53,7 @@ const sections = [
       "Deleting an account does not itself cancel a store subscription or request a refund; manage any subscription with the store.",
       "If the store refunds a purchase, we take the diamonds back. If you have already spent them, the missing amount is deducted from diamonds you receive later.",
       "You receive a personal right to use diamonds and other virtual items in the app; you do not own them. Diamonds are delivered immediately. By buying them you ask for this and accept that, where the law allows, your right of withdrawal ends once they are delivered. We may remove diamonds and items gained through cheating, bugs or fraud. Your legal rights if something you bought does not work are unaffected.",
+      "You can also buy VIP through Apple or Google. A subscription renews for the same period at the price shown until you cancel it in your store account, at least 24 hours before the period ends. After you cancel, VIP stays until the paid time is over. A VIP pass ends by itself. If the store refunds VIP, we take back the time that is left.",
     ],
   },
   {
@@ -106,7 +107,7 @@ export default function IslandXTermsOfUse() {
             <span className="text-indigo-400 text-xs font-medium tracking-wide">IslandX</span>
           </div>
           <h1 className="text-4xl font-bold text-white mb-3 tracking-tight">Terms of Use</h1>
-          <p className="text-zinc-500 text-sm">Last updated December 29, 2026</p>
+          <p className="text-zinc-500 text-sm">Last updated December 30, 2026</p>
         </div>
       </div>
 
