@@ -15,7 +15,8 @@ const nextConfig: NextConfig = {
   },
   // Pictures are already sized for the pages, so they are served as they are.
   // Vercel counts every conversion against a monthly limit.
-  images: { unoptimized: true },
+  // The empty list also refuses old converted picture addresses that bots remember.
+  images: { unoptimized: true, localPatterns: [] },
 };
 
 export default nextConfig;
