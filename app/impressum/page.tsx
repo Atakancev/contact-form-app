@@ -11,7 +11,7 @@ export default function Impressum() {
     <LegalPage
       badge="CK Labs"
       title="Impressum / Legal Notice"
-      intro="Dieses Impressum gilt für kurzai.com, atakancevik.com und ck-labs.de, für die Social-Media-Auftritte von CK Labs, die hierher verlinken, und für unsere Apps und Spiele: TycoonX, MafiaX, CrownX, WarX, IslandX, CALMPUNK, Lilly’s Grove, Isa’s Restaurant (Lilly’s Restaurant), Dönerci Ata, Comfort Break (Pinkelpause, İhtiyaç Molası), CountFit, CountFit Online, Rakunido, Trade Road Online, Memori, Lingata, Sosyal Trakya und Schedulata."
+      intro="Dieses Impressum gilt für kurzai.com, atakancevik.com und ck-labs.de, für die Social-Media-Auftritte von CK Labs, die hierher verlinken, und für unsere Apps und Spiele: TycoonX, MafiaX, CrownX, WarX, Isa’s Bakery, IslandX, CALMPUNK, Lilly’s Grove, Isa’s Restaurant (Lilly’s Restaurant), Dönerci Ata, Comfort Break (Pinkelpause, İhtiyaç Molası), CountFit, CountFit Online, Rakunido, Trade Road Online, Memori, Lingata, Sosyal Trakya und Schedulata."
       updated="25. Dezember 2026"
     >
       <Section title="Angaben gemäß § 5 DDG">

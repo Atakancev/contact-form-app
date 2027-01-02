@@ -1,7 +1,7 @@
 import { COPY, MAIL, PAGES, PLAY_CLOSED_TEST_URL, WaitlistLocale } from './copy';
 
-export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido' | 'trade-road' | 'warx';
-export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido', 'trade-road', 'warx'] as const;
+export type GameId = 'crownx' | 'countfit-online' | 'lillys-grove' | 'islandx' | 'lillys-restaurant' | 'donerci-ata' | 'calmpunk' | 'comfort-break' | 'rakunido' | 'trade-road' | 'warx' | 'isas-bakery';
+export const OTHER_GAMES = ['countfit-online', 'lillys-grove', 'islandx', 'lillys-restaurant', 'donerci-ata', 'calmpunk', 'comfort-break', 'rakunido', 'trade-road', 'warx', 'isas-bakery'] as const;
 
 type GameText = { metaTitle: string; metaDescription: string; title: string; lead: string; points: string[] };
 
@@ -412,6 +412,11 @@ export const GAMES: Record<GameId, Game> = {
       },
     },
   },
+  "isas-bakery": {
+    name: "Isa's Bakery",
+    icon: "/waitlist-icons/isas-bakery.png",
+    text: {"en": {"metaTitle": "Isa's Bakery waitlist – funny, cozy bakery game", "metaDescription": "Isa's Bakery is a funny, cozy bakery simulator for iPhone and Android. Knead and bake by hand, watch the pigeon. Join the waitlist for launch news.", "title": "Nine years of law school. Now pretzels.", "lead": "Isa passed her law exams, hated every file and opened a bakery in her dad's garage. You bake everything with your own finger, and a pigeon in a bow tie takes what you don't guard. Leave your email and we will tell you when the oven is hot.", "points": ["33 things to bake by hand, from a plain roll to a Black Forest cake.", "Five bakeries, from Dad's garage to the Bread Palace.", "Plays without internet, no registration and nothing ends the game."]}, "de": {"metaTitle": "Isa's Bakery: Warteliste zum lustigen Bäckerei-Spiel", "metaDescription": "Isa's Bakery ist ein lustiger, gemütlicher Bäckerei-Simulator fürs Handy. Von Hand kneten, backen und die Taube im Blick behalten. Zur Warteliste.", "title": "Neun Jahre Jura. Jetzt Brezeln.", "lead": "Isa hat ihr Examen bestanden, jede Akte gehasst und in Papas Garage eine Bäckerei aufgemacht. Verbrannten Brezeln liest sie jetzt Paragrafen vor. Geknetet, gefüllt und gebacken wird mit deinem Finger. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald der Ofen heiß ist.", "points": ["33 Backwaren von Hand, vom Brötchen bis zur Schwarzwälder Kirschtorte.", "Fünf Bäckereien, von Papas Garage bis zum Brotpalast.", "Läuft ohne Internet und Anmeldung. Verlieren kannst du höchstens eine Brezel, an Gerald, die Taube."]}, "tr": {"metaTitle": "Isa's Bakery bekleme listesi – komik fırın oyunu", "metaDescription": "Isa's Bakery komik ve sıcacık bir fırın simülasyonu. Hamuru elinle yoğur, pişir, papyonlu güvercine göz kulak ol. Bekleme listesine katıl, çıkınca yazalım.", "title": "Dokuz yıl hukuk. Şimdi fırıncı.", "lead": "Isa hukuk fakültesini bitirdi, dosyalardan nefret etti ve babasının garajında fırın açtı. Şimdi yanan pretzele kanun maddesi okuyor. Haklı da, ama pretzel yanık. E-posta adresini bırak, fırın ısınınca sana haber verelim. Oyun İngilizce ve Almanca.", "points": ["Sade ekmekten çikolatalı vişneli pastaya, elinle yaptığın 33 çeşit.", "Babanın garajından Ekmek Sarayı’na beş fırın.", "İnternetsiz oynanır, üyelik istemez. Kaybetmek yok, güvercine kaptırmak var."]}},
+  },
 };
 
 export const isGame = (v: unknown): v is GameId => typeof v === 'string' && v in GAMES;
@@ -422,7 +427,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', WarX: '’in', 'İhtiyaç Molası': '’nın' };
+const GENITIVE: Record<string, string> = { "Isa's Bakery": "’nin", "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', WarX: '’in', 'İhtiyaç Molası': '’nın' };
 
 export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 

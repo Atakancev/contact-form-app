@@ -64,3 +64,5 @@
 .page[data-brand="rakunido"] [role="status"] { background: #e9f2da; border-color: #b9ce6e; }
 .page[data-brand="rakunido"] [role="status"] h2 { color: #27231f; }
 .page[data-brand="rakunido"] [role="alert"] { color: #a3200c; }
+.page[data-brand="isas-bakery"] .title { color: #ffe0a3; }
+.page[data-brand="isas-bakery"] .logo { width: min(92%, 380px); }

@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: '/games/mafiax', destination: 'https://www.atakancevik.com/mafia-x', permanent: true },
-      { source: '/games/:slug(tycoonx|crownx|trade-road|warx|countfit-online|rakunido|lillys-grove|lillys-restaurant|donerci-ata|comfort-break|islandx|calmpunk)', destination: 'https://www.atakancevik.com/:slug', permanent: true },
+      { source: '/games/:slug(tycoonx|crownx|trade-road|warx|countfit-online|rakunido|lillys-grove|lillys-restaurant|donerci-ata|comfort-break|islandx|calmpunk|isas-bakery)', destination: 'https://www.atakancevik.com/:slug', permanent: true },
       { source: '/updates', destination: '/updates/index.html', permanent: true },
       { source: '/crownx-waitlist/:lang(en|de|tr)', destination: '/crownx-waitlist', permanent: true },
       { source: '/waitlist/:game/:lang(en|de|tr)', destination: '/waitlist/:game', permanent: true },

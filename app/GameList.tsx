@@ -18,6 +18,7 @@ const TEXT: Record<string, string> = {
   'comfort-break': 'Tycoon game: from one portable loo to motorway services',
   islandx: 'Chat and dance with people from all over the world',
   calmpunk: 'A calm driving game set in 2100. The car can drive itself',
+  'isas-bakery': "Bakery comedy: knead by hand, watch the pigeon",
 };
 
 const games: Item[] = GAME_ORDER.map((slug) => ({

@@ -2,7 +2,7 @@
 export const MAIN_HOST = "https://www.atakancevik.com";
 export type SiteId = "atakancevik" | "kurzai" | "cklabs";
 export type GameSlug = "crownx" | "tycoonx" | "mafiax" | "countfit-online" | "lillys-grove" | "islandx"
-  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido" | "trade-road" | "warx";
+  | "lillys-restaurant" | "donerci-ata" | "calmpunk" | "comfort-break" | "rakunido" | "trade-road" | "warx" | "isas-bakery";
 
 type Cta = { label: string; href?: string; waitlist?: true; primary?: boolean };
 type Theme = {
@@ -601,6 +601,48 @@ export const GAMES: Record<GameSlug, GameData> = {
     os: "iOS, Android", genre: ["Strategy", "War", "Multiplayer"], playMode: "MultiPlayer", support: "https://kurzai.com/warx-support",
     theme: { bg: ["#3a4a3a", "#16242f", "#0b1422"], accent: "#ffc800", accent2: "#f0a000", title1: "#ffe066", titleShadow: "#08101c", ink: "#ffffff", muted: "#c3d0de", panel: "rgba(24,38,56,.94)", line: "#33465b", btnInk: "#0b1422", btnShadow: "#8a5a00", sec: ["#6f8b45", "#556e38", "#2f3f1e"], secInk: "#ffffff" },
   },
+  "isas-bakery": {
+    slug: "isas-bakery", name: "Isa's Bakery", route: "/isas-bakery", status: "soon",
+    metaTitle: "Isa's Bakery: Funny, Cozy Bakery Simulator Game",
+    description: "Isa's Bakery is a funny, cozy bakery simulator for iPhone and Android. Knead, fill and bake by hand, and keep an eye on the pigeon. Plays without internet.",
+    keywords: ["Isa's Bakery", "bakery game", "bakery simulator", "baking game", "cozy bakery game", "bakery tycoon", "funny simulator game", "offline bakery game", "Bäckerei Spiel", "Backspiel", "Bäckerei Simulator"],
+    ogTitle: "Isa's Bakery: Nine years of law school. Now pretzels.",
+    ogDescription: "Bake by hand, serve the town and keep the pigeon away from the pretzels. A funny, cozy bakery game for phones. Join the waitlist.",
+    what: "The funny, cozy bakery simulator",
+    badge: "Coming soon · Join the waitlist", claim: "9 years of law school.",
+    lead: "Isa passed her law exams, hated every file and opened a bakery in her dad's garage. Now she quotes paragraphs at burnt pretzels. She is right. They are still burnt. Bake everything with your own finger and turn the garage into a palace made of bread.",
+    ctas: [{ label: "Join the waitlist", waitlist: true, primary: true }, { label: "See the pictures", href: "#pictures" }],
+    promises: [
+      { icon: "bake", title: "33 things to bake", text: "From a plain roll to a Black Forest cake, all by hand." },
+      { icon: "offline", title: "Plays without internet", text: "No registration. Herbert the sourdough has never been online." },
+      { icon: "calm", title: "Nothing ends the game", text: "Trouble always says hello first, and one simple move ends it." },
+      { icon: "grow", title: "From garage to palace", text: "Five bakeries, each bigger than the last. Dad gets his garage back." },
+    ],
+    features: [
+      { shot: 2, kicker: "Exhibit A", title: "Just a little more jam.", text: "You hold the syringe and the screen counts the grams. Stop in time and it is a perfect Berliner. Don't, and it is modern art.", points: ["Knead, cut, fill, glaze and sprinkle with one finger", "Every amount is yours to choose, and yours to explain"] },
+      { shot: 4, kicker: "Exhibit B", title: "That is not a bread roll.", text: "Isa's cat is called Paragraph, and she sleeps wherever the work is. Stroke her. The queue can wait, and her purring cheers it up.", points: ["Serve the guests, pack the bags, work the till", "34 different guests with their own tastes and remarks"] },
+      { shot: 5, kicker: "Exhibit C", title: "Who flushed a duck?", text: "With a café comes a toilet, and with a toilet comes a plunger. Isa studied nine years for this moment.", points: ["Your café, your toilet, your plunger", "Nine drinks to make, latte art included"] },
+      { shot: 6, kicker: "Exhibit D", title: "He is \"just looking\".", text: "Gerald is a pigeon with a bow tie. He has excellent taste, lovely manners and has never paid.", points: ["Tap him before he reaches the pretzels", "He will be back, he always dresses for it"] },
+      { shot: 7, kicker: "Exhibit E", title: "New customers. All bees.", text: "Sweet things attract a crowd. Fan the bees gently over to the flower pot, where they wanted to go anyway.", points: ["Nobody hurts a bee here", "Nobody brought a wallet either"] },
+      { shot: 8, kicker: "Exhibit F", title: "Mum calls. Again.", text: "She only wanted to check whether your phone works. It works. Now she would like to know why you never call.", points: ["Pick your answer, and live with it", "Family, friends and a rival with a whole chain of bakeries"] },
+      { shot: 9, kicker: "Five bakeries", title: "Moved out of Dad's garage.", text: "Hire helpers, set prices, choose suppliers and move up, from the garage to the corner shop and on to the Bread Palace. It takes months, not days. Good dough does too, if you ask Isa.", points: ["Name the bakery and design its bags", "Invent your own bread and your own cake"] },
+    ],
+    shotAlt: ["Isa's Bakery: 9 years of law school. Now she argues about pretzels. Isa in a lawyer's gown holds a giant pretzel in front of a cat in a judge's wig", "Just a little more jam: filling Berliner by hand, with jam all over the tray", "No forced ads: the cat has ruled. The judge cat sends Gerald the pigeon out of court", "That is not a bread roll: the cat sleeps in the tray on the shop counter", "Who flushed a duck? A rubber duck in the café toilet and Isa with a plunger", "He is just looking: Gerald the pigeon leaves with a pretzel around his neck", "New customers, all bees: bees sit on the pastries in the shop case", "Mum calls. Again: a phone call from Mum with two answers to choose from", "Moved out of Dad's garage: the small garage bakery next to the palace made of bread", "The verdict, one more roll: 33 things to bake, nothing ends the game, plays without internet"],
+    heroBack: 9, chars: true,
+    finalTitle: "The verdict: one more roll.", finalText: "The oven is still warming up. Leave your email and we will write when Isa's Bakery opens on iPhone and Android. No spam, just crumbs.",
+    finalCtas: [{ label: "Join the waitlist", waitlist: true, primary: true }],
+    faq: [
+      { q: "What is Isa's Bakery?", a: "Isa's Bakery is a funny, cozy bakery simulator for phones. You bake by hand, serve the guests and grow from a garage to the Bread Palace. You play it upright, with one finger." },
+      { q: "Can I play Isa's Bakery offline?", a: "Yes. The game runs without internet and you do not need to register. With a connection your saved game is backed up, and you can move it to another phone with a code." },
+      { q: "Can I lose the game?", a: "No. Dough goes wrong, pigeons steal and the toilet blocks, but nothing ends the game." },
+      { q: "Does the game cost anything inside?", a: "There are optional purchases. Everything that makes the bakery grow can also be earned by baking, and there are no random boxes." },
+      { q: "Which languages does it speak?", a: "The menus are in English and German." },
+      { q: "Who is it for?", a: "For players aged 13 and over who like baking, management games and a cat that gets in the way." },
+      { q: "When can I play?", a: "Isa's Bakery is not out yet. Join the waitlist and we will email you when it launches on iPhone and Android." },
+    ],
+    os: "iOS, Android", genre: ["Simulation", "Tycoon", "Comedy"], playMode: "SinglePlayer", support: "https://kurzai.com/isas-bakery-support",
+    theme: { bg: ["#fff6e2", "#ffeccb", "#fde0b2"], accent: "#a8231a", accent2: "#9c2317", title1: "#d5462f", titleShadow: "#4a2413", ink: "#4a2413", muted: "#5f3a25", panel: "rgba(255,251,239,.94)", line: "rgba(74,36,19,.3)", btnInk: "#fffbef", btnShadow: "#4a2413", sec: ["#4f79bd", "#41659c", "#2d4a78"], secInk: "#ffffff" },
+  },
 };
 
-export const GAME_ORDER: GameSlug[] = ["tycoonx", "mafiax", "crownx", "calmpunk", "trade-road", "warx", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "islandx"];
+export const GAME_ORDER: GameSlug[] = ["tycoonx", "mafiax", "crownx", "calmpunk", "trade-road", "warx", "countfit-online", "rakunido", "lillys-grove", "lillys-restaurant", "donerci-ata", "comfort-break", "isas-bakery", "islandx"];
