@@ -9,11 +9,14 @@ const support: Support = {
   help: [
     'Tell us your phone model and what you were doing in the game.',
     'Add your player code (Settings, My save and my data). Please do not delete the app before we have answered.',
+    'Paid, but nothing arrived? Open the game with a connection and wait a moment: it asks the store again by itself. Still nothing? Send us the order number from your Apple or Google receipt, never your card details.',
+    'Refunds for purchases are handled by the store you bought from: reportaproblem.apple.com or Google Play.',
     'Use the email address you want the answer sent to.',
   ],
   links: [
     { label: 'Privacy policy', href: '/isas-bakery-privacy-policy' },
     { label: 'Terms of Use', href: '/isas-bakery-terms-of-use' },
+    { label: 'Withdraw from a purchase', href: '/widerruf' },
   ],
   project: "Isa's Bakery",
 };
