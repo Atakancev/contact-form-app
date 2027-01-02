@@ -251,7 +251,7 @@
 .primary, .secondary { display: inline-flex; align-items: center; gap: 9px; }
 @media (max-width: 860px) { .pIcon { margin: 0 0 2px; } }
 
-/* Lilly's Restaurant: Lilita One, cream letters with a thick red rim, subtitle in a cream pill */
+/* Isa's Restaurant: Lilita One, cream letters with a thick red rim, subtitle in a cream pill */
 .page[data-brand="lillys-restaurant"] :is(.claim, .fTitle, .h2) {
   color: #fff9ea; -webkit-text-stroke: 9px #c93a2c; paint-order: stroke fill; letter-spacing: .015em; line-height: 1.14; filter: drop-shadow(0 4px 0 #a32a1d);
 }

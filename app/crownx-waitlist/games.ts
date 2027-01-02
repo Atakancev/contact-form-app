@@ -100,14 +100,14 @@ export const GAMES: Record<GameId, Game> = {
     },
   },
   'lillys-restaurant': {
-    name: "Lilly's Restaurant",
+    name: "Isa's Restaurant",
     icon: '/waitlist-icons/lillys-restaurant.png',
     text: {
       en: {
-        metaTitle: "Lilly's Restaurant waitlist – cozy cooking game",
-        metaDescription: "Lilly's Restaurant is a cozy restaurant game: learn 40+ dishes, serve guests, decorate your room and cuddle four pets. Join the waitlist to hear when it launches.",
+        metaTitle: "Isa's Restaurant waitlist – cozy cooking game",
+        metaDescription: "Isa's Restaurant is a cozy restaurant game: learn 40+ dishes, serve guests, decorate your room and cuddle four pets. Join the waitlist to hear when it launches.",
         title: "Everyone's welcome. Even the cow.",
-        lead: "Lilly's Restaurant is a cozy restaurant game. Take orders, let Bruno cook, carry the plates and cuddle the cat in between. Nobody gets angry and you can't lose a day. Leave your email and we will tell you when it launches.",
+        lead: "Isa's Restaurant is a cozy restaurant game. Take orders, let Bruno cook, carry the plates and cuddle the cat in between. Nobody gets angry and you can't lose a day. Leave your email and we will tell you when it launches.",
         points: [
           "Learn 40+ dishes and serve them to your guests.",
           "Paint, move and decorate your restaurant your way.",
@@ -115,10 +115,10 @@ export const GAMES: Record<GameId, Game> = {
         ],
       },
       de: {
-        metaTitle: "Lilly's Restaurant-Warteliste – gemütliches Kochspiel",
-        metaDescription: "Lilly's Restaurant ist ein gemütliches Restaurantspiel: über 40 Gerichte lernen, Gäste bedienen, einrichten und vier Haustiere knuddeln. Trag dich ein.",
+        metaTitle: "Isa's Restaurant-Warteliste – gemütliches Kochspiel",
+        metaDescription: "Isa's Restaurant ist ein gemütliches Restaurantspiel: über 40 Gerichte lernen, Gäste bedienen, einrichten und vier Haustiere knuddeln. Trag dich ein.",
         title: "Alle sind willkommen. Sogar die Kuh.",
-        lead: "Lilly's Restaurant ist ein gemütliches Restaurantspiel. Nimm Bestellungen auf, lass Bruno kochen, trag die Teller und knuddel zwischendurch die Katze. Niemand wird wütend, und du kannst keinen Tag verlieren. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
+        lead: "Isa's Restaurant ist ein gemütliches Restaurantspiel. Nimm Bestellungen auf, lass Bruno kochen, trag die Teller und knuddel zwischendurch die Katze. Niemand wird wütend, und du kannst keinen Tag verlieren. Hinterlass deine E-Mail-Adresse und wir sagen dir Bescheid, sobald das Spiel startet.",
         points: [
           "Über 40 Gerichte lernen und servieren.",
           "Dein Restaurant streichen, umstellen und einrichten, wie du willst.",
@@ -126,10 +126,10 @@ export const GAMES: Record<GameId, Game> = {
         ],
       },
       tr: {
-        metaTitle: "Lilly's Restaurant bekleme listesi – sıcacık restoran oyunu",
-        metaDescription: "Lilly's Restaurant sıcacık bir restoran oyunu: 40'tan fazla yemek öğren, misafir ağırla, mekânını süsle, dört evcil hayvanı sev. Bekleme listesine katıl.",
+        metaTitle: "Isa's Restaurant bekleme listesi – sıcacık restoran oyunu",
+        metaDescription: "Isa's Restaurant sıcacık bir restoran oyunu: 40'tan fazla yemek öğren, misafir ağırla, mekânını süsle, dört evcil hayvanı sev. Bekleme listesine katıl.",
         title: "Herkes davetli. İnek bile.",
-        lead: "Lilly's Restaurant sıcacık bir restoran oyunu. Siparişleri al, yemeği Bruno pişirsin, tabakları taşı, arada kediyi sev. Kimse kızmaz, günü kaybetmek yok. E-posta adresini bırak, çıktığında sana haber verelim.",
+        lead: "Isa's Restaurant sıcacık bir restoran oyunu. Siparişleri al, yemeği Bruno pişirsin, tabakları taşı, arada kediyi sev. Kimse kızmaz, günü kaybetmek yok. E-posta adresini bırak, çıktığında sana haber verelim.",
         points: [
           "40'tan fazla yemek öğren ve misafirlerine sun.",
           "Restoranını istediğin gibi boya, yerleştir ve süsle.",
@@ -427,7 +427,7 @@ export const gamePath = (game: GameId) => (game === 'crownx' ? '/crownx-waitlist
 
 // Swap the game name into CrownX's copy. Use a function so "$" in names is never read as a pattern.
 // Turkish genitive endings follow the last vowel of the name.
-const GENITIVE: Record<string, string> = { "Isa's Bakery": "’nin", "Lilly's Grove": '’un', "Lilly's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', WarX: '’in', 'İhtiyaç Molası': '’nın' };
+const GENITIVE: Record<string, string> = { "Isa's Bakery": "’nin", "Lilly's Grove": '’un', "Isa's Restaurant": '’ın', 'Dönerci Ata': '’nın', IslandX: '’in', 'CountFit Online': '’ın', CALMPUNK: '’ın', Rakunido: '’nun', 'Trade Road Online': '’ın', WarX: '’in', 'İhtiyaç Molası': '’nın' };
 
 export const nameFor = (game: GameId, locale: WaitlistLocale) => GAMES[game].names?.[locale] ?? GAMES[game].name;
 

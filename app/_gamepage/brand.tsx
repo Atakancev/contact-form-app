@@ -19,7 +19,7 @@ export const BRANDS: Record<BrandSlug, Brand> = {
   "countfit-online": { display: "Nunito", dw: 900, label: "Nunito", lw: 900, body: "Nunito", preload: ["nunito-latin"], accentWord: true },
   "lillys-grove": { display: "Lilita One", dw: 400, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [976, 656], accentWord: true },
   islandx: { display: "Nunito", dw: 900, label: "Nunito", lw: 800, body: "Nunito", preload: ["nunito-latin"], logo: [1000, 371] },
-  "lillys-restaurant": { display: "Lilita One", dw: 400, label: "Lilita One", lw: 400, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [760, 357] },
+  "lillys-restaurant": { display: "Lilita One", dw: 400, label: "Lilita One", lw: 400, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [760, 361] },
   "donerci-ata": { display: "Fredoka", dw: 700, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["fredoka-latin", "fredoka-latin-ext"], logo: [827, 900] },
   "comfort-break": { display: "Fredoka", dw: 700, label: "Fredoka", lw: 700, body: "Fredoka", preload: ["fredoka-latin", "fredoka-latin-ext"], logo: [900, 485] },
   "isas-bakery": { display: "Lilita One", dw: 400, label: "Lilita One", lw: 400, body: "Fredoka", preload: ["lilita-one-latin", "fredoka-latin"], logo: [900, 175] },
