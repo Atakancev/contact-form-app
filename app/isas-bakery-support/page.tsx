@@ -16,6 +16,7 @@ const support: Support = {
   links: [
     { label: 'Privacy policy', href: '/isas-bakery-privacy-policy' },
     { label: 'Terms of Use', href: '/isas-bakery-terms-of-use' },
+    { label: 'Delete your account', href: '/isas-bakery-delete-account' },
     { label: 'Withdraw from a purchase', href: '/widerruf' },
   ],
   project: "Isa's Bakery",

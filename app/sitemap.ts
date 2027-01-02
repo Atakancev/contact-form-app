@@ -10,7 +10,7 @@ const PAGES = [
   '/tycoonx-delete-account', '/tycoonx-security', '/tycoonx-eula', '/tycoonx-impressum',
   '/mafiax-privacy-policy', '/crownx-privacy-policy', '/crownx-terms-of-use',
   '/countfit-privacy-policy', '/countfit-terms-of-use', '/memori-privacy-policy', '/lillys-grove-privacy-policy',
-  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/comfort-break-privacy-policy', '/rakunido-privacy-policy', '/trade-road-privacy-policy', '/isas-restaurant-privacy-policy', '/isas-bakery-privacy-policy', '/islandx-privacy-policy', '/islandx-terms-of-use', '/islandx-child-safety', '/islandx-delete-account', '/kesan-privacy-policy', '/lingata-privacy-policy', '/warx-privacy-policy',
+  '/lillys-grove-terms-of-use', '/donerci-ata-privacy-policy', '/comfort-break-privacy-policy', '/rakunido-privacy-policy', '/trade-road-privacy-policy', '/isas-restaurant-privacy-policy', '/isas-bakery-privacy-policy', '/islandx-privacy-policy', '/islandx-terms-of-use', '/islandx-child-safety', '/islandx-delete-account', '/isas-bakery-delete-account', '/kesan-privacy-policy', '/lingata-privacy-policy', '/warx-privacy-policy',
   '/mafiax-terms-of-use', '/kesan-terms-of-use', '/donerci-ata-terms-of-use', '/comfort-break-terms-of-use', '/rakunido-terms-of-use', '/trade-road-terms-of-use', '/isas-restaurant-terms-of-use', '/isas-bakery-terms-of-use', '/memori-terms-of-use', '/warx-terms-of-use', '/lingata-terms-of-use',
   '/impressum', '/datenschutz', '/cookies', '/widerruf',
 ];
